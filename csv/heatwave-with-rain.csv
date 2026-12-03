@@ -1,0 +1,121 @@
+row,citation,authors,year,doi,title,journal,openalex_citations,lead_country,index_name,index_abbrev,hazards,timing,compound_family,time_step,inputs,hazard_quantification,threshold_type,variables,input_type,datasets_used,data_kind,study_region,study_country,spatial_extent
+1,Li et al. 2022,Chenxi Li; Ruiying Min; Xihui Gu; Aminjon Gulakhmadov; Sijia Luo; Ruihan Liu; Louise J. Slater; Fenghua Xie; Dongdong Kong; Jianyu Liu; Yanan Li,2022,10.3389/fenvs.2022.951392,Substantial Increase in Heavy Precipitation Events Preceded by Moist Heatwaves Over China During 1961–2019,Frontiers in Environmental Science,16,China,Sequential Heatwave–Heavy Precipitation Event,HWHP_HI,Rain (MH0402); Heatwave (MH0501),"sequential, one order",Threshold exceedance,day,"Rain: precipitation
+Heatwave: HI (temperature, humidity)","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",humidity; precipitation; temperature,indices and variables,CMA station observations,in situ,whole country,China,country
+2,Li et al. 2022,Chenxi Li; Ruiying Min; Xihui Gu; Aminjon Gulakhmadov; Sijia Luo; Ruihan Liu; Louise J. Slater; Fenghua Xie; Dongdong Kong; Jianyu Liu; Yanan Li,2022,10.3389/fenvs.2022.951392,Substantial Increase in Heavy Precipitation Events Preceded by Moist Heatwaves Over China During 1961–2019,Frontiers in Environmental Science,16,China,Sequential Heatwave–Heavy Precipitation Event,HWHP_TW,Rain (MH0402); Heatwave (MH0501),"sequential, one order",Threshold exceedance,day,"Rain: precipitation
+Heatwave: TW (temperature, humidity)","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",humidity; precipitation; temperature,indices and variables,CMA station observations,in situ,whole country,China,country
+3,Vyshkvarkova and Sukhonos 2022,Elena Vyshkvarkova; Olga Sukhonos,2022,10.3390/cli10090133,Compound Extremes of Air Temperature and Precipitation in Eastern Europe,Climate,33,Russia,Warm/Wet,WW,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,E-OBS v20.0e,in situ,Eastern Europe,Belarus; Bulgaria; Estonia; Georgia; Latvia; Lithuania; Moldova; Romania; Russia; Ukraine,multi-country
+4,Li et al. 2023,Bohao Li; Kai Liu; Ming Wang; Qianzhi Wang; Qian He; Chenxia Li,2023,10.1029/2023EF003786,Future Global Population Exposure to Record‐Breaking Climate Extremes,Earth's Future,45,China,Sequential Precipitation-Humid Heatwave,SPH,Rain (MH0402); Heatwave (MH0501),"sequential, one order",Threshold exceedance,day,"Rain: WAP (precipitation)
+Heatwave: HI (temperature, humidity)","Rain: Percentile threshold
+Heatwave: Fixed and percentile thresholds","Rain: Percentile
+Heatwave: Fixed and percentile",humidity; precipitation; temperature,indices only,NEX-GDDP-CMIP6,climate simulation,global land,not applicable,global
+5,Sun et al. 2023,Peng Sun; Yifan Zou; Rui Yao; Zice Ma; Yaojin Bian; Chenhao Ge; Yinfeng Lv,2023,10.1016/j.scitotenv.2023.162980,Compound and successive events of extreme precipitation and extreme runoff under heatwaves based on CMIP6 models,Science of The Total Environment,77,China,Compound Heatwave and Extreme Precipitation Magnitude Index,CHPMI,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: EPMI (precipitation)
+Heatwave: HWMI (temperature)","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,indices only,CMIP6; ERA5,climate simulation; reanalysis,global land,not applicable,global
+6,Sun et al. 2023,Peng Sun; Yifan Zou; Rui Yao; Zice Ma; Yaojin Bian; Chenhao Ge; Yinfeng Lv,2023,10.1016/j.scitotenv.2023.162980,Compound and successive events of extreme precipitation and extreme runoff under heatwaves based on CMIP6 models,Science of The Total Environment,77,China,Successive Heatwave and Extreme Precipitation/Runoff Magnitude Index,SHPMI,Rain (MH0402); Heatwave (MH0501),"sequential, one order",Threshold exceedance,day,"Rain: EPMI (precipitation)
+Heatwave: HWMI (temperature)","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,indices only,CMIP6; ERA5,climate simulation; reanalysis,global land,not applicable,global
+7,Wang et al. 2023,Chuan Wang; Zhi Li; Yaning Chen; Lin Ouyang; Yupeng Li; Fan Sun; Yongchang Liu; Jianyu Zhu,2023,10.1016/j.wace.2023.100632,Drought-heatwave compound events are stronger in drylands,Weather and Climate Extremes,98,China,Compound Wet-Heatwave Events,none,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: sc-PDSI (precipitation, PET)
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,Berkeley Earth Surface Temperature; CPC Global Unified Temperature; CRU sc-PDSI,in situ; in situ; in situ,global land,not applicable,global
+8,Wu et al. 2023,Haijiang Wu; Xiaoling Su; Vijay P. Singh; Te Zhang,2023,10.1016/j.jhydrol.2023.130387,Compound climate extremes over the globe during 1951–2021: Changes in risk and driving factors,Journal of Hydrology,40,China,Blended Pluvial and Hot Events Index,BPHI,Rain (MH0402); Heatwave (MH0501),concurrent,Joint probability; OR,season,"Rain: SPI (precipitation)
+Heatwave: STI (temperature)","Rain: Empirical distribution
+Heatwave: Empirical distribution","Rain: None
+Heatwave: None",precipitation; temperature,indices only,CRU TS4.06,in situ,global land,not applicable,global
+9,Xu and Zhang 2023,Zong-xue Xu; Rui Zhang,2023,10.1016/j.wse.2022.08.002,Compound extreme events in Yarlung Zangbo River Basin from 1977 to 2018,Water Science and Engineering,7,China,Wet/Warm Compound Extreme Event,none,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CMA station observations,in situ,Yarlung Zangbo River Basin,China,region
+10,Rehana et al. 2024,Shaik Rehana; Vivek Nannaka; Satish Kumar Mummidivarapu,2024,10.1016/j.scitotenv.2024.175164,"Variations of compound warm, dry, wet, and cold climate extremes in India during 1951 to 2014",Science of The Total Environment,13,India,Warm/Wet Extreme,none,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Rain: SPEI (precipitation, PET)
+Heatwave: temperature","Rain: Fitted distribution
+Heatwave: Percentile threshold","Rain: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,IMD gridded rainfall; IMD gridded temperature,in situ; in situ,whole country,India,country
+11,Yang and Zhao 2024,Yang Yang; Na Zhao,2024,10.1016/j.gloplacha.2024.104427,Future projections of compound temperature and precipitation extremes and corresponding population exposure over global land,Global and Planetary Change,35,China,Compound Hot-Humidity Event,CHHE,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CMIP6,climate simulation,global land,not applicable,global
+12,Zhou et al. 2024,Ziyuan Zhou; Ying Guo; Dan Chen; Kaiwei Li; Rui Wang; Xiao Wei; Jiquan Zhang; Chunli Zhao; Zhijun Tong; Xingpeng Liu,2024,10.1007/s13753-024-00585-3,Identification and Spatiotemporal Characteristic Analysis of Compound Weather and Climate Extremes for Maize in Different Climate Zones of the Songliao Plain,International Journal of Disaster Risk Science,11,China,Compound Waterlogging and Heat Magnitude Index,CWHMI,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: SPRI (precipitation, PET)
+Heatwave: STI (temperature)","Rain: Fitted distribution
+Heatwave: Fitted distribution","Rain: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices only,CMA station observations,in situ,"Songliao Plain, Northeast China",China,region
+13,Dong et al. 2025,Yunxia Dong; Guimin Liu; Xiaodong Wu; Lin Wang; Haiyan Xu; Sizhong Yang; Tonghua Wu; Evgeny Abakumov; Jun Zhao; Xingyuan Cui; Meiqi Shao,2025,10.3390/rs17010169,Spatiotemporal Variations in Compound Extreme Events and Their Cumulative and Lagged Effects on Vegetation in the Northern Permafrost Regions from 1982 to 2022,Remote Sensing,9,China,Extreme High Temperature-Precipitation Compound Event,HP,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,ERA5,reanalysis,high-latitude permafrost region of the Northern Hemisphere,not applicable,multi-continent
+14,Li et al. 2025,Song Li; Yi Li; Guiyuan Zhang; Licheng Wang; Maokai Song; Yurui Fan; Kadambot H.M. Siddique,2025,10.1016/j.fcr.2025.110161,Compound dry/wet and hot extremes decreased wheat/maize yield revealed by SHAP-RF and R-Vine Copula,Field Crops Research,14,China,Compound Wet-Hot Day,CWHD,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: NSPEI (precipitation, PET)
+Heatwave: temperature","Rain: Fitted distribution
+Heatwave: Fixed threshold","Rain: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,whole country,China,country
+15,Liu et al. 2025,Yuxin Liu; Jian Fang; Sha Mu; Yihan Zhang; Xiaoli Wang; Lili Lyu,2025,10.1007/s10584-024-03856-6,Evaluation and future projection of compound extreme events in China using CMIP6 models,Climatic Change,17,China,Compound Extreme Precipitation and High Temperature Event,Pr90&Tx90,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CPC Global Unified Gauge-Based Analysis of Daily Precipitation; CPC Global Unified Temperature; CMIP6,in situ; in situ; climate simulation,whole country,China,country
+16,Liu et al. 2025,Yuxin Liu; Jian Fang; Sha Mu; Yihan Zhang; Xiaoli Wang; Lili Lyu,2025,10.1007/s10584-024-03856-6,Evaluation and future projection of compound extreme events in China using CMIP6 models,Climatic Change,17,China,Compound Sustained Precipitation and High Temperature Event,SP&Tx90,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Fixed threshold
+Heatwave: Percentile threshold","Rain: Fixed
+Heatwave: Percentile",precipitation; temperature,variables only,CPC Global Unified Gauge-Based Analysis of Daily Precipitation; CPC Global Unified Temperature; CMIP6,in situ; in situ; climate simulation,whole country,China,country
+17,Liu et al. 2025,Zhongxian Liu; Rangjian Qiu; Qi Zhang,2025,10.1016/j.agwat.2024.109237,Differences in effects of varying compound extreme temperature and precipitation events on summer maize yield in North China,Agricultural Water Management,22,China,Hot–Wet,none,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,season,"Rain: SPI (precipitation)
+Heatwave: STI (temperature)","Rain: Fitted distribution
+Heatwave: Fitted distribution","Rain: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,CMA station observations,in situ,North China,China,region
+18,Liu et al. 2025,Meng Liu; Han Yu; Wenzhuo Duan; Mousong Wu,2025,10.3389/fenvs.2025.1597553,Differential impacts of compound dry- and humid-hot events on global vegetation productivity,Frontiers in Environmental Science,12,China,Standardized Compound Event Indicator,SCEI_CHHE,Rain (MH0402); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Rain: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Rain: Fitted distribution
+Heatwave: Z-score","Rain: None
+Heatwave: None",PET; precipitation; temperature,indices only,SPEIbase v2.5; CRU TS4.03,in situ; in situ,global land,not applicable,global
+19,Meng et al. 2025,Changqing Meng; Keying Liu; Yue Li; Yongqiang Wang; Zhihan Hu; Zijiao Dong; Haichun Wu; Yuankun Wang,2025,10.1016/j.jhydrol.2024.132387,Identification of compound flood-heatwave extremes in the Yangtze River Basin and their socio-economic exposure,Journal of Hydrology,23,China,Compound Flood-Heatwave Index,CFHI,Rain (MH0402); Heatwave (MH0501),"sequential, one order",Threshold exceedance,day,"Rain: WAP (precipitation)
+Heatwave: WBGT (temperature, humidity)","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",humidity; precipitation; temperature,indices only,CN05.1; ERA5; NEX-GDDP-CMIP6,in situ; reanalysis; climate simulation,Yangtze River Basin,China,region
+20,Mirgol et al. 2025,Behnam Mirgol; Bastien Dieppois; Jessica Northey; Lionel Jarlan; Saïd Khabba; Michel Le Page; Jonathan Eden; Job Ekolu; Ikram El Hazdour; Gil Mahe,2025,10.1002/joc.8768,"Interplay Among Recent Trends in Climate Extremes, Vegetation Phenology, and Crop Production in the Southern Mediterranean Region",International Journal of Climatology,6,United Kingdom,Wet and Hot,WH,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,ERA5-Land,reanalysis,southern Mediterranean region,Algeria; Morocco; Tunisia,multi-country
+21,Srikanth and Umamahesh 2025,Kandula Srikanth; N.V. Umamahesh,2025,10.1007/s00704-025-05599-5,Assessing climate change impacts on rice yield under compound extreme events using DSSAT-CERES-Rice,Theoretical and Applied Climatology,5,India,Sequential Heatwave and Extreme Precipitation,CE2,Rain (MH0402); Heatwave (MH0501),"sequential, one order",Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Fixed and percentile thresholds","Rain: Percentile
+Heatwave: Fixed and percentile",precipitation; temperature,variables only,IMD station observations; CMIP6,in situ; climate simulation,selected mandals in Warangal district,India,region
+22,Yang et al. 2025,Shuhui Yang; Xue Wang; Jun Guo; Xinyu Chang; Zhangjun Liu; Jingwen Zhang; Shuai Ju,2025,10.3390/w17182713,Trend Analysis of Extreme Precipitation and Its Compound Events with Extreme Temperature Across China,Water,4,China,High-Temperature—Heavy Rainfall Compound Event,none,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Fixed threshold
+Heatwave: Percentile threshold","Rain: Fixed
+Heatwave: Percentile",precipitation; temperature,variables only,CHM_PRE; China 0.1° near-surface daily temperature dataset,in situ; merged,whole country,China,country
+23,Dosio et al. 2026,Alessandro Dosio; Kristina Koronaci; Mirco Migliavacca; Jonathan Spinoni,2026,10.1088/2752-5295/ae1ce0,"Increasing frequency and intensity of single, multiple and concurrent meteorological hazards in Europe from a high-resolution dataset (1961–2020)",Environmental Research: Climate,5,Italy,Concurrent Event,H W,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Rain: Rx5day (precipitation)
+Heatwave: temperature","Rain: Fixed and percentile thresholds
+Heatwave: Percentile threshold","Rain: Fixed and percentile
+Heatwave: Percentile",precipitation; temperature,indices and variables,HERA,merged,Europe,not applicable,continent
+24,Kamruzzaman et al. 2026,Mohammad Kamruzzaman; Mohammed Mainuddin; Fazlul Karim; Shahriar Wahid; H.M. Touhidul Islam; Irfan Ur Rashid; Md. Arifur Rahman Khan; Shamsuddin Shahid,2026,10.1016/j.pdisas.2026.100624,Seasonal variability and oceanic drivers of compound climate extremes in the coastal Ganges Delta (1971-2021),Progress in Disaster Science,0,Bangladesh,Compound Extreme,none,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CRU TS,in situ,coastal Ganges Delta,Bangladesh; India,multi-country
+25,Kumar et al. 2026,Amit Kumar; Amita Kumari; P. Parth Sarthi,2026,10.3389/fenvs.2026.1727541,"Compound extremes: variability, drivers, and coping mechanisms over semi-arid catchments in Central India",Frontiers in Environmental Science,1,United States,Warm and Wet,CEE,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,IMD gridded rainfall; IMD gridded temperature,in situ; in situ,"Ken River Basin and Betwa River Basin, Central India",India,region
+26,Lopez-Ramirez et al. 2026,Agustina Lopez-Ramirez; Mariana Barrucand; Soledad Collazo,2026,10.1007/s00382-025-08016-9,Characterizing dry and humid heatwaves in Southern South America: regional trends and large-scale climate drivers,Climate Dynamics,0,Argentina,Simultaneous Humid Heatwave,SIHH,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: SPI (precipitation), SPI (precipitation)
+Heatwave: temperature","Rain: Fitted distribution, Fitted distribution
+Heatwave: Percentile threshold","Rain: Fixed, Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,132 meteorological stations in southern South America (SSA),in situ,southern South America,Argentina; Brazil; Chile; Paraguay; Uruguay,multi-country
+27,Lopez-Ramirez et al. 2026,Agustina Lopez-Ramirez; Mariana Barrucand; Soledad Collazo,2026,10.1007/s00382-025-08016-9,Characterizing dry and humid heatwaves in Southern South America: regional trends and large-scale climate drivers,Climate Dynamics,0,Argentina,Sequential Humid Heatwave,SEHH,Rain (MH0402); Heatwave (MH0501),"sequential, one order",Threshold exceedance,day,"Rain: SPI (precipitation), SPI (precipitation)
+Heatwave: temperature","Rain: Fitted distribution, Fitted distribution
+Heatwave: Percentile threshold","Rain: Fixed, Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,132 meteorological stations in southern South America (SSA),in situ,southern South America,Argentina; Brazil; Chile; Paraguay; Uruguay,multi-country
+28,Peng et al. 2026,Yumei Peng; Huimin Wang; Weiguo Liu; Hao Xu; Yao Zhao; Jun Wei; Xiaopei Tang,2026,10.1016/j.agwat.2026.110516,Assessment of drought-heatwave and waterlogging-heatwave compound events during summer soybean growth stages in the Sichuan Basin under climate change,Agricultural Water Management,0,China,Compound Waterlogging-Heatwave Event,CWHW,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: SPRI (precipitation, PET)
+Heatwave: STCI (temperature)","Rain: Fitted distribution
+Heatwave: Fixed threshold","Rain: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices only,CMA station observations; CMIP6,in situ; climate simulation,Sichuan Basin,China,region
+29,Polychroni et al. 2026,Iliana D. Polychroni; Panagiotis T. Nastos; Maria Hatzaki; John Kapsomenakis,2026,10.1016/j.atmosres.2025.108529,Compound extremes of air temperature and precipitation over the Mediterranean region. Understanding the influence of atmospheric circulation,Atmospheric Research,8,Greece,Warm/Wet Day,WW,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,E-OBS v19.0e,in situ,wider Mediterranean region,not applicable,multi-continent
+30,Yang et al. 2026,Ruting Yang; Silong Zhang; Xiongpeng Tang; Chao Gao; Haibin Zhang; Xin Yin; Yanli Liu,2026,10.1002/joc.70491,Spatiotemporal Changes and Climate Driving Factors of Compound Precipitation‐Temperature Extreme Events Across Global Land Areas,International Journal of Climatology,0,China,Wet-Warm,WW,Rain (MH0402); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Rain: precipitation
+Heatwave: temperature","Rain: Percentile threshold
+Heatwave: Percentile threshold","Rain: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CRU TS4.09,in situ,global land,not applicable,global

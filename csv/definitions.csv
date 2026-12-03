@@ -1,0 +1,221 @@
+Column,Definition,Value,Meaning
+Drought with rain or flooding (tab),"One row per index as used in one article. An index here is a value that joins two or more weather or water hazards, worked out for every time step or period of a year or less. This tab holds those of drought with rain or flooding. Two quantities of one article are one index, and one row, when they differ only in a setting, such as a threshold, a window, a dataset or a region; they are two rows when they differ in an input, in how an input is prepared, or in how the hazards are joined. Every cell is filled: ""none"" means the article gives none, ""not stated"" that it does not say, and ""not applicable"" that the column does not apply.",,
+Drought with heatwave (tab),"The same columns, for indices of drought with heatwave.",,
+Drought with cold wave (tab),"The same columns, for indices of drought with cold wave.",,
+Heatwave with rain (tab),"The same columns, for indices of heatwave with rain.",,
+Cold wave with rain (tab),"The same columns, for indices of cold wave with rain.",,
+Other combinations (tab),"The same columns, for indices of any other pair of hazards, or of three or more.",,
+Datasets (tab),One row for each dataset an index row was computed from. The datasets_used and data_kind columns of the index tabs are built from it.,,
+Input indices (tab),"One row for each name the articles print for a hazard indicator that indices in the index tabs are built on, such as SPI, whether or not the name is a published index. Rows are cited by tab code: D2F drought with rain or flooding; DH drought with heatwave; DC drought with cold wave; HR heatwave with rain; CR cold wave with rain; OC other combinations.",,
+"Columns of every index tab, with every value a list allows (for hazards and countries, the values the six tabs use)",,,
+row,"The row's number in its tab, from 1, in order of publication year, first author and DOI; it is not the spreadsheet's own row number. An article with several indices has several rows, numbered in turn (40, 41, 42). Example: 124.",,
+citation,"The article in short: the first author's surname and the year, with ""and"" between two authors and ""et al."" after the first of three or more. Example: Al-Sakkaf et al. 2026.",,
+authors,"Every author of the article in order, separated by semicolons, each as given name and surname, as Scopus (Elsevier's abstract and citation database) lists them; Crossref's list where Scopus does not hold the article. Example: Feng Xu; Ming Luo.",,
+year,"The year of the journal issue that holds the article, as Crossref, the agency that registers DOIs, gives it; for an article in no issue, the year it was first published. It is the year printed in the article's reference. Example: 2026.",,
+doi,"The article's DOI, its permanent web identifier, linked to the article. Example: 10.1007/s00477-026-03359-z.",,
+title,"The article's title. Example: Investigating compound drought and heatwave changes (1951–2020) in the Yangtze River Delta, China: trends and explainable ML-based component sensitivity.",,
+journal,The journal that published the article. Example: Stochastic Environmental Research and Risk Assessment.,,
+openalex_citations,"How many works cite the article, according to OpenAlex, all read on the same day. Example: 0.",,
+lead_country,"The country of the first author's first listed affiliation, as Natural Earth (a public map dataset) names it.",,
+,,Argentina,
+,,Australia,
+,,Bangladesh,
+,,Belgium,
+,,Canada,
+,,China,
+,,Cyprus,
+,,Egypt,
+,,Germany,
+,,Greece,
+,,India,
+,,Indonesia,
+,,Iran,
+,,Ireland,
+,,Italy,
+,,Malaysia,
+,,Netherlands,
+,,New Zealand,
+,,Norway,
+,,Oman,
+,,Peru,
+,,Russia,
+,,Saudi Arabia,
+,,Singapore,
+,,Slovenia,
+,,Somalia,
+,,South Korea,
+,,Spain,
+,,Switzerland,
+,,Türkiye,
+,,United Kingdom,
+,,United States,
+index_name,"The index's full name in the article's words, or the name of the event it identifies where the article names only that; ""none"" when it names neither. It is taken from where the article defines the index, in the article's spelling, set in title case, without the abbreviation. Example: Long-Cycle Drought-Flood Abrupt Transition Index.",,
+index_abbrev,"The article's short name for the index, as printed; ""none"" when the article gives none. Where the article gives several names for quantities that this database treats as one index, they are separated by ""; "". A subscript is written after ""_"". Example: CDHW.",,
+hazards,"The hazards the index describes, judged from how the index is calculated rather than from its name. Each has its code in the UNDRR–ISC Hazard Information Profiles, the hazard definitions of the UN Office for Disaster Risk Reduction and the International Science Council (https://doi.org/10.24948/2025.05). A drought-to-flood index built from precipitation alone thus describes drought and rain. A general profile, such as Flooding, is never listed beside one of its own types.",,
+,,Thunderstorm (MH0103),
+,,Smoke (MH0205),
+,,Wind (MH0301),
+,,Extra-tropical Cyclone (MH0307),
+,,Drought (MH0401),
+,,Rain (MH0402),
+,,Heatwave (MH0501),
+,,Cold Wave (MH0502),
+,,Freeze (MH0504),
+,,Thaw (MH0510),
+,,Flooding (MH0600),
+,,Fluvial (Riverine) Flooding (MH0604),
+,,Surface Water Flooding (MH0606),
+,,Storm Surge (MH0703),
+,,Storm Tides (MH0704),
+,,Marine Heatwave (MH0708),
+timing,"Whether the hazards must happen together or one after the other, judged at the step where the index joins them.",,
+,,concurrent,"the hazards occur on the same time step of the index, or one inside the other's spell (a run of time steps past its threshold)."
+,,"sequential, either order","one hazard after the other, either one first."
+,,"sequential, one order","one hazard after the other, in one order only."
+compound_family,"How the index joins its hazards, as one of the eight families below, with a variant after ""; "" for Joint probability. AND is the probability that every hazard is at least this extreme at the same time (this dry and this hot). OR is the probability that at least one hazard is (this dry or this hot), or its complement, the probability that none is.",,
+,,Threshold exceedance,"identifies a compound event only when every required hazard indicator meets its threshold, at the same time or in the specified sequence."
+,,Difference between periods,uses the change in one hazard indicator from an earlier to a later period.
+,,Joint probability,uses the hazard indicators' joint distribution to calculate either the probability that both values are at least as extreme as observed or the probability that at least one is.
+,,Ratio of values,divides one hazard indicator value by another.
+,,Product of values,multiplies the values used for the two hazard indicators.
+,,Sum of values,adds hazard indicator values on a common scale. Weights on the values allow for subtraction or averaging.
+,,Sum of area shares,adds or subtracts the shares of the same region where each hazard indicator meets its threshold during the period.
+,,Sum of hazard occurrences,"at one location, each annual hazard indicator contributes 1 when it meets its threshold and 0 otherwise. The hazards can occur on different dates."
+,,unclassified,matches none of the eight families.
+time_step,"How often the index gives a value, at the step where it joins its hazards and before any totals the study takes from it. An index of hot days that the study adds up each year has the time step day, as does a hot day inside a drought month; a 3-month SPI given each month has the time step month. An index the study gives at two time steps lists both, shortest first (month; season).",,
+,,day,one value a day.
+,,dekad,"one value every ten days, in blocks as the article sets them."
+,,month,one value a month.
+,,pentad,"one value every five days, in blocks as the article sets them."
+,,season,"one value for a set group of months each year, such as summer or a growing season, or one for each of several seasons."
+,,sub-daily,"more than one value a day, such as hourly or 6-hourly."
+,,year,"one value a year, from all its months (a calendar or water year)."
+inputs,"What the index is built from, down to the measured variables, one line for each hazard, with a named hazard indicator's own inputs in round brackets and an unnamed indicator's type in square brackets. Each line starts with its hazard, named as in Hazards, then its hazard indicators, separated by commas. A hazard indicator is the variable or index used to describe a hazard, such as temperature for heatwave or the SPI for drought. An indicator that describes two hazards goes on one line naming both, such as an SPI whose dry end is the drought and wet end the rain (Drought and Rain: SPI (precipitation)). A line starting ""Extra input"" holds an input that describes no listed hazard, such as particulate matter. A named indicator is written as the article prints it, without its timescale (SPI, not SPI-3); each name is given in full in the Input indices tab. An unnamed indicator is written as its variable, and its type is one of fitted distribution, empirical distribution, z-score, anomaly or weighted sum (precipitation [z-score]). A variable used as a raw value has no brackets. Example, on two lines: Drought: SPEI (precipitation, PET), then Heatwave: temperature.",,
+hazard_quantification,"For each input in Inputs, how it is calculated or tested against a threshold before the hazards are combined, from the list below. The lines match Inputs, with one value for each input in the same order.",,
+,,Percentile threshold,uses percentiles from a reference period to build the threshold test (daily maximum temperature above its 90th percentile).
+,,Fitted distribution,derives probabilities from a specified non-normal distribution or the best fit among candidate distributions; a set value on its scale keeps this category (an SPI of −1 or less).
+,,Z-score,"expresses departures from the long-term mean in standard deviations, or fits a normal distribution directly (a 1-month STI from a normal distribution fitted to monthly mean temperature)."
+,,Empirical distribution,"estimates cumulative probabilities from the ranks of values over a reference period, often with the Gringorten plotting position; the normal score of that probability keeps this category (an SPI made from ranks)."
+,,Fixed threshold,tests the hazard indicator against a fixed value in its own units (daily maximum temperature at or above 35 °C).
+,,Weighted sum,adds weighted values from several series to describe one hazard.
+,,Fixed and percentile thresholds,combines a fixed value in the hazard indicator's units with a reference-period percentile in one test.
+,,Anomaly,measures a departure from a long-term mean or a modelled normal value.
+threshold_type,"For each input in Inputs, the kind of threshold the study tests it against, from the list below. The lines match Inputs, with one value for each input in the same order.",,
+,,Fixed,"a set value on the hazard indicator's own scale (35 °C, 1 mm, 30 days, an SPI of −1)."
+,,Percentile,"a percentile of its own values over a reference period, or a set value on its ranks (a rank of 0.9)."
+,,Fixed and percentile,"a set value and a percentile, both on the same variable."
+,,None,no threshold; the value enters the combination step as a number.
+variables,"The measured or modelled variables the index is calculated from, as Inputs lists them but without the hazard indicators built from them. Each is from a fixed list. PET is one variable; variables used only to calculate another variable or to drive a model are in the Datasets tab, not here. Built from Inputs.",,
+,,circulation weather type,"a class from a circulation classification, such as Jenkinson and Collison (1977)."
+,,evapotranspiration,
+,,geopotential height,
+,,humidity,
+,,lake water level,
+,,land surface temperature,
+,,thunderstorm occurrence,
+,,NAO index,"the North Atlantic Oscillation index as the study takes it. A circulation index (of a mode, a teleconnection or blocking) or a weather type is listed by its own name, as NDVI is, because studies build each from different variables."
+,,NDVI,"the normalised difference vegetation index, a measure of green vegetation from satellite reflectance."
+,,particulate matter,
+,,PET,potential evapotranspiration.
+,,precipitation,
+,,river water level,
+,,runoff,"water leaving the land surface over an area, in depth units (mm), modelled or derived."
+,,sea level,
+,,sea surface temperature,
+,,snow,
+,,soil moisture,
+,,soil temperature,
+,,streamflow,"the discharge of a river at a point (m³/s), gauged or modelled."
+,,temperature,
+,,terrestrial water storage,
+,,vapour pressure deficit,
+,,wet-bulb temperature,
+,,wind speed,
+input_type,"Whether the index's hazard indicators carry a name the article prints, are variables, or both. Built from inputs. Example: indices and variables.",,
+,,indices and variables,at least one hazard indicator with a printed name and at least one variable.
+,,indices only,every hazard indicator has a printed name.
+,,variables only,no hazard indicator has a printed name.
+datasets_used,"The datasets the index was computed from, separated by semicolons. Built from the Datasets tab. Example: ERA5-Land.",,
+data_kind,"The kind of data of each dataset in Datasets, in the same order, from the list below, including data the index was computed from only for comparison. Each dataset has the kind of the product the article used, not of the data behind it. Built from the Datasets tab.",,
+,,climate simulation,"output of a climate model, of a model run on it, or a scenario driving one, such as CMIP6 or CORDEX."
+,,forecast,"weather, subseasonal or seasonal forecast output."
+,,in situ,"station or gauge observations, or a grid interpolated or downscaled from them, even where other maps guide the interpolation; tree-ring reconstructions are included."
+,,merged,"data combined from two or more of the other kinds, such as MSWEP (gauges, satellites and reanalysis) or gridMET (station data and reanalysis)."
+,,reanalysis,"output of a model run on observed past weather, with or without taking in observations, such as ERA5, ERA5-Land, GLDAS or GLEAM."
+,,satellite,"retrievals from satellite sensors, such as MODIS land surface temperature."
+study_region,"Where the index was applied, with no country name added. A province or state takes its English name from ISO 3166-2, a named river basin, lake, plain or delta its English name in GeoNames, and any other region the article's words. ""whole country"" and ""global land"" are the two fixed forms. Example: Yangtze River Delta.",,
+study_country,"The countries of the study region, by their Natural Earth names, separated by semicolons. ""not applicable"" for a study whose spatial extent is continent, multi-continent or global; ""not stated"" where the article names no country. Example: China.",,
+,,Algeria,
+,,Argentina,
+,,Australia,
+,,Bahrain,
+,,Bangladesh,
+,,Belarus,
+,,Belgium,
+,,Brazil,
+,,Bulgaria,
+,,Canada,
+,,Chile,
+,,China,
+,,Djibouti,
+,,Eritrea,
+,,Estonia,
+,,Ethiopia,
+,,France,
+,,Georgia,
+,,Germany,
+,,Greece,
+,,India,
+,,Indonesia,
+,,Iran,
+,,Italy,
+,,Kazakhstan,
+,,Kenya,
+,,Kuwait,
+,,Kyrgyzstan,
+,,Latvia,
+,,Lithuania,
+,,Moldova,
+,,Morocco,
+,,New Zealand,
+,,Nigeria,
+,,Oman,
+,,Pakistan,
+,,Paraguay,
+,,Portugal,
+,,Qatar,
+,,Romania,
+,,Russia,
+,,Saudi Arabia,
+,,Somalia,
+,,South Korea,
+,,Spain,
+,,Tajikistan,
+,,Tunisia,
+,,Turkmenistan,
+,,Ukraine,
+,,United Arab Emirates,
+,,United States,
+,,Uruguay,
+,,Uzbekistan,
+,,Yemen,
+,,not applicable,
+,,not stated,
+spatial_extent,"How much of the world the study covers, from the list below.",,
+,,continent,"one continent, or a model domain covering most of one."
+,,country,one whole country.
+,,global,"the world's land, or one kind of land across the world, such as its drylands or its maize areas."
+,,multi-continent,"parts of more than one continent, less than the world, such as the Northern Hemisphere or the Mediterranean with its African and Asian coasts."
+,,multi-country,"several countries, less than a continent, including a river basin whose studied area crosses a border. Judged by the area the article studies, not the river's whole basin."
+,,region,"part of one country, including a river basin, lake basin or landform basin inside one country."
+,,station,"one station, site or point."
+Datasets,,,
+tab,"The index row's tab, by its code: D2F drought with rain or flooding, DH drought with heatwave, DC drought with cold wave, HR heatwave with rain, CR cold wave with rain, OC other combinations. Example: DH.",,
+row,The index row's number in that tab. An index computed from several datasets has several rows here. Example: 124.,,
+doi,The article's DOI. Example: 10.1007/s00477-026-03359-z.,,
+dataset,"The dataset's name and version as its provider writes them, or the article's name for it where the provider's could not be confirmed. Example: ERA5-Land.",,
+kind,"The dataset's type, one of the six listed under Data kind (forecast, merged, model, obs, reanalysis, satellite). Example: reanalysis.",,
+variables,"The variables the index takes from this dataset, as listed under Variables. They include the variables used to calculate another one, such as temperature, humidity and wind speed for PET, or the weather that drives a model the study runs for soil moisture. Example: precipitation; temperature; PET.",,
+Input indices,,,
+abbreviation,"The index's short name, as the Inputs column of the index tabs writes it. Example: SPEI.",,
+full name,"The index's full name, in British spelling. Where articles use one abbreviation for different quantities, each full name is followed by the rows that use it. Example: Standardised Precipitation Evapotranspiration Index.",,

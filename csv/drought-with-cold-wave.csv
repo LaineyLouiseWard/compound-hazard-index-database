@@ -1,0 +1,57 @@
+row,citation,authors,year,doi,title,journal,openalex_citations,lead_country,index_name,index_abbrev,hazards,timing,compound_family,time_step,inputs,hazard_quantification,threshold_type,variables,input_type,datasets_used,data_kind,study_region,study_country,spatial_extent
+1,Zhang et al. 2021,Yuqing Zhang; Xiuqin Yang; Changchun Chen,2021,10.1002/joc.7168,"Substantial decrease in concurrent meteorological droughts and consecutive cold events in Huai River Basin, China",International Journal of Climatology,26,China,Concurrent Meteorological Droughts and Consecutive Cold Events,CDCMI,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Cold Wave: temperature","Drought: Fitted distribution
+Cold Wave: Percentile threshold","Drought: Fixed
+Cold Wave: Percentile",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,Huai River Basin,China,region
+2,Vyshkvarkova and Sukhonos 2022,Elena Vyshkvarkova; Olga Sukhonos,2022,10.3390/cli10090133,Compound Extremes of Air Temperature and Precipitation in Eastern Europe,Climate,33,Russia,Cold/Dry,CD,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Drought: precipitation
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,E-OBS v20.0e,in situ,Eastern Europe,Belarus; Bulgaria; Estonia; Georgia; Latvia; Lithuania; Moldova; Romania; Russia; Ukraine,multi-country
+3,Lu et al. 2023,Qingao Lu; Yuandong Zhang; Bochao Song; Hui Shao; Xiaorui Tian; Shirong Liu,2023,10.1016/j.ecolind.2023.111253,The responses of ecological indicators to compound extreme climate indices in Southwestern China,Ecological Indicators,24,China,Compound Cold-Dry Index,CCD,Drought (MH0401); Cold Wave (MH0502),concurrent,Joint probability; AND,season,"Drought: SPI (precipitation)
+Cold Wave: STI (temperature)","Drought: Fitted distribution
+Cold Wave: Z-score","Drought: None
+Cold Wave: None",precipitation; temperature,indices only,CMA station observations,in situ,Southwest China,China,region
+4,Xu and Zhang 2023,Zong-xue Xu; Rui Zhang,2023,10.1016/j.wse.2022.08.002,Compound extreme events in Yarlung Zangbo River Basin from 1977 to 2018,Water Science and Engineering,7,China,Dry/Cold Compound Extreme Event,none,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,month,"Drought: precipitation
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,CMA station observations,in situ,Yarlung Zangbo River Basin,China,region
+5,Rehana et al. 2024,Shaik Rehana; Vivek Nannaka; Satish Kumar Mummidivarapu,2024,10.1016/j.scitotenv.2024.175164,"Variations of compound warm, dry, wet, and cold climate extremes in India during 1951 to 2014",Science of The Total Environment,13,India,Cold/Dry Extreme,none,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Cold Wave: temperature","Drought: Fitted distribution
+Cold Wave: Percentile threshold","Drought: Fixed
+Cold Wave: Percentile",PET; precipitation; temperature,indices and variables,IMD gridded rainfall; IMD gridded temperature,in situ; in situ,whole country,India,country
+6,Dong et al. 2025,Yunxia Dong; Guimin Liu; Xiaodong Wu; Lin Wang; Haiyan Xu; Sizhong Yang; Tonghua Wu; Evgeny Abakumov; Jun Zhao; Xingyuan Cui; Meiqi Shao,2025,10.3390/rs17010169,Spatiotemporal Variations in Compound Extreme Events and Their Cumulative and Lagged Effects on Vegetation in the Northern Permafrost Regions from 1982 to 2022,Remote Sensing,9,China,Extreme Low Temperature-Drought Compound Event,CD,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Drought: precipitation
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,ERA5,reanalysis,high-latitude permafrost region of the Northern Hemisphere,not applicable,multi-continent
+7,Liu et al. 2025,Yuxin Liu; Jian Fang; Sha Mu; Yihan Zhang; Xiaoli Wang; Lili Lyu,2025,10.1007/s10584-024-03856-6,Evaluation and future projection of compound extreme events in China using CMIP6 models,Climatic Change,17,China,Compound Cold and Dry Event,Cold&Dry,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,month,"Drought: precipitation
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,CPC Global Unified Gauge-Based Analysis of Daily Precipitation; CPC Global Unified Temperature; CMIP6,in situ; in situ; climate simulation,whole country,China,country
+8,Liu et al. 2025,Zhongxian Liu; Rangjian Qiu; Qi Zhang,2025,10.1016/j.agwat.2024.109237,Differences in effects of varying compound extreme temperature and precipitation events on summer maize yield in North China,Agricultural Water Management,22,China,Cold–Dry,none,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,season,"Drought: SPI (precipitation)
+Cold Wave: STI (temperature)","Drought: Fitted distribution
+Cold Wave: Fitted distribution","Drought: Fixed
+Cold Wave: Fixed",precipitation; temperature,indices only,CMA station observations,in situ,North China,China,region
+9,Mirgol et al. 2025,Behnam Mirgol; Bastien Dieppois; Jessica Northey; Lionel Jarlan; Saïd Khabba; Michel Le Page; Jonathan Eden; Job Ekolu; Ikram El Hazdour; Gil Mahe,2025,10.1002/joc.8768,"Interplay Among Recent Trends in Climate Extremes, Vegetation Phenology, and Crop Production in the Southern Mediterranean Region",International Journal of Climatology,6,United Kingdom,Dry and Cold,DC,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Drought: precipitation
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,ERA5-Land,reanalysis,southern Mediterranean region,Algeria; Morocco; Tunisia,multi-country
+10,Zhang et al. 2025,Xia Zhang; Jianping Duan; Francesco Cherubini,2025,10.1007/s00382-025-07816-3,Anthropogenic intensification of concurrent extreme hot and dry days and related vegetation fire probability,Climate Dynamics,2,Norway,Concurrent Extreme Cold-Dry Days,none,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Drought: DEDI (evapotranspiration, PET)
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",evapotranspiration; PET; temperature,indices and variables,ERA5; CMIP6,reanalysis; climate simulation,global land,not applicable,global
+11,Kamruzzaman et al. 2026,Mohammad Kamruzzaman; Mohammed Mainuddin; Fazlul Karim; Shahriar Wahid; H.M. Touhidul Islam; Irfan Ur Rashid; Md. Arifur Rahman Khan; Shamsuddin Shahid,2026,10.1016/j.pdisas.2026.100624,Seasonal variability and oceanic drivers of compound climate extremes in the coastal Ganges Delta (1971-2021),Progress in Disaster Science,0,Bangladesh,Compound Extreme,none,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,month,"Drought: precipitation
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,CRU TS,in situ,coastal Ganges Delta,Bangladesh; India,multi-country
+12,Kumar et al. 2026,Amit Kumar; Amita Kumari; P. Parth Sarthi,2026,10.3389/fenvs.2026.1727541,"Compound extremes: variability, drivers, and coping mechanisms over semi-arid catchments in Central India",Frontiers in Environmental Science,1,United States,Cold and Dry,CEE,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Drought: precipitation
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,IMD gridded rainfall; IMD gridded temperature,in situ; in situ,"Ken River Basin and Betwa River Basin, Central India",India,region
+13,Polychroni et al. 2026,Iliana D. Polychroni; Panagiotis T. Nastos; Maria Hatzaki; John Kapsomenakis,2026,10.1016/j.atmosres.2025.108529,Compound extremes of air temperature and precipitation over the Mediterranean region. Understanding the influence of atmospheric circulation,Atmospheric Research,8,Greece,Cold/Dry Day,CD,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Drought: precipitation
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,E-OBS v19.0e,in situ,wider Mediterranean region,not applicable,multi-continent
+14,Yang et al. 2026,Ruting Yang; Silong Zhang; Xiongpeng Tang; Chao Gao; Haibin Zhang; Xin Yin; Yanli Liu,2026,10.1002/joc.70491,Spatiotemporal Changes and Climate Driving Factors of Compound Precipitation‐Temperature Extreme Events Across Global Land Areas,International Journal of Climatology,0,China,Dry-Cold,DC,Drought (MH0401); Cold Wave (MH0502),concurrent,Threshold exceedance,month,"Drought: precipitation
+Cold Wave: temperature","Drought: Percentile threshold
+Cold Wave: Percentile threshold","Drought: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,CRU TS4.09,in situ,global land,not applicable,global

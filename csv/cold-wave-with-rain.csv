@@ -1,0 +1,49 @@
+row,citation,authors,year,doi,title,journal,openalex_citations,lead_country,index_name,index_abbrev,hazards,timing,compound_family,time_step,inputs,hazard_quantification,threshold_type,variables,input_type,datasets_used,data_kind,study_region,study_country,spatial_extent
+1,Vyshkvarkova and Sukhonos 2022,Elena Vyshkvarkova; Olga Sukhonos,2022,10.3390/cli10090133,Compound Extremes of Air Temperature and Precipitation in Eastern Europe,Climate,33,Russia,Cold/Wet,CW,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Rain: precipitation
+Cold Wave: temperature","Rain: Percentile threshold
+Cold Wave: Percentile threshold","Rain: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,E-OBS v20.0e,in situ,Eastern Europe,Belarus; Bulgaria; Estonia; Georgia; Latvia; Lithuania; Moldova; Romania; Russia; Ukraine,multi-country
+2,Rehana et al. 2024,Shaik Rehana; Vivek Nannaka; Satish Kumar Mummidivarapu,2024,10.1016/j.scitotenv.2024.175164,"Variations of compound warm, dry, wet, and cold climate extremes in India during 1951 to 2014",Science of The Total Environment,13,India,Cold/Wet Extreme,none,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,month,"Rain: SPEI (precipitation, PET)
+Cold Wave: temperature","Rain: Fitted distribution
+Cold Wave: Percentile threshold","Rain: Fixed
+Cold Wave: Percentile",PET; precipitation; temperature,indices and variables,IMD gridded rainfall; IMD gridded temperature,in situ; in situ,whole country,India,country
+3,Dong et al. 2025,Yunxia Dong; Guimin Liu; Xiaodong Wu; Lin Wang; Haiyan Xu; Sizhong Yang; Tonghua Wu; Evgeny Abakumov; Jun Zhao; Xingyuan Cui; Meiqi Shao,2025,10.3390/rs17010169,Spatiotemporal Variations in Compound Extreme Events and Their Cumulative and Lagged Effects on Vegetation in the Northern Permafrost Regions from 1982 to 2022,Remote Sensing,9,China,Extreme Low Temperature-Precipitation Compound Event,CP,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Rain: precipitation
+Cold Wave: temperature","Rain: Percentile threshold
+Cold Wave: Percentile threshold","Rain: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,ERA5,reanalysis,high-latitude permafrost region of the Northern Hemisphere,not applicable,multi-continent
+4,Liu et al. 2025,Yuxin Liu; Jian Fang; Sha Mu; Yihan Zhang; Xiaoli Wang; Lili Lyu,2025,10.1007/s10584-024-03856-6,Evaluation and future projection of compound extreme events in China using CMIP6 models,Climatic Change,17,China,Compound Extreme Precipitation and Low Temperature Event,Pr90&Tn10,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Rain: precipitation
+Cold Wave: temperature","Rain: Percentile threshold
+Cold Wave: Percentile threshold","Rain: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,CPC Global Unified Gauge-Based Analysis of Daily Precipitation; CPC Global Unified Temperature; CMIP6,in situ; in situ; climate simulation,whole country,China,country
+5,Liu et al. 2025,Yuxin Liu; Jian Fang; Sha Mu; Yihan Zhang; Xiaoli Wang; Lili Lyu,2025,10.1007/s10584-024-03856-6,Evaluation and future projection of compound extreme events in China using CMIP6 models,Climatic Change,17,China,Compound Sustained Precipitation and Low Temperature Event,SP&Tn10,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Rain: precipitation
+Cold Wave: temperature","Rain: Fixed threshold
+Cold Wave: Percentile threshold","Rain: Fixed
+Cold Wave: Percentile",precipitation; temperature,variables only,CPC Global Unified Gauge-Based Analysis of Daily Precipitation; CPC Global Unified Temperature; CMIP6,in situ; in situ; climate simulation,whole country,China,country
+6,Liu et al. 2025,Zhongxian Liu; Rangjian Qiu; Qi Zhang,2025,10.1016/j.agwat.2024.109237,Differences in effects of varying compound extreme temperature and precipitation events on summer maize yield in North China,Agricultural Water Management,22,China,Cold–Wet,none,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,season,"Rain: SPI (precipitation)
+Cold Wave: STI (temperature)","Rain: Fitted distribution
+Cold Wave: Fitted distribution","Rain: Fixed
+Cold Wave: Fixed",precipitation; temperature,indices only,CMA station observations,in situ,North China,China,region
+7,Mirgol et al. 2025,Behnam Mirgol; Bastien Dieppois; Jessica Northey; Lionel Jarlan; Saïd Khabba; Michel Le Page; Jonathan Eden; Job Ekolu; Ikram El Hazdour; Gil Mahe,2025,10.1002/joc.8768,"Interplay Among Recent Trends in Climate Extremes, Vegetation Phenology, and Crop Production in the Southern Mediterranean Region",International Journal of Climatology,6,United Kingdom,Wet and Cold,WC,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Rain: precipitation
+Cold Wave: temperature","Rain: Percentile threshold
+Cold Wave: Percentile threshold","Rain: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,ERA5-Land,reanalysis,southern Mediterranean region,Algeria; Morocco; Tunisia,multi-country
+8,Yang et al. 2025,Shuhui Yang; Xue Wang; Jun Guo; Xinyu Chang; Zhangjun Liu; Jingwen Zhang; Shuai Ju,2025,10.3390/w17182713,Trend Analysis of Extreme Precipitation and Its Compound Events with Extreme Temperature Across China,Water,4,China,Low-Temperature—Heavy Rainfall Compound Event,none,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Rain: precipitation
+Cold Wave: temperature","Rain: Fixed threshold
+Cold Wave: Percentile threshold","Rain: Fixed
+Cold Wave: Percentile",precipitation; temperature,variables only,CHM_PRE; China 0.1° near-surface daily temperature dataset,in situ; merged,whole country,China,country
+9,Kamruzzaman et al. 2026,Mohammad Kamruzzaman; Mohammed Mainuddin; Fazlul Karim; Shahriar Wahid; H.M. Touhidul Islam; Irfan Ur Rashid; Md. Arifur Rahman Khan; Shamsuddin Shahid,2026,10.1016/j.pdisas.2026.100624,Seasonal variability and oceanic drivers of compound climate extremes in the coastal Ganges Delta (1971-2021),Progress in Disaster Science,0,Bangladesh,Compound Extreme,none,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,month,"Rain: precipitation
+Cold Wave: temperature","Rain: Percentile threshold
+Cold Wave: Percentile threshold","Rain: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,CRU TS,in situ,coastal Ganges Delta,Bangladesh; India,multi-country
+10,Kumar et al. 2026,Amit Kumar; Amita Kumari; P. Parth Sarthi,2026,10.3389/fenvs.2026.1727541,"Compound extremes: variability, drivers, and coping mechanisms over semi-arid catchments in Central India",Frontiers in Environmental Science,1,United States,Cold and Wet,CEE,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Rain: precipitation
+Cold Wave: temperature","Rain: Percentile threshold
+Cold Wave: Percentile threshold","Rain: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,IMD gridded rainfall; IMD gridded temperature,in situ; in situ,"Ken River Basin and Betwa River Basin, Central India",India,region
+11,Polychroni et al. 2026,Iliana D. Polychroni; Panagiotis T. Nastos; Maria Hatzaki; John Kapsomenakis,2026,10.1016/j.atmosres.2025.108529,Compound extremes of air temperature and precipitation over the Mediterranean region. Understanding the influence of atmospheric circulation,Atmospheric Research,8,Greece,Cold/Wet Day,CW,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,day,"Rain: precipitation
+Cold Wave: temperature","Rain: Percentile threshold
+Cold Wave: Percentile threshold","Rain: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,E-OBS v19.0e,in situ,wider Mediterranean region,not applicable,multi-continent
+12,Yang et al. 2026,Ruting Yang; Silong Zhang; Xiongpeng Tang; Chao Gao; Haibin Zhang; Xin Yin; Yanli Liu,2026,10.1002/joc.70491,Spatiotemporal Changes and Climate Driving Factors of Compound Precipitation‐Temperature Extreme Events Across Global Land Areas,International Journal of Climatology,0,China,Wet-Cold,WC,Rain (MH0402); Cold Wave (MH0502),concurrent,Threshold exceedance,month,"Rain: precipitation
+Cold Wave: temperature","Rain: Percentile threshold
+Cold Wave: Percentile threshold","Rain: Percentile
+Cold Wave: Percentile",precipitation; temperature,variables only,CRU TS4.09,in situ,global land,not applicable,global

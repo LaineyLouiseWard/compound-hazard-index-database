@@ -1,0 +1,536 @@
+tab,row,doi,dataset,kind,variables
+D2F,1,10.1029/98gl52511,"Hansen and Lebedeff (1987, updated) gridded temperature",in situ,temperature
+D2F,1,10.1029/98gl52511,Dai et al. (1997) gridded precipitation,in situ,precipitation
+D2F,1,10.1029/98gl52511,Global Soil Texture and Derived Water-Holding Capacities (Webb et al.),in situ,soil moisture
+D2F,2,10.1175/jhm-386.1,"gridded precipitation (Dai et al. 1997, Chen et al. 2002)",in situ,precipitation
+D2F,2,10.1175/jhm-386.1,CRUTEM2,in situ,temperature
+D2F,2,10.1175/jhm-386.1,Global Soil Texture and Derived Water-Holding Capacities (Webb et al.),in situ,soil moisture
+D2F,3,10.1007/s11434-006-2060-x,CMA station observations,in situ,precipitation
+D2F,4,10.1029/2010jd015541,"merged precipitation (Dai et al. 1997, Chen et al. 2002, GPCP v2.1)",merged,precipitation
+D2F,4,10.1029/2010jd015541,CRUTEM3,in situ,temperature
+D2F,4,10.1029/2010jd015541,NCEP/NCAR reanalysis,reanalysis,humidity; wind speed
+D2F,4,10.1029/2010jd015541,CLM3,reanalysis,PET
+D2F,4,10.1029/2010jd015541,Dai et al. (2006) cloud cover,in situ,PET
+D2F,5,10.3390/w7051943,CMA station observations,in situ,precipitation
+D2F,6,10.1002/joc.4530,CMA station observations,in situ,precipitation
+D2F,7,10.2166/nh.2016.266,Hydrology Bureau of Jiangxi Province station observations,in situ,streamflow
+D2F,8,10.1007/s00703-017-0528-7,CMA station observations,in situ,precipitation
+D2F,9,10.1007/s11442-018-1540-7,CMA station observations,in situ,precipitation
+D2F,10,10.1016/j.quaint.2019.01.034,CMA station observations,in situ,precipitation
+D2F,11,10.3390/w11040652,CMA station observations,in situ,precipitation
+D2F,11,10.3390/w11040652,CMIP5,climate simulation,precipitation
+D2F,12,10.1007/s00704-020-03302-4,CMA station observations,in situ,precipitation
+D2F,13,10.5194/esd-11-251-2020,Dai Global Palmer Drought Severity Index (PDSI),merged,precipitation; PET
+D2F,14,10.1016/j.jhydrol.2021.126179,CMA station observations,in situ,precipitation
+D2F,15,10.3390/w13172384,CMA station observations,in situ,precipitation
+D2F,16,10.1016/j.ejrh.2022.101147,CMA station observations,in situ,precipitation
+D2F,17,10.1002/joc.7598,China Surface Climate Data Daily Dataset (V3.0),in situ,precipitation; PET
+D2F,18,10.1016/j.atmosres.2022.106087,CMA 0.25° gridded daily precipitation,in situ,precipitation
+D2F,19,10.1002/joc.7850,CMA station observations,in situ,precipitation
+D2F,20,10.1016/j.scitotenv.2023.162529,CMA 0.5° gridded daily precipitation (V2.0),in situ,precipitation
+D2F,20,10.1016/j.scitotenv.2023.162529,GLDAS,reanalysis,soil moisture
+D2F,21,10.1016/j.scitotenv.2023.167088,ERA5-Land,reanalysis,precipitation
+D2F,22,10.1016/j.ecolind.2023.111106,Annual Hydrological Report of P.R. China station observations,in situ,streamflow
+D2F,23,10.1016/j.agwat.2023.108313,CMA station observations,in situ,precipitation; temperature; humidity
+D2F,24,10.1016/j.scitotenv.2023.161707,CMA 0.5° gridded monthly precipitation (V2.0),in situ,precipitation
+D2F,24,10.1016/j.scitotenv.2023.161707,CMIP6,climate simulation,precipitation
+D2F,25,10.1016/j.jhydrol.2023.129875,SWAT,climate simulation,streamflow
+D2F,25,10.1016/j.jhydrol.2023.129875,CMIP5,climate simulation,precipitation; temperature; wind speed; humidity
+D2F,26,10.1016/j.scitotenv.2023.162822,CMA station observations,in situ,precipitation; temperature; PET
+D2F,26,10.1016/j.scitotenv.2023.162822,NEX-GDDP-CMIP6,climate simulation,precipitation; temperature; PET
+D2F,27,10.1016/j.scitotenv.2023.162822,CMA station observations,in situ,precipitation; temperature; PET
+D2F,27,10.1016/j.scitotenv.2023.162822,NEX-GDDP-CMIP6,climate simulation,precipitation; temperature; PET
+D2F,28,10.3389/fenvs.2023.1142259,China Surface Climate Data Daily Dataset (V3.0),in situ,precipitation
+D2F,29,10.1016/j.ejrh.2024.102030,CMA station observations,in situ,precipitation
+D2F,30,10.1038/s41612-024-00808-w,CMIP6,climate simulation,soil moisture
+D2F,30,10.1038/s41612-024-00808-w,ERA5,reanalysis,soil moisture
+D2F,30,10.1038/s41612-024-00808-w,SMAP L4 v7,reanalysis,soil moisture
+D2F,31,10.1016/j.wace.2024.100737,CMA station observations,in situ,precipitation; temperature
+D2F,32,10.1016/j.jhydrol.2024.130999,"Bureau of Hydrology, Changjiang Water Resources Commission and Hubei Provincial Meteorological Bureau station observations",in situ,precipitation
+D2F,33,10.1029/2023ef003632,CMIP6,climate simulation,precipitation; temperature
+D2F,34,10.1080/19475705.2024.2383779,WRF,climate simulation,precipitation
+D2F,34,10.1080/19475705.2024.2383779,CORDEX,climate simulation,precipitation
+D2F,34,10.1080/19475705.2024.2383779,1 km monthly temperature and precipitation dataset for China,in situ,precipitation
+D2F,35,10.3390/w16030498,CMA station observations,in situ,precipitation
+D2F,36,10.59717/j.xinn-geo.2024.100113,GPCC,in situ,precipitation
+D2F,36,10.59717/j.xinn-geo.2024.100113,CMIP6,climate simulation,precipitation
+D2F,36,10.59717/j.xinn-geo.2024.100113,CMIP6,climate simulation,precipitation
+D2F,37,10.1175/jhm-d-24-0168.1,CMA station observations,in situ,precipitation
+D2F,38,10.1175/jhm-d-24-0168.1,Annual Hydrological Report of P.R. China station observations,in situ,streamflow
+D2F,39,10.1016/j.atmosres.2025.107926,ERA5-Land,reanalysis,precipitation; soil moisture
+D2F,40,10.1016/j.atmosres.2024.107892,CMA station observations,in situ,precipitation
+D2F,41,10.1016/j.atmosres.2025.108263,CMA station observations,in situ,precipitation
+D2F,42,10.1007/s00382-025-07885-4,CN05.1,in situ,precipitation
+D2F,42,10.1007/s00382-025-07885-4,ISIMIP3b,climate simulation,precipitation
+D2F,43,10.1016/j.atmosres.2025.108185,National Cryosphere Desert Data Center station observations,in situ,precipitation
+D2F,44,10.1016/j.ecoinf.2025.103214,CHM_PRE,in situ,precipitation
+D2F,45,10.1016/j.watres.2025.124433,1 km monthly temperature and precipitation dataset for China,in situ,precipitation; temperature; PET
+D2F,46,10.5194/hess-30-4437-2026,ERA5-Land,reanalysis,precipitation; soil moisture
+D2F,47,10.1038/s43247-026-03371-9,MSWEP v2.8,merged,precipitation
+D2F,47,10.1038/s43247-026-03371-9,ERA5,reanalysis,soil moisture
+D2F,47,10.1038/s43247-026-03371-9,CMIP6,climate simulation,precipitation; soil moisture
+D2F,48,10.1016/j.agwat.2026.110266,ERA5-Land,reanalysis,precipitation; soil moisture
+D2F,49,10.3390/cli14080163,ERA5,reanalysis,precipitation; PET
+D2F,50,10.1016/j.atmosres.2026.108887,CMA station observations,in situ,precipitation
+D2F,51,10.1016/j.jclepro.2025.147392,1 km monthly temperature and precipitation dataset for China,in situ,precipitation
+D2F,52,10.3390/w18091053,SPEI-GD,reanalysis,precipitation; PET
+D2F,53,10.3390/rs18132122,CMA 0.25° gridded daily precipitation (V2.0),in situ,precipitation
+D2F,54,10.1016/j.ejrh.2026.103977,Hydrology Bureau of the Yangtze River Water Resources Commission station observations,in situ,lake water level
+D2F,55,10.1016/j.jhydrol.2025.134572,1 km monthly temperature and precipitation dataset for China,in situ,precipitation
+D2F,55,10.1016/j.jhydrol.2025.134572,1 km monthly potential evapotranspiration dataset for China,in situ,PET
+D2F,56,10.3390/atmos17040412,RESDC station observations,in situ,precipitation; PET
+D2F,57,10.1016/j.accre.2026.08.006,China Surface Climate Data Daily Dataset (V3.0),in situ,precipitation
+DH,1,10.1088/1748-9326/ab1ec7,CMA 0.5° gridded monthly precipitation and temperature,in situ,precipitation; temperature
+DH,2,10.1002/asl.947,CMA station observations,in situ,precipitation; temperature
+DH,3,10.1002/asl.947,CMA station observations,in situ,precipitation; temperature
+DH,4,10.1002/joc.6116,ERA-Interim,reanalysis,evapotranspiration; soil moisture
+DH,4,10.1002/joc.6116,GLDAS-2,reanalysis,evapotranspiration; soil moisture
+DH,4,10.1002/joc.6116,CMA station observations,in situ,temperature
+DH,5,10.3390/w12123543,UERRA,reanalysis,precipitation; temperature
+DH,6,10.1007/s00704-020-03317-x,NOAA NCDC climate division data,in situ,precipitation; temperature
+DH,7,10.1029/2019ea000836,CN05.1,in situ,precipitation; temperature
+DH,7,10.1029/2019ea000836,CMIP5,climate simulation,precipitation; temperature
+DH,8,10.1029/2019jd031943,GPCC Full Data Daily v2018,in situ,precipitation
+DH,8,10.1029/2019jd031943,CPC Global Unified Temperature,in situ,temperature
+DH,8,10.1029/2019jd031943,ERA5,reanalysis,precipitation; temperature
+DH,8,10.1029/2019jd031943,Global Soil Texture and Derived Water-Holding Capacities (Webb et al.),in situ,soil moisture
+DH,9,10.1016/j.envint.2019.105276,ERA5,reanalysis,temperature
+DH,9,10.1016/j.envint.2019.105276,LISFLOOD-SFO,reanalysis,soil moisture
+DH,10,10.1016/j.jhydrol.2020.124580,CMA 0.5° gridded monthly precipitation and temperature,in situ,precipitation; temperature
+DH,11,10.1016/j.jhydrol.2020.124580,CMA 0.5° gridded monthly precipitation and temperature,in situ,precipitation; temperature
+DH,12,10.1016/j.wace.2020.100295,CMA station observations,in situ,precipitation; temperature
+DH,13,10.1038/s41598-020-71312-3,CMA station observations,in situ,temperature
+DH,13,10.1038/s41598-020-71312-3,National Climate Center MCI dataset,in situ,precipitation
+DH,14,10.1002/joc.6555,ERA-Interim,reanalysis,evapotranspiration; soil moisture; temperature
+DH,14,10.1002/joc.6555,ERA-20C,reanalysis,evapotranspiration; soil moisture; temperature
+DH,14,10.1002/joc.6555,20CRv2c,reanalysis,evapotranspiration; soil moisture; temperature
+DH,14,10.1002/joc.6555,GLDAS-2,reanalysis,evapotranspiration; soil moisture; temperature
+DH,15,10.1016/j.jhydrol.2021.126728,CRU TS4.03,in situ,precipitation; PET; temperature
+DH,16,10.1016/j.jhydrol.2021.126728,CRU TS4.03,in situ,precipitation; temperature
+DH,17,10.1016/j.jhydrol.2021.126728,CRU TS4.03,in situ,precipitation; PET; temperature
+DH,18,10.3390/su132212774,CN05.1,in situ,precipitation; temperature
+DH,19,10.5194/hess-25-1587-2021,CMA station observations,in situ,precipitation; temperature; humidity; wind speed
+DH,19,10.5194/hess-25-1587-2021,CMIP5,climate simulation,precipitation; temperature; humidity; wind speed
+DH,20,10.1088/1748-9326/ac188f,CMIP6,climate simulation,precipitation; temperature
+DH,20,10.1088/1748-9326/ac188f,CRU TS4.04,in situ,precipitation; temperature
+DH,21,10.1029/2020GL090617,GPCC,in situ,precipitation
+DH,21,10.1029/2020GL090617,CPC Global Unified Temperature,in situ,temperature
+DH,21,10.1029/2020GL090617,Berkeley Earth Surface Temperature,in situ,temperature
+DH,21,10.1029/2020GL090617,ERA5,reanalysis,precipitation; temperature
+DH,21,10.1029/2020GL090617,Global Soil Texture and Derived Water-Holding Capacities (Webb et al.),in situ,soil moisture
+DH,22,10.1061/(ASCE)HE.1943-5584.0002101,GLDAS-2.0,reanalysis,precipitation; soil moisture; temperature
+DH,23,10.1029/2021GL096181,ERA5,reanalysis,precipitation; temperature
+DH,23,10.1029/2021GL096181,CRU TS,in situ,precipitation; temperature
+DH,24,10.3390/land10101021,CMA station observations,in situ,precipitation; temperature
+DH,24,10.3390/land10101021,ERA5,reanalysis,precipitation; temperature
+DH,25,10.1016/j.jhydrol.2022.128296,Inner Mongolia Meteorological Bureau station observations,in situ,precipitation; temperature
+DH,26,10.3390/rs14163977,Inner Mongolia Meteorological Bureau station observations,in situ,precipitation; temperature
+DH,27,10.1007/s13351-022-1112-8,CN05.1,in situ,temperature; precipitation
+DH,27,10.1007/s13351-022-1112-8,CMIP6,climate simulation,temperature; precipitation
+DH,27,10.1007/s13351-022-1112-8,CMIP6,climate simulation,temperature; precipitation
+DH,28,10.1016/j.jhydrol.2022.128499,CN05.1,in situ,precipitation; temperature
+DH,29,10.3390/rs14071678,CMA 0.5° gridded monthly precipitation and temperature (V2.0),in situ,precipitation; temperature
+DH,29,10.3390/rs14071678,CRU TS4.03,in situ,precipitation; temperature
+DH,29,10.3390/rs14071678,ISIMIP,climate simulation,precipitation; temperature
+DH,30,10.1371/journal.pone.0264980,CMA station observations,in situ,precipitation; temperature
+DH,30,10.1371/journal.pone.0264980,CanESM2-LE,climate simulation,precipitation; temperature
+DH,30,10.1371/journal.pone.0264980,CESM-LE,climate simulation,precipitation; temperature
+DH,31,10.3390/cli10090133,E-OBS v20.0e,in situ,precipitation; temperature
+DH,32,10.1007/s00704-021-03797-5,CRU TS4.03,in situ,precipitation
+DH,32,10.1007/s00704-021-03797-5,GLDAS-2,reanalysis,temperature
+DH,33,10.1016/j.agwat.2022.107918,CMA station observations,in situ,precipitation; temperature
+DH,34,10.1029/2022GL102493,CMIP6,climate simulation,precipitation; temperature
+DH,35,10.1029/2022GL102493,CMIP6,climate simulation,precipitation; temperature
+DH,36,10.1002/joc.8275,1 km monthly temperature and precipitation dataset for China,in situ,precipitation; temperature
+DH,36,10.1002/joc.8275,CMA 0.5° gridded daily precipitation (V2.0),in situ,precipitation; temperature
+DH,36,10.1002/joc.8275,LZU0025,in situ,precipitation; temperature
+DH,37,10.1016/j.atmosres.2022.106474,CMA station observations,in situ,precipitation; temperature
+DH,38,10.1007/s11069-023-06115-6,BoM station observations,in situ,precipitation; temperature
+DH,39,10.1007/s11069-023-06115-6,BoM station observations,in situ,precipitation; temperature
+DH,40,10.1029/2023EF003786,NEX-GDDP-CMIP6,climate simulation,precipitation; temperature
+DH,41,10.1016/j.ecolind.2023.111253,CMA station observations,in situ,temperature; precipitation
+DH,42,10.1002/joc.8203,IMD gridded rainfall,in situ,precipitation
+DH,42,10.1002/joc.8203,IMD gridded temperature,in situ,temperature
+DH,42,10.1002/joc.8203,CMIP6,climate simulation,precipitation; temperature
+DH,43,10.1002/joc.8203,IMD gridded rainfall,in situ,precipitation
+DH,43,10.1002/joc.8203,IMD gridded temperature,in situ,PET; temperature
+DH,43,10.1002/joc.8203,CMIP6,climate simulation,PET; precipitation; temperature
+DH,44,10.1002/joc.8203,IMD gridded rainfall,in situ,precipitation
+DH,44,10.1002/joc.8203,IMD gridded temperature,in situ,temperature
+DH,44,10.1002/joc.8203,CMIP6,climate simulation,precipitation; temperature
+DH,45,10.1002/joc.8203,IMD gridded rainfall,in situ,precipitation
+DH,45,10.1002/joc.8203,IMD gridded temperature,in situ,PET; temperature
+DH,45,10.1002/joc.8203,CMIP6,climate simulation,PET; precipitation; temperature
+DH,46,10.1016/j.atmosres.2023.106700,CN05.1,in situ,precipitation; temperature; humidity; wind speed
+DH,47,10.1016/j.wace.2023.100632,Berkeley Earth Surface Temperature,in situ,temperature
+DH,47,10.1016/j.wace.2023.100632,CPC Global Unified Temperature,in situ,temperature
+DH,47,10.1016/j.wace.2023.100632,CRU sc-PDSI,in situ,precipitation; PET
+DH,48,10.3390/w16010089,China Surface Climate Data Daily Dataset (V3.0),in situ,precipitation; temperature; wind speed; humidity
+DH,49,10.1016/j.jhydrol.2023.130387,CRU TS4.06,in situ,precipitation; temperature
+DH,50,10.1016/j.jhydrol.2023.130387,CRU TS4.06,in situ,precipitation; temperature
+DH,51,10.1016/j.jhydrol.2023.130387,CRU TS4.06,in situ,precipitation; temperature
+DH,52,10.1016/j.jhydrol.2022.128852,1 km monthly temperature and precipitation dataset for China,in situ,precipitation; temperature
+DH,53,10.1002/joc.8595,ERA5,reanalysis,precipitation; PET; temperature
+DH,54,10.1038/s41612-024-00720-3,CMA station observations,in situ,temperature; precipitation
+DH,54,10.1038/s41612-024-00720-3,CMIP6,climate simulation,temperature; precipitation
+DH,55,10.1007/s42865-024-00067-w,EURO-CORDEX,climate simulation,temperature; precipitation
+DH,55,10.1007/s42865-024-00067-w,MERIDA,reanalysis,temperature; precipitation
+DH,56,10.1038/s43247-024-01352-4,CMIP6,climate simulation,precipitation; temperature
+DH,57,10.1038/s43247-024-01352-4,CMIP6,climate simulation,runoff; temperature
+DH,58,10.1038/s43247-024-01352-4,CMIP6,climate simulation,soil moisture; temperature
+DH,59,10.1038/s43247-024-01352-4,CMIP6,climate simulation,precipitation; runoff; soil moisture; temperature
+DH,60,10.1016/j.atmosres.2023.107160,CMA 0.5° gridded daily precipitation and temperature (V2.0),in situ,precipitation; temperature
+DH,61,10.1016/j.atmosres.2024.107605,IMD gridded rainfall,in situ,precipitation
+DH,61,10.1016/j.atmosres.2024.107605,GMFD,merged,temperature
+DH,61,10.1016/j.atmosres.2024.107605,NEX-GDDP,climate simulation,precipitation; temperature
+DH,62,10.1016/j.eja.2023.127030,CMIP6,climate simulation,precipitation; temperature
+DH,63,10.1016/j.scitotenv.2023.167934,China Surface Climate Data Daily Dataset (V3.0),in situ,precipitation; PET; temperature
+DH,64,10.1016/j.ejrh.2024.101838,CN05.1,in situ,precipitation; temperature; humidity; wind speed; PET
+DH,65,10.1007/s00382-023-06927-z,CMA station observations,in situ,precipitation; temperature
+DH,66,10.1088/1748-9326/ad0efe,PRISM,in situ,precipitation; temperature
+DH,66,10.1088/1748-9326/ad0efe,ERA5-Land,reanalysis,precipitation; temperature
+DH,66,10.1088/1748-9326/ad0efe,CMIP6,climate simulation,precipitation; temperature
+DH,67,10.1088/1748-9326/ad0efe,PRISM,in situ,precipitation; temperature
+DH,67,10.1088/1748-9326/ad0efe,ERA5-Land,reanalysis,precipitation; temperature
+DH,67,10.1088/1748-9326/ad0efe,CMIP6,climate simulation,precipitation; temperature
+DH,68,10.1016/j.scitotenv.2024.175164,IMD gridded rainfall,in situ,precipitation
+DH,68,10.1016/j.scitotenv.2024.175164,IMD gridded temperature,in situ,temperature; PET
+DH,69,10.5194/hess-28-2065-2024,RMI Uccle station observations,in situ,precipitation; temperature
+DH,70,10.5194/hess-28-2065-2024,RMI Uccle station observations,in situ,precipitation; temperature
+DH,71,10.5194/hess-28-2065-2024,RMI Uccle station observations,in situ,precipitation; temperature
+DH,72,10.5194/hess-28-2065-2024,RMI Uccle station observations,in situ,precipitation; temperature
+DH,73,10.1016/j.scitotenv.2024.174834,CMA station observations,in situ,precipitation; temperature
+DH,74,10.1061/JHYEFF.HEENG-6026,IMD station observations,in situ,precipitation; temperature
+DH,74,10.1061/JHYEFF.HEENG-6026,CWC station observations,in situ,runoff
+DH,74,10.1061/JHYEFF.HEENG-6026,CORDEX,climate simulation,precipitation; temperature; runoff
+DH,75,10.1016/j.jenvman.2024.121624,ERA5,reanalysis,humidity; temperature; vapour pressure deficit
+DH,76,10.1016/j.ejrh.2024.101769,CRU TS4.07,in situ,precipitation; PET; temperature
+DH,77,10.1016/j.gloplacha.2024.104427,CMIP6,climate simulation,precipitation; temperature
+DH,78,10.1016/j.ecolind.2024.112735,CMA station observations,in situ,temperature
+DH,78,10.1016/j.ecolind.2024.112735,National Climate Center MCI dataset,in situ,precipitation; PET
+DH,79,10.1088/1748-9326/ad8c6a,CN05.1,in situ,precipitation; temperature
+DH,79,10.1088/1748-9326/ad8c6a,ERA5-Land,reanalysis,precipitation; temperature
+DH,79,10.1088/1748-9326/ad8c6a,CESM2,climate simulation,precipitation; temperature
+DH,79,10.1088/1748-9326/ad8c6a,MPI-ESM1.2-HR,climate simulation,precipitation; temperature
+DH,80,10.1007/s13753-024-00585-3,CMA station observations,in situ,precipitation; temperature; humidity; wind speed
+DH,81,10.3390/atmos17010022,CMA station observations,in situ,precipitation; temperature
+DH,82,10.3390/f16071146,GPRChinaTemp1km,in situ,temperature
+DH,82,10.3390/f16071146,1 km monthly temperature and precipitation dataset for China,in situ,precipitation
+DH,82,10.3390/f16071146,1 km monthly potential evapotranspiration dataset for China,in situ,PET
+DH,83,10.1088/1748-9326/adc8bd,QldFCP-2,climate simulation,precipitation; temperature
+DH,83,10.1088/1748-9326/adc8bd,AGCD,in situ,precipitation; temperature
+DH,84,10.1088/1748-9326/adc8bd,QldFCP-2,climate simulation,precipitation; temperature
+DH,84,10.1088/1748-9326/adc8bd,AGCD,in situ,precipitation; temperature
+DH,84,10.1088/1748-9326/adc8bd,AWRA-L v7,reanalysis,PET
+DH,85,10.3390/rs17010169,ERA5,reanalysis,precipitation; temperature
+DH,86,10.1080/19475705.2025.2575359,China Surface Climate Data Daily Dataset (V3.0),in situ,precipitation; temperature
+DH,86,10.1080/19475705.2025.2575359,CRU TS,in situ,PET
+DH,87,10.1016/j.agwat.2025.109573,AGCD,in situ,temperature
+DH,87,10.1016/j.agwat.2025.109573,AWRA-L,reanalysis,soil moisture
+DH,87,10.1016/j.agwat.2025.109573,National Hydrological Projections (NHP) CMIP5 GCM ensemble,climate simulation,soil moisture; temperature
+DH,88,10.1016/j.jhydrol.2025.133166,MK-PRISM v2.1,in situ,precipitation; temperature
+DH,89,10.1002/ps.70112,1 km monthly temperature and precipitation dataset for China,in situ,precipitation; temperature
+DH,89,10.1002/ps.70112,China 0.1° near-surface daily temperature dataset,merged,temperature
+DH,89,10.1002/ps.70112,1 km monthly potential evapotranspiration dataset for China,in situ,PET
+DH,90,10.1016/j.jhydrol.2025.133898,CMA station observations,in situ,temperature
+DH,90,10.1016/j.jhydrol.2025.133898,SPEIbase v2.9,in situ,precipitation; PET
+DH,90,10.1016/j.jhydrol.2025.133898,"GRACE/GRACE-FO TWSA (CSR, JPL, GSFC)",satellite,terrestrial water storage
+DH,91,10.1016/j.scitotenv.2025.180541,ERA5-Land,reanalysis,precipitation; temperature
+DH,92,10.1080/17538947.2025.2514709,CN05.1,in situ,precipitation; temperature
+DH,92,10.1080/17538947.2025.2514709,China Meteorological Forcing Dataset (CMFD),merged,humidity
+DH,93,10.3390/rs17091655,MYD11A1 v6.1,satellite,land surface temperature
+DH,93,10.3390/rs17091655,MOD11A1 v6.1,satellite,land surface temperature
+DH,93,10.3390/rs17091655,Hydro-JULES global high-resolution drought datasets,merged,PET; precipitation
+DH,94,10.1007/s00704-024-05228-7,China Surface Climate Data Daily Dataset (V3.0),in situ,temperature; precipitation
+DH,95,10.1016/j.fcr.2025.110161,CMA station observations,in situ,precipitation; temperature
+DH,96,10.3390/hydrology13010016,CMA station observations,in situ,precipitation; temperature
+DH,96,10.3390/hydrology13010016,ERA5-Land,reanalysis,precipitation; temperature
+DH,97,10.1002/joc.8773,ERA5,reanalysis,humidity; PET; precipitation; temperature; wind speed
+DH,98,10.1007/s10584-024-03856-6,CPC Global Unified Gauge-Based Analysis of Daily Precipitation,in situ,precipitation
+DH,98,10.1007/s10584-024-03856-6,CPC Global Unified Temperature,in situ,temperature
+DH,98,10.1007/s10584-024-03856-6,CMIP6,climate simulation,precipitation; temperature
+DH,99,10.1016/j.agwat.2024.109237,CMA station observations,in situ,precipitation; temperature
+DH,100,10.1016/j.jhydrol.2025.133515,CN05.1,in situ,precipitation; temperature
+DH,101,10.3389/fenvs.2025.1597553,SPEIbase v2.5,in situ,precipitation; PET
+DH,101,10.3389/fenvs.2025.1597553,CRU TS4.03,in situ,temperature
+DH,102,10.3390/atmos16050568,HRLT,in situ,temperature
+DH,102,10.3390/atmos16050568,multi-scale daily SPI and SPEI raster dataset over China,merged,precipitation
+DH,103,10.1029/2025wr040174,ERA5,reanalysis,soil moisture; evapotranspiration; PET; temperature
+DH,103,10.1029/2025wr040174,ERFS,forecast,precipitation; temperature
+DH,104,10.1016/j.jag.2025.104987,E-OBS v30.0e,in situ,temperature; precipitation
+DH,105,10.1002/joc.8768,ERA5-Land,reanalysis,precipitation; temperature
+DH,106,10.1016/j.wace.2025.100756,ERA5-Land,reanalysis,precipitation; temperature
+DH,107,10.1016/j.scitotenv.2025.179433,ERA5,reanalysis,precipitation; temperature
+DH,108,10.1016/j.gloplacha.2025.104962,CRU TS,in situ,temperature
+DH,108,10.1016/j.gloplacha.2025.104962,GLDAS,reanalysis,soil moisture
+DH,108,10.1016/j.gloplacha.2025.104962,CMIP6,climate simulation,soil moisture; temperature
+DH,109,10.1016/j.jhydrol.2025.133387,CRU TS4.05,in situ,precipitation; temperature
+DH,110,10.1007/s00704-025-05599-5,IMD station observations,in situ,precipitation; temperature
+DH,110,10.1007/s00704-025-05599-5,CMIP6,climate simulation,precipitation; temperature
+DH,111,10.1016/j.hydroa.2024.100196,IMD gridded rainfall,in situ,precipitation; temperature
+DH,112,10.1088/1748-9326/adad01,CMIP6,climate simulation,precipitation; temperature
+DH,112,10.1088/1748-9326/adad01,CPC Global Unified Temperature,in situ,temperature
+DH,112,10.1088/1748-9326/adad01,CRU TS4.05,in situ,precipitation
+DH,113,10.1088/1748-9326/adad01,CMIP6,climate simulation,humidity; precipitation; temperature; wind speed
+DH,113,10.1088/1748-9326/adad01,CPC Global Unified Temperature,in situ,temperature
+DH,113,10.1088/1748-9326/adad01,CRU TS4.05,in situ,precipitation; PET
+DH,114,10.1109/JSTARS.2025.3610155,ERA5,reanalysis,temperature; soil moisture
+DH,114,10.1109/JSTARS.2025.3610155,CMIP6,climate simulation,temperature; soil moisture
+DH,115,10.3390/su17146569,CMA station observations,in situ,temperature; precipitation
+DH,116,10.1007/s00477-025-02992-4,CMA station observations,in situ,precipitation; temperature
+DH,117,10.1016/j.ecolind.2025.113880,CMIP6,climate simulation,precipitation; temperature
+DH,118,10.1007/s00382-025-07816-3,ERA5,reanalysis,evapotranspiration; PET; temperature
+DH,118,10.1007/s00382-025-07816-3,CMIP6,climate simulation,evapotranspiration; PET; temperature
+DH,119,10.1016/j.ejrh.2025.102754,CMA station observations,in situ,precipitation; temperature
+DH,120,10.1016/j.atmosres.2025.108111,CMA 0.5° gridded monthly precipitation and temperature,in situ,precipitation; temperature
+DH,121,10.1016/j.atmosres.2024.107795,NEX-GDDP-CMIP6,climate simulation,precipitation; temperature; humidity; wind speed
+DH,121,10.1016/j.atmosres.2024.107795,CN05.1,in situ,precipitation; temperature; humidity; wind speed
+DH,121,10.1016/j.atmosres.2024.107795,CMIP6 greenhouse gas concentrations (University of Melbourne),climate simulation,PET
+DH,122,10.1007/s11069-025-07850-8,CHIRPS,merged,precipitation
+DH,122,10.1007/s11069-025-07850-8,ERA5-Land,reanalysis,PET
+DH,122,10.1007/s11069-025-07850-8,SMAP L4,reanalysis,soil moisture
+DH,122,10.1007/s11069-025-07850-8,GLDAS-2.1,reanalysis,soil moisture
+DH,122,10.1007/s11069-025-07850-8,MODIS NDVI,satellite,NDVI
+DH,122,10.1007/s11069-025-07850-8,MOD11A1,satellite,land surface temperature
+DH,123,10.1002/joc.70306,ERA5-Land,reanalysis,soil moisture
+DH,123,10.1002/joc.70306,ERA5,reanalysis,temperature
+DH,124,10.1007/s00477-026-03359-z,ERA5-Land,reanalysis,precipitation; temperature; PET
+DH,125,10.1016/j.jhydrol.2026.136149,ERA5-Land,reanalysis,precipitation; PET; temperature
+DH,126,10.1007/s00704-026-06370-0,PMD station observations,in situ,temperature; precipitation
+DH,127,10.1007/s00704-026-06370-0,PMD station observations,in situ,temperature; precipitation
+DH,128,10.1016/j.ejrh.2026.103632,ERA5-Land,reanalysis,soil moisture
+DH,128,10.1016/j.ejrh.2026.103632,MOD11A1 v6,satellite,land surface temperature
+DH,129,10.1007/s00382-026-08382-y,CHIRPS v2.0,merged,precipitation
+DH,129,10.1007/s00382-026-08382-y,ERA5-Land,reanalysis,temperature
+DH,129,10.1007/s00382-026-08382-y,ANA station observations,in situ,river water level
+DH,130,10.1016/j.jag.2025.105023,Hydro-JULES global high-resolution drought datasets,merged,precipitation; PET
+DH,130,10.1016/j.jag.2025.105023,1 km monthly temperature and precipitation dataset for China,in situ,temperature; precipitation
+DH,131,10.1002/joc.70271,CMA station observations,in situ,precipitation; temperature
+DH,132,10.1007/s13753-026-00707-z,CMA station observations,in situ,precipitation; temperature; PET
+DH,133,10.1080/15481603.2026.2741443,ERA5-Land,reanalysis,temperature
+DH,133,10.1080/15481603.2026.2741443,SPEIbase v2.11,in situ,precipitation; PET
+DH,134,10.1088/2752-5295/ae1ce0,HERA,merged,precipitation; temperature
+DH,135,10.1016/j.atmosres.2026.109195,SPEIbase,in situ,precipitation; PET
+DH,135,10.1016/j.atmosres.2026.109195,Dai Global Palmer Drought Severity Index (PDSI),merged,precipitation; PET
+DH,135,10.1016/j.atmosres.2026.109195,G-RUN ENSEMBLE,reanalysis,runoff
+DH,135,10.1016/j.atmosres.2026.109195,CRU TS4.08,in situ,temperature
+DH,136,10.1016/j.jhydrol.2026.136480,ERA5-Land,reanalysis,precipitation; PET; temperature
+DH,137,10.1007/s41748-025-00575-5,ERA5,reanalysis,precipitation; temperature; PET
+DH,137,10.1007/s41748-025-00575-5,CMIP6,climate simulation,precipitation; temperature; PET
+DH,138,10.1029/2026EF008496,CRU TS4.08,in situ,precipitation; temperature
+DH,139,10.1029/2025EF007084,ERA5,reanalysis,precipitation; temperature
+DH,140,10.1029/2025EF007084,ERA5,reanalysis,precipitation; soil temperature
+DH,141,10.1029/2025EF007084,ERA5,reanalysis,precipitation; temperature
+DH,142,10.1029/2025EF007084,ERA5,reanalysis,precipitation; temperature; soil temperature
+DH,143,10.1029/2025EF007084,ERA5,reanalysis,soil moisture; temperature
+DH,144,10.1029/2025EF007084,ERA5,reanalysis,soil moisture; soil temperature
+DH,145,10.1029/2025JD045645,ERA5,reanalysis,precipitation; temperature
+DH,146,10.1016/j.ejrh.2026.103684,CRU TS4.09,in situ,precipitation; temperature; PET
+DH,147,10.1002/joc.70404,NCM station observations,in situ,precipitation; temperature
+DH,148,10.1016/j.pdisas.2026.100624,CRU TS,in situ,precipitation; temperature
+DH,149,10.1016/j.uclim.2025.102726,ERA5,reanalysis,precipitation; temperature
+DH,149,10.1016/j.uclim.2025.102726,MERRA-2,reanalysis,particulate matter
+DH,150,10.3389/fenvs.2026.1727541,IMD gridded rainfall,in situ,precipitation
+DH,150,10.3389/fenvs.2026.1727541,IMD gridded temperature,in situ,temperature
+DH,151,10.1002/joc.70183,ROCIO_IBEB,in situ,precipitation; temperature
+DH,151,10.1002/joc.70183,EURO-CORDEX evaluation runs,reanalysis,precipitation; temperature
+DH,151,10.1002/joc.70183,ERA-Interim,reanalysis,geopotential height; humidity; temperature; wind speed
+DH,152,10.1002/joc.70377,CN05.1,in situ,precipitation; temperature
+DH,152,10.1002/joc.70377,GLDAS-2.0,reanalysis,temperature
+DH,152,10.1002/joc.70377,GLDAS-2.2,reanalysis,temperature
+DH,152,10.1002/joc.70377,CPC Global Unified Gauge-Based Analysis of Daily Precipitation,in situ,precipitation
+DH,152,10.1002/joc.70377,GPCP Daily v1.3,merged,precipitation
+DH,153,10.1002/joc.70266,China Meteorological Forcing Dataset (CMFD),merged,precipitation; temperature
+DH,154,10.1016/j.agrformet.2026.111408,MODIS land surface temperature,satellite,land surface temperature
+DH,154,10.1016/j.agrformet.2026.111408,ERA5-Land,reanalysis,precipitation; PET
+DH,155,10.1007/s00382-025-08016-9,132 meteorological stations in southern South America (SSA),in situ,temperature; precipitation
+DH,156,10.1007/s00382-025-08016-9,132 meteorological stations in southern South America (SSA),in situ,temperature; precipitation
+DH,157,10.1007/s11356-026-37631-0,ERA5,reanalysis,PET
+DH,157,10.1007/s11356-026-37631-0,ERA5-Land,reanalysis,temperature; precipitation
+DH,158,10.1016/j.eja.2026.127984,ERA5-Land,reanalysis,temperature; soil temperature; soil moisture
+DH,158,10.1016/j.eja.2026.127984,SPEI-GD,reanalysis,precipitation; PET
+DH,159,10.1016/j.agwat.2026.110741,ERA5-Land,reanalysis,precipitation; temperature
+DH,160,10.1016/j.agwat.2026.110741,ERA5-Land,reanalysis,soil moisture; soil temperature
+DH,161,10.1002/joc.70559,Dumitrescu et al. (2025) Romania temperature and precipitation,in situ,PET; precipitation; temperature
+DH,161,10.1002/joc.70559,RoCliB,climate simulation,PET; precipitation; temperature
+DH,162,10.1016/j.jhydrol.2026.136057,CN05.1,in situ,precipitation; PET; temperature
+DH,163,10.1016/j.jhydrol.2026.136057,GLDAS-2,reanalysis,soil moisture; soil temperature
+DH,164,10.1016/j.envc.2026.101636,NASA POWER,merged,temperature; soil moisture
+DH,165,10.1016/j.jhydrol.2026.136513,NEX-GDDP-CMIP6,climate simulation,precipitation; PET; temperature
+DH,166,10.3390/rs18172893,China Surface Climate Data Daily Dataset (V3.0),in situ,PET; precipitation; temperature
+DH,167,10.1016/j.agwat.2026.110516,CMA station observations,in situ,temperature; precipitation
+DH,167,10.1016/j.agwat.2026.110516,CMIP6,climate simulation,temperature; precipitation
+DH,168,10.1016/j.atmosres.2025.108529,E-OBS v19.0e,in situ,precipitation; temperature
+DH,169,10.1016/j.atmosres.2026.109099,CN05.1,in situ,precipitation; temperature
+DH,170,10.1111/gcb.70835,ERA5-Land,reanalysis,precipitation; temperature
+DH,171,10.1007/s00271-026-01091-8,GLDAS-2,reanalysis,precipitation; soil moisture; temperature
+DH,172,10.1016/j.scitotenv.2026.181880,AGCD v1.0.3,in situ,temperature
+DH,172,10.1016/j.scitotenv.2026.181880,CRU sc-PDSI,in situ,precipitation; PET
+DH,173,10.1016/j.wace.2026.100943,1 km monthly temperature and precipitation dataset for China,in situ,precipitation
+DH,173,10.1016/j.wace.2026.100943,1 km monthly potential evapotranspiration dataset for China,in situ,PET
+DH,173,10.1016/j.wace.2026.100943,National Cryosphere Desert Data Center 1-km daily maximum temperature data,merged,temperature
+DH,174,10.1016/j.jhydrol.2026.135404,GLEAM v3,reanalysis,soil moisture
+DH,174,10.1016/j.jhydrol.2026.135404,IMD gridded temperature,in situ,temperature
+DH,175,10.1016/j.wace.2026.100879,MSWX,merged,temperature
+DH,175,10.1016/j.wace.2026.100879,ERA5–Drought,reanalysis,PET; precipitation
+DH,176,10.1016/j.jhydrol.2026.135050,CRU TS,in situ,precipitation; temperature; PET
+DH,177,10.1016/j.ejrh.2026.103370,ERA5-Land,reanalysis,precipitation; PET; temperature
+DH,178,10.1007/s00704-025-05928-8,CMA station observations,in situ,precipitation; temperature; wind speed; humidity
+DH,179,10.1016/j.atmosres.2025.108618,CN05.1,in situ,precipitation; temperature; wind speed
+DH,180,10.3390/w18020276,ERA5-Land,reanalysis,precipitation; temperature; PET
+DH,181,10.1016/j.atmosres.2026.108825,CN05.1,in situ,precipitation; temperature
+DH,181,10.1016/j.atmosres.2026.108825,ERA5,reanalysis,precipitation; temperature
+DH,182,10.1007/s00477-026-03386-w,ERA5-Land,reanalysis,precipitation; temperature; PET
+DH,183,10.1016/j.aosl.2026.100786,CMA station observations,in situ,precipitation; temperature
+DH,184,10.1016/j.atmosres.2026.109020,CN05.1,in situ,precipitation; temperature
+DH,184,10.1016/j.atmosres.2026.109020,CMIP6,climate simulation,precipitation; temperature
+DH,185,10.1002/joc.70491,CRU TS4.09,in situ,precipitation; temperature
+DH,186,10.1016/j.jhydrol.2026.135596,Nevada Geodetic Laboratory GNSS time series,in situ,terrestrial water storage
+DH,186,10.1016/j.jhydrol.2026.135596,GRACE Mascon RL06.3 (CSR),satellite,terrestrial water storage
+DH,186,10.1016/j.jhydrol.2026.135596,ERA5-Land,reanalysis,land surface temperature
+DH,187,10.1016/j.ecolind.2026.115308,ERA5-Land,reanalysis,precipitation; PET; temperature
+DH,188,10.1016/j.atmosres.2026.109021,CN05.1,in situ,temperature; precipitation
+DH,188,10.1016/j.atmosres.2026.109021,CMIP6,climate simulation,temperature; precipitation
+DH,189,10.1016/j.ecolind.2026.114633,ERA5-Land,reanalysis,precipitation; temperature
+DH,190,10.15666/aeer/2403_59015922,CN05.1,in situ,precipitation; temperature
+DH,191,10.1002/joc.70515,Shanxi Provincial Meteorological Information Center station observations,in situ,precipitation; temperature
+DH,192,10.1007/s11707-025-1179-5,96 meteorological stations (Shaanxi Province),in situ,temperature
+DH,192,10.1007/s11707-025-1179-5,National Climate Center MCI dataset,in situ,precipitation; PET
+DH,193,10.3390/w18080943,China Meteorological Forcing Dataset (CMFD),merged,precipitation; temperature
+DH,194,10.1016/j.ejrh.2026.103680,daily SPEI dataset,in situ,precipitation; temperature; wind speed
+DH,194,10.1016/j.ejrh.2026.103680,CN05.1,in situ,temperature
+DH,195,10.1016/j.agwat.2026.110796,CHM_Drought,in situ,precipitation; PET
+DH,195,10.1016/j.agwat.2026.110796,GLEAM4,reanalysis,soil moisture
+DH,195,10.1016/j.agwat.2026.110796,ChinaMet,merged,temperature
+DH,196,10.1016/j.ejrh.2026.103648,CMA station observations,in situ,precipitation; temperature
+DH,196,10.1016/j.ejrh.2026.103648,CMIP6,climate simulation,precipitation; temperature
+DH,197,10.1016/j.atmosres.2026.109332,CMA station observations,in situ,precipitation; PET; temperature
+DH,197,10.1016/j.atmosres.2026.109332,NASA POWER,merged,precipitation; PET; temperature
+DC,1,10.1002/joc.7168,CMA station observations,in situ,PET; precipitation; temperature
+DC,2,10.3390/cli10090133,E-OBS v20.0e,in situ,precipitation; temperature
+DC,3,10.1016/j.ecolind.2023.111253,CMA station observations,in situ,temperature; precipitation
+DC,4,10.1016/j.wse.2022.08.002,CMA station observations,in situ,precipitation; temperature
+DC,5,10.1016/j.scitotenv.2024.175164,IMD gridded rainfall,in situ,precipitation
+DC,5,10.1016/j.scitotenv.2024.175164,IMD gridded temperature,in situ,temperature; PET
+DC,6,10.3390/rs17010169,ERA5,reanalysis,precipitation; temperature
+DC,7,10.1007/s10584-024-03856-6,CPC Global Unified Gauge-Based Analysis of Daily Precipitation,in situ,precipitation
+DC,7,10.1007/s10584-024-03856-6,CPC Global Unified Temperature,in situ,temperature
+DC,7,10.1007/s10584-024-03856-6,CMIP6,climate simulation,precipitation; temperature
+DC,8,10.1016/j.agwat.2024.109237,CMA station observations,in situ,precipitation; temperature
+DC,9,10.1002/joc.8768,ERA5-Land,reanalysis,precipitation; temperature
+DC,10,10.1007/s00382-025-07816-3,ERA5,reanalysis,evapotranspiration; PET; temperature
+DC,10,10.1007/s00382-025-07816-3,CMIP6,climate simulation,evapotranspiration; PET; temperature
+DC,11,10.1016/j.pdisas.2026.100624,CRU TS,in situ,precipitation; temperature
+DC,12,10.3389/fenvs.2026.1727541,IMD gridded rainfall,in situ,precipitation
+DC,12,10.3389/fenvs.2026.1727541,IMD gridded temperature,in situ,temperature
+DC,13,10.1016/j.atmosres.2025.108529,E-OBS v19.0e,in situ,precipitation; temperature
+DC,14,10.1002/joc.70491,CRU TS4.09,in situ,precipitation; temperature
+HR,1,10.3389/fenvs.2022.951392,CMA station observations,in situ,precipitation; temperature; humidity
+HR,2,10.3389/fenvs.2022.951392,CMA station observations,in situ,precipitation; temperature; humidity
+HR,3,10.3390/cli10090133,E-OBS v20.0e,in situ,precipitation; temperature
+HR,4,10.1029/2023EF003786,NEX-GDDP-CMIP6,climate simulation,precipitation; temperature; humidity
+HR,5,10.1016/j.scitotenv.2023.162980,CMIP6,climate simulation,precipitation; temperature
+HR,5,10.1016/j.scitotenv.2023.162980,ERA5,reanalysis,precipitation; temperature
+HR,6,10.1016/j.scitotenv.2023.162980,CMIP6,climate simulation,precipitation; temperature
+HR,6,10.1016/j.scitotenv.2023.162980,ERA5,reanalysis,precipitation; temperature
+HR,7,10.1016/j.wace.2023.100632,Berkeley Earth Surface Temperature,in situ,temperature
+HR,7,10.1016/j.wace.2023.100632,CPC Global Unified Temperature,in situ,temperature
+HR,7,10.1016/j.wace.2023.100632,CRU sc-PDSI,in situ,precipitation; PET
+HR,8,10.1016/j.jhydrol.2023.130387,CRU TS4.06,in situ,precipitation; temperature
+HR,9,10.1016/j.wse.2022.08.002,CMA station observations,in situ,precipitation; temperature
+HR,10,10.1016/j.scitotenv.2024.175164,IMD gridded rainfall,in situ,precipitation
+HR,10,10.1016/j.scitotenv.2024.175164,IMD gridded temperature,in situ,temperature; PET
+HR,11,10.1016/j.gloplacha.2024.104427,CMIP6,climate simulation,precipitation; temperature
+HR,12,10.1007/s13753-024-00585-3,CMA station observations,in situ,precipitation; temperature; humidity; wind speed
+HR,13,10.3390/rs17010169,ERA5,reanalysis,precipitation; temperature
+HR,14,10.1016/j.fcr.2025.110161,CMA station observations,in situ,precipitation; temperature
+HR,15,10.1007/s10584-024-03856-6,CPC Global Unified Gauge-Based Analysis of Daily Precipitation,in situ,precipitation
+HR,15,10.1007/s10584-024-03856-6,CPC Global Unified Temperature,in situ,temperature
+HR,15,10.1007/s10584-024-03856-6,CMIP6,climate simulation,precipitation; temperature
+HR,16,10.1007/s10584-024-03856-6,CPC Global Unified Gauge-Based Analysis of Daily Precipitation,in situ,precipitation
+HR,16,10.1007/s10584-024-03856-6,CPC Global Unified Temperature,in situ,temperature
+HR,16,10.1007/s10584-024-03856-6,CMIP6,climate simulation,precipitation; temperature
+HR,17,10.1016/j.agwat.2024.109237,CMA station observations,in situ,precipitation; temperature
+HR,18,10.3389/fenvs.2025.1597553,SPEIbase v2.5,in situ,precipitation; PET
+HR,18,10.3389/fenvs.2025.1597553,CRU TS4.03,in situ,temperature
+HR,19,10.1016/j.jhydrol.2024.132387,CN05.1,in situ,precipitation; temperature; humidity
+HR,19,10.1016/j.jhydrol.2024.132387,ERA5,reanalysis,precipitation; temperature; humidity
+HR,19,10.1016/j.jhydrol.2024.132387,NEX-GDDP-CMIP6,climate simulation,precipitation; temperature; humidity
+HR,20,10.1002/joc.8768,ERA5-Land,reanalysis,precipitation; temperature
+HR,21,10.1007/s00704-025-05599-5,IMD station observations,in situ,precipitation; temperature
+HR,21,10.1007/s00704-025-05599-5,CMIP6,climate simulation,precipitation; temperature
+HR,22,10.3390/w17182713,CHM_PRE,in situ,precipitation
+HR,22,10.3390/w17182713,China 0.1° near-surface daily temperature dataset,merged,temperature
+HR,23,10.1088/2752-5295/ae1ce0,HERA,merged,precipitation; temperature
+HR,24,10.1016/j.pdisas.2026.100624,CRU TS,in situ,precipitation; temperature
+HR,25,10.3389/fenvs.2026.1727541,IMD gridded rainfall,in situ,precipitation
+HR,25,10.3389/fenvs.2026.1727541,IMD gridded temperature,in situ,temperature
+HR,26,10.1007/s00382-025-08016-9,132 meteorological stations in southern South America (SSA),in situ,temperature; precipitation
+HR,27,10.1007/s00382-025-08016-9,132 meteorological stations in southern South America (SSA),in situ,temperature; precipitation
+HR,28,10.1016/j.agwat.2026.110516,CMA station observations,in situ,temperature; precipitation
+HR,28,10.1016/j.agwat.2026.110516,CMIP6,climate simulation,temperature; precipitation
+HR,29,10.1016/j.atmosres.2025.108529,E-OBS v19.0e,in situ,precipitation; temperature
+HR,30,10.1002/joc.70491,CRU TS4.09,in situ,precipitation; temperature
+CR,1,10.3390/cli10090133,E-OBS v20.0e,in situ,precipitation; temperature
+CR,2,10.1016/j.scitotenv.2024.175164,IMD gridded rainfall,in situ,precipitation
+CR,2,10.1016/j.scitotenv.2024.175164,IMD gridded temperature,in situ,temperature; PET
+CR,3,10.3390/rs17010169,ERA5,reanalysis,precipitation; temperature
+CR,4,10.1007/s10584-024-03856-6,CPC Global Unified Gauge-Based Analysis of Daily Precipitation,in situ,precipitation
+CR,4,10.1007/s10584-024-03856-6,CPC Global Unified Temperature,in situ,temperature
+CR,4,10.1007/s10584-024-03856-6,CMIP6,climate simulation,precipitation; temperature
+CR,5,10.1007/s10584-024-03856-6,CPC Global Unified Gauge-Based Analysis of Daily Precipitation,in situ,precipitation
+CR,5,10.1007/s10584-024-03856-6,CPC Global Unified Temperature,in situ,temperature
+CR,5,10.1007/s10584-024-03856-6,CMIP6,climate simulation,precipitation; temperature
+CR,6,10.1016/j.agwat.2024.109237,CMA station observations,in situ,precipitation; temperature
+CR,7,10.1002/joc.8768,ERA5-Land,reanalysis,precipitation; temperature
+CR,8,10.3390/w17182713,CHM_PRE,in situ,precipitation
+CR,8,10.3390/w17182713,China 0.1° near-surface daily temperature dataset,merged,temperature
+CR,9,10.1016/j.pdisas.2026.100624,CRU TS,in situ,precipitation; temperature
+CR,10,10.3389/fenvs.2026.1727541,IMD gridded rainfall,in situ,precipitation
+CR,10,10.3389/fenvs.2026.1727541,IMD gridded temperature,in situ,temperature
+CR,11,10.1016/j.atmosres.2025.108529,E-OBS v19.0e,in situ,precipitation; temperature
+CR,12,10.1002/joc.70491,CRU TS4.09,in situ,precipitation; temperature
+OC,1,10.1175/jcli-d-12-00783.1,AGCD,in situ,precipitation; temperature
+OC,1,10.1175/jcli-d-12-00783.1,E-OBS,in situ,precipitation; temperature
+OC,1,10.1175/jcli-d-12-00783.1,NCDC gridded dataset (Gleason et al. 2008),in situ,precipitation; temperature
+OC,1,10.1175/jcli-d-12-00783.1,Palmer drought severity index data (Karl 1986),in situ,precipitation; temperature
+OC,1,10.1175/jcli-d-12-00783.1,Global Gridded Surfaces of Selected Soil Characteristics (IGBP-DIS),in situ,soil moisture
+OC,2,10.1175/jcli-d-12-00783.1,AGCD,in situ,precipitation; temperature
+OC,2,10.1175/jcli-d-12-00783.1,E-OBS,in situ,precipitation; temperature
+OC,2,10.1175/jcli-d-12-00783.1,Global Gridded Surfaces of Selected Soil Characteristics (IGBP-DIS),in situ,soil moisture
+OC,3,10.1007/s00477-014-0971-7,NCDC/Environment Canada station observations,in situ,temperature
+OC,4,10.1016/j.rsma.2017.08.014,Zeebrugge station observations,in situ,wind speed
+OC,4,10.1016/j.rsma.2017.08.014,Ostend tide gauge observations,in situ,sea level
+OC,5,10.3390/atmos10030133,ERA-Interim,reanalysis,precipitation; wind speed
+OC,6,10.1002/joc.7556,Global reanalysis of riverine water levels at the river mouth,reanalysis,river water level
+OC,6,10.1002/joc.7556,Global Tide and Surge Reanalysis (GTSR),reanalysis,sea level
+OC,6,10.1002/joc.7556,Couasnon et al. (2020) JULES river discharge,reanalysis,streamflow
+OC,7,10.1088/2752-5295/ac860e,HRRR-Smoke,forecast,particulate matter
+OC,7,10.1088/2752-5295/ac860e,gridMET,merged,temperature; humidity
+OC,8,10.1016/j.jhydrol.2023.130402,tide gauge station observations,in situ,sea level
+OC,8,10.1016/j.jhydrol.2023.130402,China Surface Climate Data Daily Dataset (V3.0),in situ,precipitation
+OC,9,10.1007/s42865-024-00067-w,EURO-CORDEX,climate simulation,wind speed; precipitation
+OC,10,10.1007/s42865-024-00067-w,EURO-CORDEX,climate simulation,temperature; precipitation; wind speed
+OC,10,10.1007/s42865-024-00067-w,MERIDA,reanalysis,temperature; precipitation; wind speed
+OC,11,10.3390/agronomy14091962,Dacaozhuang Seed Breeding Station automatic weather station,in situ,temperature; humidity; wind speed
+OC,12,10.1038/s43247-025-02481-0,ERA5,reanalysis,temperature; precipitation; geopotential height
+OC,12,10.1038/s43247-025-02481-0,CESM2,climate simulation,temperature; precipitation; geopotential height
+OC,13,10.1002/joc.8905,Smoke PM2.5 (Childs et al. 2022),merged,particulate matter
+OC,13,10.1002/joc.8905,gridMET,merged,temperature; humidity
+OC,14,10.1007/s00382-026-08382-y,CHIRPS v2.0,merged,precipitation
+OC,14,10.1007/s00382-026-08382-y,ERA5-Land,reanalysis,temperature
+OC,14,10.1007/s00382-026-08382-y,ANA station observations,in situ,river water level
+OC,15,10.1016/j.jhydrol.2026.136374,DTVGM,climate simulation,streamflow; runoff
+OC,15,10.1016/j.jhydrol.2026.136374,CMIP6,climate simulation,precipitation; temperature; humidity
+OC,15,10.1016/j.jhydrol.2026.136374,Meteorological stations,in situ,precipitation; temperature; wind speed; humidity
+OC,16,10.1007/s00704-025-05953-7,ERA5,reanalysis,wind speed; temperature
+OC,16,10.1007/s00704-025-05953-7,ERA5-Land,reanalysis,wind speed; temperature
+OC,17,10.1007/s00704-025-05953-7,ERA5,reanalysis,wind speed; precipitation
+OC,17,10.1007/s00704-025-05953-7,ERA5-Land,reanalysis,wind speed; precipitation
+OC,18,10.1007/s42452-026-08996-1,BRIN station observations,in situ,temperature
+OC,18,10.1007/s42452-026-08996-1,NOAA OISST v2,merged,sea surface temperature
+OC,19,10.1029/2023EF004124,SILO,in situ,temperature; precipitation
+OC,19,10.1029/2023EF004124,APSIM 7.10,reanalysis,soil moisture
+OC,20,10.1016/j.jhydrol.2026.135074,CMIP6,climate simulation,precipitation; wind speed
+OC,21,10.3390/su18189369,NEX-GDDP-CMIP6,climate simulation,temperature; humidity; wind speed; precipitation
+OC,22,10.1007/s11430-025-1957-8,GSOD,in situ,precipitation; thunderstorm occurrence

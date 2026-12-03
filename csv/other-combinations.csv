@@ -1,0 +1,137 @@
+row,citation,authors,year,doi,title,journal,openalex_citations,lead_country,index_name,index_abbrev,hazards,timing,compound_family,time_step,inputs,hazard_quantification,threshold_type,variables,input_type,datasets_used,data_kind,study_region,study_country,spatial_extent
+1,Gallant et al. 2014,Ailie J.E. Gallant; David J. Karoly; Karin L. Gleason,2014,10.1175/jcli-d-12-00783.1,"Consistent Trends in a Modified Climate Extremes Index in the United States, Europe, and Australia",Journal of Climate,56,Australia,Modified Climate Extremes Index,mCEI,Drought (MH0401); Rain (MH0402); Heatwave (MH0501); Cold Wave (MH0502),concurrent,Sum of area shares,year,"Drought and Rain: PDSI (precipitation, PET)
+Drought: precipitation
+Rain: precipitation, precipitation
+Heatwave and Cold Wave: temperature, temperature","Drought and Rain: Percentile threshold
+Drought: Percentile threshold
+Rain: Percentile threshold, Percentile threshold
+Heatwave and Cold Wave: Percentile threshold, Percentile threshold","Drought and Rain: Percentile
+Drought: Percentile
+Rain: Percentile, Percentile
+Heatwave and Cold Wave: Percentile, Percentile",PET; precipitation; temperature,indices and variables,AGCD; E-OBS; NCDC gridded dataset (Gleason et al. 2008); Palmer drought severity index data (Karl 1986); Global Gridded Surfaces of Selected Soil Characteristics (IGBP-DIS),in situ; in situ; in situ; in situ; in situ,"contiguous United States, Europe, and Australia",not applicable,multi-continent
+2,Gallant et al. 2014,Ailie J.E. Gallant; David J. Karoly; Karin L. Gleason,2014,10.1175/jcli-d-12-00783.1,"Consistent Trends in a Modified Climate Extremes Index in the United States, Europe, and Australia",Journal of Climate,56,Australia,Daily Modified Climate Extremes Index,dmCEI,Drought (MH0401); Rain (MH0402); Heatwave (MH0501); Cold Wave (MH0502),concurrent,Sum of area shares,year,"Drought and Rain: PDSI (precipitation, PET)
+Drought: precipitation
+Rain: precipitation, precipitation
+Heatwave: temperature, temperature
+Cold Wave: temperature, temperature","Drought and Rain: Percentile threshold
+Drought: Percentile threshold
+Rain: Percentile threshold, Percentile threshold
+Heatwave: Percentile threshold, Percentile threshold
+Cold Wave: Percentile threshold, Percentile threshold","Drought and Rain: Percentile
+Drought: Percentile
+Rain: Percentile, Percentile
+Heatwave: Percentile, Percentile
+Cold Wave: Percentile, Percentile",PET; precipitation; temperature,indices and variables,AGCD; E-OBS; Global Gridded Surfaces of Selected Soil Characteristics (IGBP-DIS),in situ; in situ; in situ,Europe and Australia,not applicable,multi-continent
+3,Saad et al. 2015,Christian Saad; Salaheddine El Adlouni; André St-Hilaire; Philippe Gachon,2015,10.1007/s00477-014-0971-7,"A nested multivariate copula approach to hydrometeorological simulations of spring floods: the case of the Richelieu River (Québec, Canada) record flood",Stochastic Environmental Research and Risk Assessment,46,Canada,Number of Days per Period with Daily Frost/Thaw Episodes,FrThSeq,Freeze (MH0504); Thaw (MH0510),concurrent,Threshold exceedance,day,"Freeze: temperature
+Thaw: temperature","Freeze: Fixed threshold
+Thaw: Fixed threshold","Freeze: Fixed
+Thaw: Fixed",temperature,variables only,NCDC/Environment Canada station observations,in situ,Richelieu River and Lake Champlain Basin,Canada; United States,multi-country
+4,Montreuil et al. 2017,Anne-Lise Montreuil; Margaret Chen; Jihane Elyahyioui,2017,10.1016/j.rsma.2017.08.014,Assessment of the impacts of storm events for developing an erosion index,Regional Studies in Marine Science,6,Belgium,none,K,Wind (MH0301); Storm Tides (MH0704),concurrent,Threshold exceedance,year,"Wind: wind speed
+Storm Tides: sea level
+Extra input: NAO index, circulation weather type","Wind: Fixed threshold
+Storm Tides: Fixed threshold
+Extra input: Fixed threshold, Fixed threshold","Wind: Fixed
+Storm Tides: Fixed
+Extra input: Fixed, Fixed",circulation weather type; NAO index; sea level; wind speed,variables only,Zeebrugge station observations; Ostend tide gauge observations,in situ; in situ,Belgian coast,Belgium,region
+5,Liu et al. 2019,Lijun Liu; Yuanqiao Wen; Youjia Liang; Fan Zhang; Tiantian Yang,2019,10.3390/atmos10030133,Extreme Weather Impacts on Inland Waterways Transport of Yangtze River,Atmosphere,21,China,Storm,ST,Wind (MH0301); Rain (MH0402),concurrent,Threshold exceedance,day,"Wind: wind speed
+Rain: precipitation","Wind: Fixed threshold
+Rain: Fixed threshold","Wind: Fixed
+Rain: Fixed",precipitation; wind speed,variables only,ERA-Interim,reanalysis,Yangtze River Basin,China,region
+6,Camus et al. 2022,Paula Camus; Ivan D. Haigh; Thomas Wahl; Ahmed A. Nasr; Fernando J. Méndez; Stephen E. Darby; Robert J. Nicholls,2022,10.1002/joc.7556,Daily synoptic conditions associated with occurrences of compound events in estuaries along North Atlantic coastlines,International Journal of Climatology,33,United Kingdom,Coastal Compound Event,CE,Fluvial (Riverine) Flooding (MH0604); Storm Surge (MH0703),concurrent,Threshold exceedance,day,"Fluvial (Riverine) Flooding: streamflow
+Storm Surge: sea level
+Extra input: river water level","Fluvial (Riverine) Flooding: Percentile threshold
+Storm Surge: Percentile threshold
+Extra input: Percentile threshold","Fluvial (Riverine) Flooding: Percentile
+Storm Surge: Percentile
+Extra input: Percentile",river water level; sea level; streamflow,variables only,Global reanalysis of riverine water levels at the river mouth; Global Tide and Surge Reanalysis (GTSR); Couasnon et al. (2020) JULES river discharge,reanalysis; reanalysis; reanalysis,North Atlantic coastlines,not applicable,multi-continent
+7,Rosenthal et al. 2022,Noam Rosenthal; Tarik Benmarhnia; Ravan Ahmadov; Eric James; Miriam E. Marlier,2022,10.1088/2752-5295/ac860e,Population co-exposure to extreme heat and wildfire smoke pollution in California during 2020,Environmental Research: Climate,41,United States,Heat-Smoke Co-Occurrence,HSC,Smoke (MH0205); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Smoke: particulate matter
+Heatwave: HI (temperature, humidity)","Smoke: Fixed threshold
+Heatwave: Fixed and percentile thresholds","Smoke: Fixed
+Heatwave: Fixed and percentile",humidity; particulate matter; temperature,indices and variables,HRRR-Smoke; gridMET,forecast; merged,California,United States,region
+8,Feng et al. 2023,Jianlong Feng; Delei Li; Yanxiao Li; Liang Zhao,2023,10.1016/j.jhydrol.2023.130402,Analysis of compound floods from storm surge and extreme precipitation in China,Journal of Hydrology,47,China,Compound Event,none,Rain (MH0402); Storm Tides (MH0704),concurrent,Threshold exceedance,day,"Rain: precipitation
+Storm Tides: sea level","Rain: Percentile threshold
+Storm Tides: Percentile threshold","Rain: Percentile
+Storm Tides: Percentile",precipitation; sea level,variables only,tide gauge station observations; China Surface Climate Data Daily Dataset (V3.0),in situ; in situ,coast of China,China,region
+9,Faggian and Trevisiol 2024,Paola Faggian; Arianna Trevisiol,2024,10.1007/s42865-024-00067-w,Climate extreme scenarios affecting the Italian energy system with a multi-hazard approach,Bulletin of Atmospheric Science and Technology,7,Italy,Storm Days Index,STO,Wind (MH0301); Rain (MH0402),concurrent,Threshold exceedance,day,"Wind: wind speed
+Rain: precipitation","Wind: Percentile threshold
+Rain: Percentile threshold","Wind: Percentile
+Rain: Percentile",precipitation; wind speed,variables only,EURO-CORDEX,climate simulation,whole country,Italy,country
+10,Faggian and Trevisiol 2024,Paola Faggian; Arianna Trevisiol,2024,10.1007/s42865-024-00067-w,Climate extreme scenarios affecting the Italian energy system with a multi-hazard approach,Bulletin of Atmospheric Science and Technology,7,Italy,Multi-Hazards Index,MUHZ,Wind (MH0301); Drought (MH0401); Rain (MH0402); Heatwave (MH0501),concurrent,Sum of hazard occurrences,year,"Wind: wind speed
+Drought: CDD (precipitation)
+Rain: R99pTOT (precipitation)
+Heatwave: HWDI (temperature)","Wind: Percentile threshold
+Drought: Fixed threshold
+Rain: Percentile threshold
+Heatwave: Anomaly","Wind: Percentile
+Drought: Fixed
+Rain: Percentile
+Heatwave: Fixed",precipitation; temperature; wind speed,indices and variables,EURO-CORDEX; MERIDA,climate simulation; reanalysis,whole country,Italy,country
+11,Liu et al. 2024,Haijun Liu; Yuhui Ren; Xueqing Zhou; Ronghao Liu,2024,10.3390/agronomy14091962,Mitigating Dry–Hot–Windy Climate Disasters in Wheat Fields Using the Sprinkler Irrigation Method,Agronomy,8,China,Dry-Hot-Windy,DHW,Wind (MH0301); Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Wind: wind speed
+Drought: humidity
+Heatwave: temperature","Wind: Fixed threshold
+Drought: Fixed threshold
+Heatwave: Fixed threshold","Wind: Fixed
+Drought: Fixed
+Heatwave: Fixed",humidity; temperature; wind speed,variables only,Dacaozhuang Seed Breeding Station automatic weather station,in situ,"Ningjin County, Hebei",China,station
+12,Guo et al. 2025,Yixuan Guo; Urs Beyerle; Emanuele Bevacqua; Jakob Zscheischler; Laura Suarez-Gutierrez; Magdalena Mittermeier; Zuntao Fu; Erich Fischer,2025,10.1038/s43247-025-02481-0,European compound flood-heat-flood events associated with Omega patterns cannot be easily reproduced by a fully coupled model,Communications Earth & Environment,4,Switzerland,Ranking-Based Metric,none,Extra-tropical Cyclone (MH0307); Rain (MH0402); Heatwave (MH0501),concurrent,Sum of values,day,"Extra-tropical Cyclone: geopotential height [z-score]
+Extra input: geopotential height [z-score]
+Rain: precipitation [z-score]
+Heatwave: temperature [z-score]","Extra-tropical Cyclone: Z-score
+Extra input: Z-score
+Rain: Z-score
+Heatwave: Z-score","Extra-tropical Cyclone: None
+Extra input: None
+Rain: None
+Heatwave: None",geopotential height; precipitation; temperature,variables only,ERA5; CESM2,reanalysis; climate simulation,"northern France, the Iberian Peninsula and Greece",France; Greece; Portugal; Spain,multi-country
+13,Walker et al. 2025,Aron Walker; Rachel Connolly; Jenny T. Nguyen; Miriam E. Marlier,2025,10.1002/joc.8905,Co‐Occurring Wildfire Smoke and Extreme Heat in the Western United States From 2006 to 2020,International Journal of Climatology,9,United States,Co-Occurring Extreme Heat and Wildfire Smoke Event,none,Smoke (MH0205); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Smoke: particulate matter
+Heatwave: HI (temperature, humidity)","Smoke: Fixed threshold
+Heatwave: Fixed and percentile thresholds","Smoke: Fixed
+Heatwave: Fixed and percentile",humidity; particulate matter; temperature,indices and variables,Smoke PM2.5 (Childs et al. 2022); gridMET,merged; merged,western United States,United States,region
+14,Botetano et al. 2026,G. Botetano; J.C. Espinoza; K. Takahashi; R.A. Gutierrez Villarreal; J. Marengo; S. Wongchuig,2026,10.1007/s00382-026-08382-y,Large-scale climate drivers of extreme compound events in the Amazon from interannual to long-term timescales (1982–2024),Climate Dynamics,0,Peru,Amazon Basin Compound Hydroclimatic Extremes Index,AB-CHEX,Rain (MH0402); Cold Wave (MH0502); Fluvial (Riverine) Flooding (MH0604),concurrent,Sum of values,season,"Rain: precipitation [weighted sum]
+Cold Wave: temperature [weighted sum]
+Fluvial (Riverine) Flooding: river water level [z-score]","Rain: Weighted sum
+Cold Wave: Weighted sum
+Fluvial (Riverine) Flooding: Z-score","Rain: None
+Cold Wave: None
+Fluvial (Riverine) Flooding: None",precipitation; river water level; temperature,variables only,CHIRPS v2.0; ERA5-Land; ANA station observations,merged; reanalysis; in situ,Amazon Basin,not stated,multi-country
+15,Du et al. 2026,Hong Du; Sidong Zeng; Yongyue Ji; Yating Hu; Zhuo Liu; Hayley J. Fowler; Jun Xia,2026,10.1016/j.jhydrol.2026.136374,Projected intensification of compound river flooding and urban waterlogging in riverside cities of the Yangtze river basin,Journal of Hydrology,0,China,Compound Flooding and Waterlogging Event,CFWE,Fluvial (Riverine) Flooding (MH0604); Surface Water Flooding (MH0606),concurrent,Threshold exceedance,day,"Fluvial (Riverine) Flooding: CFI (streamflow)
+Surface Water Flooding: CWI (runoff)","Fluvial (Riverine) Flooding: Fitted distribution
+Surface Water Flooding: Fitted distribution","Fluvial (Riverine) Flooding: Fixed
+Surface Water Flooding: Fixed",runoff; streamflow,indices only,DTVGM; CMIP6; Meteorological stations,climate simulation; climate simulation; in situ,48 riverside cities in the Yangtze River Basin,China,region
+16,Gommosani et al. 2026,Mohammad E. Gommosani; Shadi Alghaffari; Saleh Ghonaim; Rokaya Hassan; Kareem Tonbol,2026,10.1007/s00704-025-05953-7,Extreme weather events in Jeddah (2000–2024) and their implications for maritime Port operations under global climate risk frameworks,Theoretical and Applied Climatology,4,Saudi Arabia,Compound Hazard,none,Wind (MH0301); Heatwave (MH0501),concurrent,Threshold exceedance,sub-daily,"Wind: wind speed
+Heatwave: temperature","Wind: Percentile threshold
+Heatwave: Percentile threshold","Wind: Percentile
+Heatwave: Percentile",temperature; wind speed,variables only,ERA5; ERA5-Land,reanalysis; reanalysis,Jeddah,Saudi Arabia,station
+17,Gommosani et al. 2026,Mohammad E. Gommosani; Shadi Alghaffari; Saleh Ghonaim; Rokaya Hassan; Kareem Tonbol,2026,10.1007/s00704-025-05953-7,Extreme weather events in Jeddah (2000–2024) and their implications for maritime Port operations under global climate risk frameworks,Theoretical and Applied Climatology,4,Saudi Arabia,Compound Hazard,none,Wind (MH0301); Rain (MH0402),concurrent,Threshold exceedance,sub-daily,"Wind: wind speed
+Rain: precipitation","Wind: Percentile threshold
+Rain: Percentile threshold","Wind: Percentile
+Rain: Percentile",precipitation; wind speed,variables only,ERA5; ERA5-Land,reanalysis; reanalysis,Jeddah,Saudi Arabia,station
+18,Halimurrahman et al. 2026,Halimurrahman Halimurrahman; Ginaldi Ari Nugroho; Asif Awaludin; Ibnu Fathrio; Mochamad Furqon Azis Ismail; Zahidah Hasan; Iskandar Iskandar; Asri Indrawati; Tiin Sinatra; Nani Cholianawati; Sany Indra Putra; Listi Restu Triani; Aisya Nafiisyanti; Dyah Aries Tanti; Aufa Zalfarani Saprudin; Arif Rachman; Asep Solihat; Yuli Saepulhayat; Opik Taopik; Firmansyah Tilawah; Affendi Affendi,2026,10.1007/s42452-026-08996-1,"Marine and terrestrial heatwaves and their impacts on coastal environments in southern coastal java, Indonesia",Discover Applied Sciences,0,Indonesia,Co-Occurring Heatwave Event,none,Heatwave (MH0501); Marine Heatwave (MH0708),concurrent,Threshold exceedance,day,"Heatwave: temperature
+Marine Heatwave: sea surface temperature","Heatwave: Percentile threshold
+Marine Heatwave: Percentile threshold","Heatwave: Percentile
+Marine Heatwave: Percentile",sea surface temperature; temperature,variables only,BRIN station observations; NOAA OISST v2,in situ; merged,"Pameungpeuk, Java",Indonesia,station
+19,Li et al. 2026,Siyi Li; Bin Wang; De Li Liu; Chao Chen; Puyu Feng; Alfredo Huete; Qiang Yu,2026,10.1029/2023EF004124,Compound Drought and Temperature Events Intensify Wheat Yield Loss in Australia,Earth's Future,1,China,Compound Drought and Extreme Temperature,DET; DETI,Drought (MH0401); Heatwave (MH0501); Freeze (MH0504),concurrent,Threshold exceedance,day,"Drought: DI (soil moisture)
+Heatwave: HI (temperature)
+Freeze: FI (temperature)","Drought: Fixed threshold
+Heatwave: Fixed threshold
+Freeze: Fixed threshold","Drought: Fixed
+Heatwave: Fixed
+Freeze: Fixed",soil moisture; temperature,indices only,SILO; APSIM 7.10,in situ; reanalysis,Australia's crop belt,Australia,region
+20,Liu et al. 2026,Shuyou Liu; Jun Xia; Qianzuo Zhao,2026,10.1016/j.jhydrol.2026.135074,Projecting future exposure to compound precipitation and wind extremes using Copula methods with Bayesian model averaging,Journal of Hydrology,6,China,Compound Precipitation and Wind Extreme,CPWE,Wind (MH0301); Rain (MH0402),concurrent,Joint probability; OR,day,"Wind: wind speed [fitted distribution]
+Rain: precipitation [fitted distribution]","Wind: Fitted distribution
+Rain: Fitted distribution","Wind: None
+Rain: None",precipitation; wind speed,variables only,CMIP6,climate simulation,eastern region of the Hu Line,China,region
+21,Zhang et al. 2026,Zhihua Zhang; Xiaoqiang Chang; Tianyang Zhao; Mofei Zhou; Yinsong Zhao,2026,10.3390/su18189369,Climate-State-Conditioned Compound Weather-to-Grid Scenario Generation for Sustainable Long-Term Distribution Planning,Sustainability,0,China,Bounded Daily Stress Index,S_d,Wind (MH0301); Rain (MH0402); Heatwave (MH0501),concurrent,Sum of values,day,"Wind: wind speed
+Rain: precipitation
+Heatwave: temperature
+Extra input: humidity","Wind: Fixed threshold
+Rain: Fixed threshold
+Heatwave: Fixed threshold
+Extra input: Fixed threshold","Wind: Fixed
+Rain: Fixed
+Heatwave: Fixed
+Extra input: Fixed",humidity; precipitation; temperature; wind speed,variables only,NEX-GDDP-CMIP6,climate simulation,Shaanxi,China,region
+22,Zhu et al. 2026,Kexin Zhu; Xiushu Qie; Shanfeng Yuan; Rubin Jiang; Zifan Huang; Zhuling Sun,2026,10.1007/s11430-025-1957-8,Role of thunderstorms in extreme daily precipitation trends and their contribution to decadal variability,Science China Earth Sciences,0,China,Thunderstorm-Related Extreme Precipitation,TR99p; TR99d; TR99i; TR99c; TRx1day,Thunderstorm (MH0103); Rain (MH0402),concurrent,Threshold exceedance,day,"Thunderstorm: thunderstorm occurrence
+Rain: precipitation","Thunderstorm: Fixed threshold
+Rain: Percentile threshold","Thunderstorm: Fixed
+Rain: Percentile",precipitation; thunderstorm occurrence,variables only,GSOD,in situ,whole country,China,country
