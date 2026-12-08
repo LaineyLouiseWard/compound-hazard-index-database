@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building a compound index</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --ink: #121212; --muted: #6b6a66; --pale: #dcd9d3; --rule: #e6e4df; --both: #0f5257; --one: #6d9194; --onetext: #a35f00; --shade: #f6e6d6; --beyond: #b5481f; --bg: #fff; --hover: #efebe4; --off: #c4c1ba; --land: #efede8; --coast: #b3afa6; --range: #8d8a83; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font: 13px/1.35 "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums; }
+  #tool { position: absolute; left: 0; top: 0; width: 1624px; padding-top: 14px; transform-origin: 0 0; }  /* room above the stage rules, so they show under the database page's header */
+  main { display: grid; grid-template-columns: 660px 560px 340px; grid-template-rows: 26px 180px 26px 386px; gap: 8px 20px; padding: 0 12px; }
+  .row { display: flex; gap: 20px; } .row > div { flex: 1; min-width: 0; }
+  #credit { margin: 10px 12px 0; color: var(--muted); font-size: 12px; }
+  main > div { min-width: 0; overflow: hidden; }
+  main > .foot:not(.row), .row > div { display: flex; flex-direction: column; } main > .foot > canvas, .row > div > .pic { margin-top: auto; }  /* every plot sits on the floor of its column, so their axes line up */
+  .stage { padding-top: 3px; }
+  .stage b { display: block; font-weight: 700; font-size: 16px; line-height: 20px; white-space: nowrap; }
+  .stage b i { display: inline-block; width: 20px; height: 20px; margin-right: 7px; border-radius: 50%; background: var(--ink); color: #fff; font: 700 12px/20px "Helvetica Neue", Arial, sans-serif; text-align: center; vertical-align: 1px; }
+  h4 { margin: 0 0 2px; height: 16px; font-size: 13px; line-height: 16px; font-weight: 600; white-space: nowrap; color: var(--muted); }
+  .line { display: flex; align-items: center; gap: 10px; height: 24px; margin-bottom: 4px; } .line h4 { margin: 0; }
+  .pick { position: relative; }
+  .line h4, h4.hz { color: var(--ink); font-weight: 700; } h4.hz { height: 18px; margin-bottom: 4px; } #cutline { white-space: nowrap; } .qc { font: 13px "Helvetica Neue", Arial, sans-serif; color: var(--muted); } .qc input { width: 2.6em; font: 700 13px "Helvetica Neue", Arial, sans-serif; text-align: right; } .line h4.ask { color: var(--muted); font-weight: 600; } .pic { position: relative; }
+  .val { position: absolute; right: 0; top: 0; display: flex; align-items: center; gap: 5px; width: 104px; height: 18px; background: #fff; color: var(--muted); font-size: 12px; }
+  .val input { width: 68px; height: 18px; margin: 0; padding: 0 4px; border: 1px solid #9b988f; border-radius: 3px; color: var(--ink); font: 13px "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums; }
+  .val span { width: 30px; white-space: nowrap; }
+  .cur { display: flex; align-items: center; gap: 7px; height: 22px; margin: 0; padding: 0 8px; border: 1px solid #9b988f; border-radius: 3px; background: #fff; color: var(--ink); font: 700 13px "Helvetica Neue", Arial, sans-serif; white-space: nowrap; cursor: pointer; }
+  .cur:hover { background: var(--hover); } .cur i { font-style: normal; font-size: 10px; color: var(--muted); }
+  .pop { position: absolute; left: 0; top: 25px; z-index: 5; min-width: 100%; padding: 4px 8px 4px 3px; background: #fff; border: 1px solid var(--ink); border-radius: 3px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); }
+  .pop[hidden] { display: none; }
+  .hrow { display: flex; align-items: center; height: 19px; cursor: pointer; border-radius: 2px; white-space: nowrap; }
+  .hrow:hover { background: var(--hover); }
+  .hrow i { flex: none; width: 10px; height: 10px; margin: 0 6px 0 2px; border: 1.5px solid #9b988f; border-radius: 50%; }
+  .hrow.on i { border-color: var(--ink); background: var(--ink); box-shadow: inset 0 0 0 2px #fff; }
+  .hrow .n { font-size: 13px; }
+  .hrow em { font-style: normal; color: var(--muted); }
+  .hrow.on .n { font-weight: 700; } .hrow.on em { color: var(--ink); }
+  .hrow.off { cursor: default; } .hrow.off:hover { background: none; } .hrow.off .n, .hrow.off em { color: var(--off); } .hrow.off i { border-color: var(--off); }
+  canvas, svg { display: block; }
+  #map .land { fill: var(--land); stroke: var(--coast); stroke-width: 1; stroke-linejoin: round; }
+  #map { touch-action: none; } #map .dot { cursor: pointer; } #map .dot rect.m { fill: var(--pale); stroke: #fff; stroke-width: 0.7; } #map .dot:hover rect.m { fill: var(--coast); } #map .dot.in rect.m { fill: var(--range); } #map .dot.on rect.m { fill: var(--ink); }
+  #map .coast { fill: none; stroke: var(--coast); stroke-width: 1; stroke-linejoin: round; pointer-events: none; }
+  #answer { display: flex; align-items: last baseline; gap: 14px; height: 116px; padding-top: 2px; overflow: hidden; white-space: nowrap; }
+  #answer .big { flex: none; min-width: 176px; height: 114px; font: 700 96px/114px "Helvetica Neue", Arial, sans-serif; letter-spacing: -3px; }
+  #answer .unit { flex: 1; font: 700 16px/20px "Helvetica Neue", Arial, sans-serif; }
+  #answer .big.two { height: auto; font-size: 44px; line-height: 50px; letter-spacing: -1px; } #answer .big small { color: var(--muted); font: 13px "Helvetica Neue", Arial, sans-serif; letter-spacing: 0; } #answer .big span { font: 700 16px "Helvetica Neue", Arial, sans-serif; letter-spacing: 0; }
+  .sep { margin: 12px 0 14px; border-top: 1px solid var(--ink); }
+</style>
+</head>
+<body>
+<div id="tool">
+<main>
+  <div class="stage" style="grid-area: 1 / 1"><b><i>1</i>Choose the variables/hazards</b></div>
+  <div class="foot row" style="grid-area: 1 / 1 / 3 / 2"><div style="padding-top: 34px"><h4>First hazard</h4><div class="list" id="chx"></div></div><div style="padding-top: 34px"><h4>Second hazard</h4><div class="list" id="chy"></div></div><div><h4>Place</h4><svg id="map" width="206" height="196"></svg></div></div>
+  <div class="stage" style="grid-area: 3 / 1"><b><i>2</i>Set the hazard indicators <span id="andthr">and thresholds</span></b></div>
+  <div class="foot row" style="grid-area: 4 / 1">
+    <div><h4 class="hz" id="tcx"></h4><div class="line"><span class="qc">quantified by</span><div class="pick"><button class="cur" type="button"><span></span><i>▾</i></button><div class="list pop" id="ccx" hidden></div></div></div><div class="pic"><canvas id="bellx" title="Number of days from 13 to 17 July, 1991 to 2020, in each bar, with the days beyond the threshold in colour. The line is 15 July's threshold and can be dragged." style="width:320px;height:320px"></canvas><label class="val" title="The threshold, in the variable's own units"><input id="vx" type="number" step="0.1"><span id="unx"></span></label></div></div>
+    <div><h4 class="hz" id="tcy"></h4><div class="line"><span class="qc">quantified by</span><div class="pick"><button class="cur" type="button"><span></span><i>▾</i></button><div class="list pop" id="ccy" hidden></div></div></div><div class="pic"><canvas id="belly" title="Number of days from 13 to 17 July, 1991 to 2020, in each bar, with the days beyond the threshold in colour. The line is 15 July's threshold and can be dragged." style="width:320px;height:320px"></canvas><label class="val" title="The threshold, in the variable's own units"><input id="vy" type="number" step="0.1"><span id="uny"></span></label></div></div>
+  </div>
+  <div class="stage" style="grid-area: 1 / 2"><b><i>3</i>Choose the combination</b></div>
+  <div class="foot" style="grid-area: 2 / 2 / 5 / 3"><div class="line"><h4 class="ask">Hazards combined by</h4><div class="pick"><button class="cur" type="button"><span></span><i>▾</i></button><div class="list pop" id="cfam" hidden></div></div><div class="pick" id="pjp"><button class="cur" type="button"><span></span><i>▾</i></button><div class="list pop" id="cjp" hidden></div></div></div><div class="line" id="cutline"><h4 class="ask">Threshold on</h4><div class="pick"><button class="cur" type="button"><span></span><i>▾</i></button><div class="list pop" id="ccut" hidden></div></div><span class="qc" id="areanote">and on the summed share, at 1 or more</span><label class="qc" id="qcbox">at its <input id="vqc" inputmode="decimal" size="4"><span id="qcsfx">th</span> percentile</label></div><canvas id="plane" style="width:560px;height:530px"></canvas></div>
+  <div class="stage" style="grid-area: 1 / 3"><b><i>4</i>Choose the output</b></div>
+  <div class="foot" style="grid-area: 2 / 3 / 5 / 4"><div class="line"><h4 class="ask">Type of output</h4><div class="pick"><button class="cur" type="button"><span></span><i>▾</i></button><div class="list pop" id="cout" hidden></div></div></div><div id="answer"></div><div class="sep"></div><canvas id="tornado" title="One setting changed at a time, the rest held. The line is the current result." style="width:340px;height:424px"></canvas></div>
+</main>
+<p id="credit">Data: ERA5, 1981 to 2024 (Hersbach et al., 2020). Contains modified Copernicus Climate Change Service information (2024).</p>
+</div>
+
+
+<script src="data.js?v=1795974809"></script>
+<script src="ireland.js?v=1795974809"></script>
+<script src="core.js?v=1796125996"></script>
+<script>
+// ---- stage 4: this page. One set-up S; every choice list varies one of its choices and holds the rest.
+const S = { ref: [1991, 2020], lag: 7, jp: 'and', st: OBS.open, hx: 'drought', hy: 'heat', acc: 30, catx: 'fitted', caty: 'percentile', qx: 0.9, qy: 0.9, fam: 'te', cut: 'hazards', qc: 0.9, ux: 0, uy: 0, vx: null, vy: null, mindur: 3, out: 'freq', reg: [OBS.open], dx: null, dy: null };  // out: the type of output; reg: the grid cells of the region, the chosen cell first
+const FAMS = ['te', 'jp', 'diff', 'ratio', 'area', 'sum', 'prod', 'occ'], CATS = ['percentile', 'fitted', 'zscore', 'empirical', 'fixed', 'weighted', 'fixedpct', 'anomaly'], HZS = Object.keys(HAZ), OUT = { freq: 'Frequency', dur: 'Duration', mag: 'Magnitude', ext: 'Spatial extent' }, OUTS = Object.keys(OUT);
+const NY = Y1 - Y0 + 1, $ = id => document.getElementById(id), css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const MINAREA = 5, MAXREG = 49;  // sum of area shares needs 5 grid cells; a region holds at most 49 (7 by 7), since every cell is recalculated on each change
+const fmt = (v, d = 1) => Number.isFinite(v) ? v.toFixed(d) : 'none', pct = (v, d = 1) => Number.isFinite(v) ? (100 * v).toFixed(d) + ' %' : 'none';
+const lower = hz => HAZ[hz].label.toLowerCase(), MORE = { drought: 'drier', rain: 'wetter', heat: 'hotter', cold: 'colder', wind: 'windier' }, LESS = { drought: 'wetter', rain: 'drier', heat: 'colder', cold: 'hotter', wind: 'calmer' }, MOST = { drought: 'driest', rain: 'wettest', heat: 'hottest', cold: 'coldest', wind: 'windiest' };
+
+
+// ---- thresholds that are values in the variable's own units: the fixed threshold, the fixed part of fixed and percentile thresholds, the anomaly (a departure)
+const POOL = new Map(), unitWay = w => !!CAT[S['cat' + w]].u;
+function unitPool(w) {  // the sorted reference-period values from which defaultUnit takes its percentile
+  const hz = S['h' + w], an = S['cat' + w] === 'anomaly', k = [S.st, hz, an, S.acc, S.ref].join('|'); if (POOL.has(k)) return POOL.get(k);
+  const H = HAZ[hz], v = values(S.st, hz, S.acc), a = [], Rf = an ? reference(v, S.ref) : null;
+  for (let i = 0; i < N; i++) if (YEAR[i] >= S.ref[0] && YEAR[i] <= S.ref[1] && !Number.isNaN(v[i])) a.push(an ? (H.low ? -1 : 1) * (v[i] - Rf[DOY[i]].mean) : v[i]);
+  const s = Float64Array.from(a).sort(); if (POOL.size > 60) POOL.clear(); POOL.set(k, s); return s;
+}
+function matchQ(w, u) {  // the percentile that gives this value over the reference period
+  const a = unitPool(w), p = (lowerBound(a, u) + upperBound(a, u)) / 2 / (a.length - 1);
+  return Math.min(0.999, Math.max(0.001, S['cat' + w] !== 'anomaly' && HAZ[S['h' + w]].low ? 1 - p : p));
+}
+// A copy of S with some choices changed. A threshold in the variable's own units is the reader's value (S.vx, S.vy) while its way stands;
+// when a setting is nudged, the percentile that matches that value is nudged and converted back; with no value set, it is the value the percentile gives.
+function setUp(over) {
+  const save = { ...S }, same = !['st', 'hx', 'hy', 'ref', 'acc'].some(k => k in over), qm = {};
+  for (const w of ['x', 'y']) qm[w] = unitWay(w) && S['v' + w] != null ? matchQ(w, S['v' + w]) : null;
+  Object.assign(S, over);
+  if (S.cut === 'combined' && VALUE.includes(S.fam)) { S.qx = S.qy = S.qc; S.vx = S.vy = null; }  // one threshold: the index's percentile also marks each hazard as extreme
+  for (const w of ['x', 'y']) { const cat = S['cat' + w], keep = qm[w] != null && cat === save['cat' + w];
+    S['u' + w] = !CAT[cat].u ? 0 : keep && same && !(('q' + w) in over) ? save['v' + w] : keep ? unitAt(w, Math.min(0.999, Math.max(0.001, qm[w] + S['q' + w] - save['q' + w]))) : defaultUnit(S, w); }
+  const s = { ...S }; Object.assign(S, save); return s;
+}
+// after the combination step: event days in runs of consecutive days shorter than the minimum are dropped
+const minRun = inRuns;  // the run filter of core.js, which applies it to the heatwave and the cold wave
+function outcome(s) {
+  const r = combine(s);
+  if (s.fam === 'occ') { const y = r.years; return { r, s, occ: 1, two: y.filter(v => v === 2).length, one: y.filter(v => v === 1).length, per: y }; }
+  const found = r.found;
+  const per = new Float64Array(NY), perBoth = new Float64Array(NY), longest = new Float64Array(NY); let all = 0, both = 0, run = 0;
+  for (let i = 0; i < N; i++) {
+    if (!found[i]) { run = 0; continue; }
+    const y = YEAR[i] - Y0; per[y]++; all++; if (r.both[i]) { perBoth[y]++; both++; }
+    run = i > 0 && found[i - 1] && YEAR[i - 1] === YEAR[i] ? run + 1 : 1; if (run > longest[y]) longest[y] = run;  // a run is kept within its year
+  }
+  // magnitude: a hazard's most extreme value on an event day of each year (the lowest for a hazard at the low end of its variable), as a mean over the years with an event day
+  const peak = (I, low) => { const m = new Float64Array(NY).fill(NaN); let n = 0, t = 0;
+    for (let i = 0; i < N; i++) if (found[i] && !Number.isNaN(I.v[i])) { const y = YEAR[i] - Y0; if (Number.isNaN(m[y]) || (low ? I.v[i] < m[y] : I.v[i] > m[y])) m[y] = I.v[i]; }
+    for (const x of m) if (!Number.isNaN(x)) { n++; t += x; } return n ? t / n : NaN; };
+  const vx = r.vx ? { v: r.vx } : r.X, vy = r.vy ? { v: r.vy } : r.Y;  // under sum of area shares, the region's most extreme value of the day
+  const mag = s.fam === 'diff' ? [peak(vx, HAZ[s.hx].low)] : [peak(vx, HAZ[s.hx].low), peak(vy, HAZ[s.hy].low)];
+  return { r, s, found, mean: all / NY, dur: longest.reduce((a, b) => a + b, 0) / NY, mag, all, both, per, perBoth };
+}
+// spatial extent: on each day with a compound event day at any grid cell of the region, the percentage of the region's cells
+// that have one (WMO-1310: "a percentage of the number of stations"); the mean over those days.
+// Every cell takes the choices of the chosen cell and its two thresholds as values (s.ux, s.uy).
+function extent(s) {
+  const reg = S.reg.filter(k => OBS.cells[k].rain), F = reg.map(k => outcome(k === s.st ? s : { ...s, st: k }).found);
+  let t = 0, n = 0; for (let i = 0; i < N; i++) { let c = 0; for (const f of F) c += f[i]; if (c) { t += c; n++; } }
+  return n ? 100 * t / (n * reg.length) : NaN;
+}
+function answer(over) { const s = setUp(over), o = outcome(s); if (S.out === 'ext' && !o.occ && s.fam !== 'area') o.ext = extent(s); return o; }
+// the numbers of the chosen type of output: one, or one for each hazard under magnitude
+const vals = o => o.occ ? [o.two] : S.out === 'dur' ? [o.dur] : S.out === 'mag' ? o.mag : S.out === 'ext' ? [o.ext] : [o.mean];
+
+const gkey = () => [S.st, S.hx, S.hy, S.qx, S.qy, S.vx, S.vy, S.out, S.cut, S.qc, S.jp, S.reg.join('.')].join('|');
+
+let CUR = null;
+const ord = q => { const n = Math.round(q * 100), d = n % 100; return n + (d > 10 && d < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'); };
+const HOVER = {
+  drought: 'A low 30-day precipitation total', rain: 'A high daily precipitation total', heat: 'A high daily maximum temperature, on 3 days or more in a row',
+  cold: 'A low daily minimum temperature, on 3 days or more in a row', wind: 'A high daily mean wind speed',
+  percentile: 'Beyond a percentile of the values of a 5-day window around the same day of year in the reference period, 1991 to 2020. Where a way of combining takes a value, it takes the day\'s rank among the reference values', fitted: 'The probability under a gamma distribution fitted to the values of a 5-day window around the same day of year in the reference period. Not offered for temperature, where a fitted normal distribution is the z-score',
+  zscore: 'The departure from the mean of a 5-day window around the same day of year in standard deviations, read as a normal probability', empirical: 'The value\'s rank among the values of a 5-day window around the same day of year in the reference period, as a standard normal value',
+  fixed: 'Beyond one value in the variable\'s own units, the same on every day of year. Where a way of combining takes a value, it takes the day\'s rank among the reference values', weighted: 'Half the z-score of the variable plus half its z-score over a period three times longer (90 days for drought, 3 days for the others)',
+  fixedpct: 'Beyond both a fixed value and a percentile of a 5-day window around the same day of year. Where a way of combining takes a value, it takes the day\'s rank among the reference values', anomaly: 'The departure from the mean of a 5-day window around the same day of year, in the variable\'s own units. Where a way of combining takes a value, it takes the day\'s rank among the reference values',
+  te: 'Both hazards beyond their thresholds on the same day', jp: 'For each day, the share of days in the reference period at least as extreme in both hazards', diff: 'The first hazard\'s standard normal value minus its value 30 days later (7 days for a daily variable)',
+  ratio: 'The second hazard\'s probability divided by one minus the first\'s', area: 'The share of the marked grid cells beyond the first hazard\'s threshold plus the share beyond the second\'s. A compound event day when the two add to 1 or more. It works on 5 or more grid cells, marked by clicks or a drag on the map',
+  sum: 'Half the first hazard\'s standard normal value plus half the second\'s', prod: 'The product of the two hazards\' probabilities',
+  occ: 'By year: a hazard occurs in a year with more days beyond its threshold than in three of four years of the reference period',
+  cut_hazards: 'Each hazard has its own threshold. A compound event day has an index value at least as extreme as that of a day with both hazards exactly at their thresholds',
+  cut_combined: 'One threshold on the index value alone, as a percentile of its values in the reference period. The two hazards\' thresholds only show which hazards are extreme on an event day',
+  jp_and: 'The probability that a day is at least this extreme in both hazards', jp_or: 'The probability that a day is at least this extreme in either hazard',
+  freq: 'The number of compound event days a year', dur: 'The maximum number of consecutive compound event days in each year, as a mean over the years',
+  mag: 'Each hazard\'s most extreme value on a compound event day of each year, as a mean over the years with one',
+  ext: 'On a compound event day, the percentage of the marked grid cells affected, as a mean over those days. It works on two or more grid cells, marked by clicks or a drag on the map' };
+const LISTS = [
+  { id: 'chx', reset: 'vx', opts: HZS, now: () => S.hx, set: h => ({ hx: h, dx: null }), name: h => HAZ[h].label, title: h => HOVER[h], off: h => h === S.hy },
+  { id: 'chy', reset: 'vy', opts: HZS, now: () => S.hy, set: h => ({ hy: h, dy: null }), name: h => HAZ[h].label, title: h => HOVER[h], off: h => h === S.hx },
+  { id: 'ccx', reset: 'vx', pick: 1, opts: CATS, now: () => S.catx, set: c => ({ catx: c }), name: c => CAT[c].label, title: c => HOVER[c], off: c => c === 'fitted' && !HAZ[S.hx].dist },
+  { id: 'ccy', reset: 'vy', pick: 1, opts: CATS, now: () => S.caty, set: c => ({ caty: c }), name: c => CAT[c].label, title: c => HOVER[c], off: c => c === 'fitted' && !HAZ[S.hy].dist },
+  { id: 'cfam', pick: 1, opts: FAMS, now: () => S.fam, set: f => ({ fam: f, cut: CUT0[f] || S.cut }), name: f => FAM[f][0], title: f => HOVER[f], off: f => f === 'area' && S.reg.length < MINAREA },
+  { id: 'ccut', pick: 1, opts: ['hazards', 'combined'], off: v => v === 'combined' && !VALUE.includes(S.fam), now: () => VALUE.includes(S.fam) ? S.cut : 'hazards', set: v => ({ cut: v }), name: v => ({ hazards: 'Each hazard', combined: 'The index value' })[v], title: v => HOVER['cut_' + v] },
+  { id: 'cjp', pick: 1, opts: ['and', 'or'], now: () => S.jp, set: v => ({ jp: v }), name: v => ({ and: 'of both', or: 'of either' })[v], title: v => HOVER['jp_' + v] },
+  { id: 'cout', pick: 1, opts: OUTS, now: () => S.out, set: o => ({ out: o }), name: o => OUT[o], title: o => HOVER[o], off: o => o !== 'freq' && (S.fam === 'occ' || (o === 'ext' && (S.reg.length < 2 || S.fam === 'area'))) },
+];
+
+// a list of ways shows its current choice on one line; a click opens the full list over the page, a choice or a click elsewhere closes it
+const closeLists = () => document.querySelectorAll('.pop').forEach(e => e.hidden = true);
+document.addEventListener('click', e => { if (!e.target.closest('.pick')) closeLists(); });
+function build() {  // the rows are written once; later changes only set states
+  for (const c of LISTS) {
+    const el = $(c.id);
+    el.innerHTML = c.opts.map((o, k) => { const n = c.name(o); return `<div class="hrow" data-k="${k}"${c.title ? ` title="${c.title(o)}"` : ''}><i></i><span class="n">${n}</span></div>`; }).join('');
+    el.addEventListener('click', e => { const t = e.target.closest('[data-k]'); if (!t || t.classList.contains('off')) return; Object.assign(S, c.set(c.opts[+t.dataset.k])); if (c.reset) S[c.reset] = null; closeLists(); update(true); });
+    if (c.pick) el.previousElementSibling.addEventListener('click', () => { const open = el.hidden; closeLists(); el.hidden = !open; });
+  }
+  // the island of Ireland, one scale for both axes after correcting longitude by the cosine of the middle latitude; on it, the ERA5 grid cells of the data, each at its own size
+  const svg = $('map'), W = 206, k = Math.cos(53.4 * Math.PI / 180), all = IRELAND.flat(), lon0 = Math.min(...all.map(p => p[0])), lon1 = Math.max(...all.map(p => p[0])), lat0 = Math.min(...all.map(p => p[1])), lat1 = Math.max(...all.map(p => p[1]));
+  const mL = 6, mR = 6, mT = 4, mB = 6, sc = Math.min((W - mL - mR) / ((lon1 - lon0) * k), (196 - mT - mB) / (lat1 - lat0)), X = lon => mL + (lon - lon0) * k * sc, Yp = lat => mT + (lat1 - lat) * sc;
+  svg.setAttribute('height', Math.ceil((lat1 - lat0) * sc + mT + mB));
+  let s = IRELAND.map(ring => `<path class="land" d="M${ring.map(p => X(p[0]).toFixed(1) + ' ' + Yp(p[1]).toFixed(1)).join('L')}Z"/>`).join('');
+  const half = OBS.cell / 2, deg = v => Math.abs(v).toFixed(2);
+  s += OBS.cells.map((c, i) => `<g class="dot" data-k="${i}"><title>${deg(c.lat)}° N, ${deg(c.lon)}° W. A click marks this grid cell or takes it out; a drag marks every cell in its box</title><rect class="m" x="${X(c.lon - half).toFixed(1)}" y="${Yp(c.lat + half).toFixed(1)}" width="${(OBS.cell * k * sc).toFixed(1)}" height="${(OBS.cell * sc).toFixed(1)}"/></g>`).join('');
+  s += IRELAND.map(ring => `<path class="coast" d="M${ring.map(p => X(p[0]).toFixed(1) + ' ' + Yp(p[1]).toFixed(1)).join('L')}Z"/>`).join('');
+  svg.innerHTML = s;
+  // a click on a cell marks it and makes it the chosen cell, whose pictures steps 2 and 3 show; a click on a marked cell takes it out (the next marked cell is then chosen).
+  // A drag from a cell marks every cell that the box from the press to the pointer touches, the pressed cell chosen; where the box holds more than MAXREG, the MAXREG nearest the pressed cell
+  const box = OBS.cells.map(c => [X(c.lon - half), Yp(c.lat + half), OBS.cell * k * sc, OBS.cell * sc]), at = e => new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+  const away = k0 => i => Math.hypot(OBS.cells[i].lat - OBS.cells[k0].lat, (OBS.cells[i].lon - OBS.cells[k0].lon) * k);
+  let drag = null; const cellAt = e => { const t = document.elementFromPoint(e.clientX, e.clientY), d = t && t.closest ? t.closest('#map .dot') : null; return d ? +d.dataset.k : null; };
+  svg.addEventListener('pointerdown', e => { const c = cellAt(e); if (c == null) return; drag = { a: at(e), k: c, reg: null }; try { svg.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (!drag) return; const b = at(e), x0 = Math.min(drag.a.x, b.x), x1 = Math.max(drag.a.x, b.x), y0 = Math.min(drag.a.y, b.y), y1 = Math.max(drag.a.y, b.y), k0 = drag.k, d = away(k0);
+    const inBox = box.flatMap(([x, y, w, h], i) => i !== k0 && x < x1 && x + w > x0 && y < y1 && y + h > y0 ? [i] : []); if (!drag.reg && !inBox.length) return;  // still a click
+    const reg = [k0, ...inBox.sort((i, j) => d(i) - d(j)).slice(0, MAXREG - 1)]; if (!drag.reg || reg.join() !== drag.reg.join()) { drag.reg = reg; cells(reg); } });
+  svg.addEventListener('pointerup', () => { if (!drag) return; const { k: c, reg: dragged } = drag; drag = null;
+    const reg = dragged || (S.reg.includes(c) ? (S.reg.length > 1 ? S.reg.filter(j => j !== c) : S.reg) : [c, ...S.reg].slice(0, MAXREG)); cells(reg);
+    Promise.all(reg.map(loadCell)).then(() => { if (reg[0] !== S.st) S.vx = S.vy = null; S.st = reg[0]; S.reg = reg; update(true); }); });
+}
+
+// on the map: the chosen cell, and the other cells of the region
+function cells(reg) { document.querySelectorAll('#map .dot').forEach(d => { const k = +d.dataset.k; d.classList.toggle('on', k === reg[0]); d.classList.toggle('in', k !== reg[0] && reg.includes(k)); }); }
+
+function fillLists() {
+  for (const c of LISTS) { const now = c.now(); [...$(c.id).children].forEach((row, k) => { const o = c.opts[k]; row.classList.toggle('on', o === now); row.classList.toggle('off', !!c.off && c.off(o)); }); if (c.pick) $(c.id).previousElementSibling.firstChild.textContent = c.name(now); }
+  $('tcx').textContent = HAZ[S.hx].label; $('tcy').textContent = HAZ[S.hy].label;
+}
+
+// ---- Sensitivity: the small settings moved one at a time, everything else held
+// where a family's threshold opens, by what most of its published uses in the database do
+const CUT0 = { sum: 'combined', ratio: 'combined', jp: 'combined', diff: 'combined', prod: 'hazards' };
+const onValue = () => S.cut === 'combined' && VALUE.includes(S.fam), durOn = () => ['te', 'area', 'occ'].includes(S.fam) && [S.hx, S.hy].some(h => RUN_HZ.includes(h)), NUDGE = new Map(), nkey = () => [gkey(), S.catx, S.caty, S.fam].join('|'), val = o => vals(o)[0], qq = v => Math.min(0.995, +v.toFixed(3));
+function nudges() {  // vs: the numbers of the result under each other value of the setting (v: the first of them); lo and hi: for each number, the lowest and the highest of those and the current one
+  const cur = vals(CUR), drought = S.hx === 'drought' || S.hy === 'drought', alt = (...overs) => overs.map(o => vals(answer(o)));
+  return [
+    { id: 'thrM', vs: onValue() ? alt({ qc: qq(S.qc + 0.025) }) : alt({ qx: qq(S.qx + 0.025), qy: qq(S.qy + 0.025) }) },
+    { id: 'thrL', vs: onValue() ? alt({ qc: qq(S.qc - 0.025) }) : alt({ qx: qq(S.qx - 0.025), qy: qq(S.qy - 0.025) }) },
+    { id: 'durS', vs: durOn() ? alt({ mindur: S.mindur - 1 }) : null },  // one day shorter and one day longer
+    { id: 'durL', vs: durOn() ? alt({ mindur: S.mindur + 1 }) : null },
+    { id: 'ref', vs: alt({ ref: [1981, 2010] }) },
+    { id: 'accS', vs: drought ? alt({ acc: S.acc - 10 }).map(a => S.out === 'mag' ? a.map((x, c) => (c ? S.hy : S.hx) === 'drought' ? undefined : x) : a) : null },  // under magnitude a total of another length is another variable, so drought has no number here
+    { id: 'accL', vs: drought ? alt({ acc: S.acc + 10 }).map(a => S.out === 'mag' ? a.map((x, c) => (c ? S.hy : S.hx) === 'drought' ? undefined : x) : a) : null },
+  ].map(r => ({ ...r, v: r.vs && r.vs.map(a => a[0]), lo: r.vs && cur.map((x, c) => Math.min(x, ...r.vs.map(a => a[c]))), hi: r.vs && cur.map((x, c) => Math.max(x, ...r.vs.map(a => a[c]))) }));
+}
+function fillNudge() { const k = nkey(); if (!NUDGE.has(k)) { if (NUDGE.size > 300) NUDGE.clear(); NUDGE.set(k, nudges()); } tornado(); }
+// the scale of the Sensitivity plot for each number of the result: its two ends, its ticks, its name and the decimals of its numbers.
+// It runs from 0 to a round number a tenth or more above the largest number shown, so the spread of this result fills the plot
+function scales(rows) {
+  const most = Math.max(...vals(CUR).filter(Number.isFinite), ...(rows || []).filter(r => r.vs).flatMap(r => r.hi.filter(Number.isFinite)), 0);
+  const upTo = (cap, name, d) => { const m = Math.max(most * 1.1, 1), raw = m / 5, mag = 10 ** Math.floor(Math.log10(raw)), st = [1, 2, 5, 10].find(k => k * mag >= raw) * mag, a1 = Math.min(cap, Math.ceil(m / st - 1e-9) * st); return [{ a0: 0, a1, tk: ticks(0, a1, 5), name, d }]; };
+  if (CUR.occ) return upTo(NY, 'Years with both hazards', 0);
+  if (S.out === 'freq') return upTo(Infinity, 'Days a year', 1);
+  if (S.out === 'dur') return upTo(Infinity, 'Maximum consecutive event days', 1);
+  if (S.out === 'ext') return upTo(100, 'Percentage of the marked grid cells', 0);
+  // magnitude: each hazard in its own units, on a scale that holds every number of the plot
+  return vals(CUR).map((cur, c) => { const hz = c ? S.hy : S.hx, all = [cur]; if (rows) for (const r of rows) if (r.vs) all.push(r.lo[c], r.hi[c]);
+    const f = all.filter(Number.isFinite), lo = f.length ? Math.min(...f) : 0, hi = f.length ? Math.max(...f) : 1, pad = Math.max(hi - lo, 0.5), cold = HAZ[hz].v === 'tmax' || HAZ[hz].v === 'tmin', a0 = cold ? lo - pad : Math.max(0, lo - pad), a1 = hi + pad;
+    return { a0, a1, tk: ticks(a0, a1, 4), name: `${HAZ[hz].label} (${HAZ[hz].unit})`, d: 1 }; });
+}
+function tornado() {  // one bar per setting, from the lowest to the highest result it gives, the current result among them; the line is the current result
+  const [g, W, H] = ctx('tornado'), ya = H - 42, ink = css('--ink'), muted = css('--muted'), off = css('--off'), rows = NUDGE.get(nkey()), cur = vals(CUR), SC = scales(rows), pw = SC.length > 1 ? (W - 20) / 2 : W;
+  const runs = [S.hx, S.hy].filter(h => RUN_HZ.includes(h)).map((h, i) => i ? lower(h) : HAZ[h].label).join(' and ') || 'Heatwave';
+  const thw = onValue() ? 'Index threshold' : 'Both thresholds';
+  const LAB = [`${thw} 2.5 percentile points more extreme`, `${thw} 2.5 percentile points less extreme`, `${runs} from ${S.mindur} to ${S.mindur - 1} days in a row`, `${runs} from ${S.mindur} to ${S.mindur + 1} days in a row`, 'Reference period from 1991–2020 to 1981–2010', `Drought from a ${S.acc}-day to a ${S.acc - 10}-day precipitation total`, `Drought from a ${S.acc}-day to a ${S.acc + 10}-day precipitation total`], F = '13px "Helvetica Neue", Arial, sans-serif', FS = '11px "Helvetica Neue", Arial, sans-serif';
+  // every setting keeps its place; one that does not apply to this index is greyed, named in general terms, with no bar
+  const OFFLAB = [, , `Heatwave or cold wave from ${S.mindur} to ${S.mindur - 1} days in a row`, `Heatwave or cold wave from ${S.mindur} to ${S.mindur + 1} days in a row`, , `Drought from a ${S.acc}-day to a ${S.acc - 10}-day precipitation total`, `Drought from a ${S.acc}-day to a ${S.acc + 10}-day precipitation total`], show = LAB.map((s, k) => k), PP = (ya - 46) / show.length;
+  // under magnitude the plot has two halves, one for each hazard, each with its own scale
+  const PAN = SC.map((sc, c) => { const ml = c * (pw + 20) + 30, w = pw - 60; return { ...sc, ml, w, X: v => ml + (Math.min(Math.max(v, sc.a0), sc.a1) - sc.a0) / (sc.a1 - sc.a0) * w, num: v => fmt(v, sc.d) + (v > sc.a1 ? ' ›' : v < sc.a0 ? ' ‹' : ''), cur: cur[c], c }; });
+  for (const p of PAN) { g.strokeStyle = ink; g.lineWidth = 1; g.beginPath(); g.moveTo(p.ml, ya + 0.5); g.lineTo(p.ml + p.w, ya + 0.5); g.stroke();
+    for (const t of p.tk) { g.beginPath(); g.moveTo(p.X(t) + 0.5, ya); g.lineTo(p.X(t) + 0.5, ya + 4); g.stroke(); text(g, String(t), p.X(t), ya + 16, { a: 'center', c: muted, k: 'axis' }); }
+    text(g, p.name, p.ml + p.w / 2, ya + 36, { a: 'center', k: 'axis' }); }
+  text(g, 'Sensitivity', 0, 12, { f: '700 13px "Helvetica Neue", Arial, sans-serif' });
+  show.forEach((k, kk) => { const s = LAB[k], y0 = 46 + kk * PP, r = rows && rows[k], on = r && r.vs, yb = y0 + 24, bh = 20;
+    if (on || !rows) text(g, s, 0, y0 + 14, { f: F }); else text(g, OFFLAB[k] || s, 0, y0 + 14, { f: F, c: off });
+    for (const p of PAN) { if (!Number.isFinite(p.cur)) continue; const xc = p.X(p.cur), lo = on ? r.lo[p.c] : NaN, hi = on ? r.hi[p.c] : NaN;
+      const numT = p.num;
+      if (Number.isFinite(lo) && Number.isFinite(hi)) { let a = p.X(lo), b = p.X(hi); if (b - a < 2) { if (lo < p.cur) a = b - 2; else if (hi > p.cur) b = a + 2; else { a = xc - 1; b = xc + 1; } }
+        g.fillStyle = css('--range'); g.fillRect(a, yb, b - a, bh); mark(g, a, yb, b - a, bh);
+        // a number at each end that another value of the setting gives; none at the line, which is the current result
+        g.save(); g.font = F; const wb = g.measureText(numT(hi)).width; g.restore(); const low = lo < p.cur, high = hi > p.cur;
+        // one number, that of the other value of the setting: beside the far end of the bar, or beside the line where the end has no room
+        g.save(); g.font = F; const wn = g.measureText(numT(lo)).width, wm = g.measureText(numT(hi)).width; g.restore();
+        if (low) { const fits = a - 6 - wn >= 2; text(g, numT(lo), fits ? a - 6 : xc + 6, yb + 15, { a: fits ? 'right' : 'left', f: F }); }
+        else if (!high) text(g, numT(lo), xc - 6, yb + 15, { a: 'right', f: F });
+        if (high) { const fits = b + 6 + wm <= W - 2; text(g, numT(hi), fits ? b + 6 : xc - 6, yb + 15, { a: fits ? 'left' : 'right', f: F }); } }
+      else if (on && r.vs.some(a => Number.isNaN(a[p.c]))) text(g, 'none', xc - 6, yb + 15, { a: 'right', f: F });  // no event day is left under this setting
+      else if (on && r.vs.every(a => a[p.c] === undefined)) text(g, '–', xc - 6, yb + 15, { a: 'right', f: F, c: off });  // under magnitude, the 90-day total is another variable, so drought has no number here
+      // the line of the current result runs down the plot, past every bar, and stops only for the names of the settings
+      g.strokeStyle = ink; g.lineWidth = 1.5; g.beginPath(); g.moveTo(xc, y0 + 20); g.lineTo(xc, kk < show.length - 1 ? y0 + PP : ya); g.stroke(); mark(g, xc - 0.75, y0 + 20, 1.5, (kk < show.length - 1 ? y0 + PP : ya) - y0 - 20); } });
+}
+
+function update(charts) {
+  for (const w of ['x', 'y']) if (S['cat' + w] === 'fitted' && !HAZ[S['h' + w]].dist) S['cat' + w] = 'zscore';
+  if (S.fam === 'area' && S.reg.length < MINAREA) S.fam = 'te';
+  if (S.out !== 'freq' && (S.fam === 'occ' || (S.out === 'ext' && (S.reg.length < 2 || S.fam === 'area')))) S.out = 'freq';
+  CUR = answer({});
+  const one = (n, words) => `<div class="big">${n}</div><div class="unit">${words}</div>`, hz = [S.hx, S.hy];
+  $('answer').innerHTML = CUR.occ ? one(CUR.two, `of ${NY} years<br>have both hazards`) : S.out === 'dur' ? one(fmt(CUR.dur), 'maximum number of<br>consecutive compound<br>event days a year,<br>on average') : S.out === 'ext' ? one(fmt(CUR.ext, 0), '% of the marked<br>grid cells affected<br>per compound<br>event day')
+    : S.out === 'mag' ? `<div class="big two">${CUR.mag.map((v, c) => `<div>${fmt(v)}<small> ${HAZ[hz[c]].unit}</small> <span>${MOST[hz[c]]}</span></div>`).join('')}</div><div class="unit">compound event<br>day of the year,<br>on average</div>` : one(fmt(CUR.mean), 'compound event<br>days a year');
+  { const a = $('answer'), u = a.querySelector('.unit'); for (let f = 15; u && f >= 11 && (a.scrollWidth > a.clientWidth || a.scrollHeight > a.clientHeight); f--) u.style.font = `700 ${f}px/${Math.round(f * 20 / 16)}px "Helvetica Neue", Arial, sans-serif`; }  // the words shrink until they fit beside the number, in any font
+  plane(); tornado(); bell('x'); bell('y'); fillLists(); fields();
+  $('andthr').style.color = onValue() ? css('--off') : '';
+  $('areanote').style.display = S.fam === 'area' ? '' : 'none';
+  $('qcbox').style.display = onValue() ? '' : 'none'; for (const e of [$('pjp')]) e.style.visibility = S.fam === 'jp' ? 'visible' : 'hidden';
+  // the index value's threshold is named as the percentile it is: a low one where a low value is extreme (the joint probability), as for drought
+  const lowc = S.fam === 'jp', pc = lowc ? 1 - S.qc : S.qc, qn = +(pc * 100).toFixed(1); if (document.activeElement !== $('vqc')) $('vqc').value = qn; $('qcsfx').textContent = Number.isInteger(qn) ? ord(pc).replace(/^\d+/, '') : 'th';
+  for (const e of [$('chy').parentElement, $('belly').closest('.row > div')]) { e.style.opacity = S.fam === 'diff' ? 0.3 : ''; e.style.pointerEvents = S.fam === 'diff' ? 'none' : ''; }
+  cells(S.reg);
+  if (charts) requestAnimationFrame(() => setTimeout(fillNudge, 0));  // after the first paint
+}
+
+// Every label drawn on a canvas is recorded with its box (LABELS), and every bar and data area (MARKS), for the label test.
+const LABELS = {}, MARKS = {};
+function ctx(id) { const c = $(id), W = parseFloat(c.style.width), H = parseFloat(c.style.height); c.width = W * 2; c.height = H * 2; const g = c.getContext('2d'); g.scale(2, 2); g.font = '12px "Helvetica Neue", Arial, sans-serif'; g.textBaseline = 'alphabetic'; g.id = id; LABELS[id] = []; MARKS[id] = []; return [g, W, H]; }
+function text(g, s, x, y, o = {}) {
+  g.save(); g.fillStyle = o.c || css('--ink'); g.textAlign = o.a || 'left'; if (o.f) g.font = o.f;
+  if (o.halo) { g.strokeStyle = o.halo; g.lineWidth = 3; g.lineJoin = 'round'; g.strokeText(s, x, y); }
+  const m = g.measureText(s), t = g.getTransform(), x0 = x - m.actualBoundingBoxLeft, x1 = x + m.actualBoundingBoxRight, y0 = y - m.actualBoundingBoxAscent, y1 = y + m.actualBoundingBoxDescent;
+  const p = [[x0, y0], [x1, y0], [x1, y1], [x0, y1]].map(([a, b]) => [(t.a * a + t.c * b + t.e) / 2, (t.b * a + t.d * b + t.f) / 2]), px = p.map(v => v[0]), py = p.map(v => v[1]);
+  LABELS[g.id].push({ s, k: o.k || 'mark', x: Math.min(...px), y: Math.min(...py), w: Math.max(...px) - Math.min(...px), h: Math.max(...py) - Math.min(...py) });
+  g.fillText(s, x, y); g.restore(); return m.width;
+}
+const mark = (g, x, y, w, h) => { if (w > 0 && h > 0) MARKS[g.id].push([x, y, w, h]); };
+const BOLD = '600 12px "Helvetica Neue", Arial', AX = { k: 'axis' };
+
+// ---- the plane of the two hazards: each day a point, the region the index identifies shaded
+const PL = { ml: 46, mt: 22, w: 466, h: 466 };
+function planeGeom() {
+  const f = S.fam, r = CUR.r;
+  if (f === 'occ') return null;
+  const zx = PhiInv(r.X.pt), zy = f === 'diff' ? PhiInv(r.X.pt) : PhiInv(r.Y.pt), px = r.X.pt, py = f === 'diff' ? r.X.pt : r.Y.pt;
+  const rules = { te: (a, b) => a >= zx && b >= zy, jp: (a, b) => r.inside(a, b), sum: (a, b) => a + b >= zx + zy, diff: (a, b) => a + b >= zx + zy,
+    prod: (a, b) => Phi(a) * Phi(b) >= px * py, ratio: (a, b) => Phi(b) / Math.max(1 - Phi(a), 0.0005) >= py / Math.max(1 - px, 0.0005) };
+  if (onValue()) { const L = r.limit; Object.assign(rules, { sum: (a, b) => 0.5 * a + 0.5 * b >= L, diff: (a, b) => a + b >= L, prod: (a, b) => Phi(a) * Phi(b) >= L, ratio: (a, b) => Phi(b) / Math.max(1 - Phi(a), 0.0005) >= L }); }
+  if (f === 'area') { const k = S.reg.length; return { lo: -0.5 / k, hi: 1 + 0.5 / k, k, xs: v => v, lin: true, rule: (a, b) => a + b >= 1 - 1e-9 }; }  // the two shares, from 0 to 1, with half a step to spare at each end
+  return { lo: -3.4, hi: 3.4, xs: PhiInv, zx, zy, rule: rules[f] };
+}
+let EDGE = null;
+// what the points and the colours of the event days mean, in the lower left corner of the plane, or at a given left edge and baseline of its last line;
+// the first line says what a point is; a colour with no point on the plane is greyed in place, so the legend never moves
+function legend(g, region, at, unit, have, short) {  // short: the name of the days the minimum duration drops, drawn as rings
+  const keys = onValue() ? [] : [['both', 'Both hazards extreme'], ['one', 'One hazard extreme']];  // with one threshold on the index value, no hazard is called extreme: an event day is one colour, the ink in the region's square
+  const { ml, mt, h } = PL, n = keys.length + (region ? 2 : 1) + (short ? 1 : 0), x = at ? at[0] : ml + 14, y = (at ? at[1] : mt + h - 15) - 17 * (n - 1), d = region ? 12 : 0, off = css('--off'), muted = css('--muted');
+  const wide = short ? g.measureText(short).width : 0;  // in the canvas's own font, which text() writes in
+  g.fillStyle = 'rgba(255,255,255,0.88)'; g.fillRect(x - 8, y - 14, Math.max(162 + d, wide + 28), 17 * n + 6);
+  g.fillStyle = css('--range'); g.fillRect(x + 2, y - 6, 4, 4); text(g, `Every ${unit}, ${Y0} to ${Y0 + NY - 1}`, x + 14, y, { c: muted });
+  if (region) { const yr = y + 17; g.fillStyle = css('--shade'); g.fillRect(x, yr - 8, 8, 8); g.strokeStyle = css('--ink'); g.lineWidth = 1; g.strokeRect(x + 0.5, yr - 7.5, 8, 8); text(g, region, x + 14, yr); if (onValue()) { g.fillStyle = css('--ink'); g.fillRect(x + 2.9, yr - 5.1, 2.2, 2.2); } }
+  keys.forEach(([c, s], k) => { const yy = y + (k + (region ? 2 : 1)) * 17, none = !have[c]; g.fillStyle = none ? off : css('--' + c); g.fillRect(x + d, yy - 8, 8, 8); text(g, s, x + d + 14, yy, none ? { c: off } : {}); });
+  if (short) { const yy = y + (n - 1) * 17, none = !have.short; g.strokeStyle = none ? off : css('--ink'); g.lineWidth = 1; g.beginPath(); g.arc(x + 4, yy - 4, 3, 0, 7); g.stroke(); text(g, short, x + 14, yy, none ? { c: off } : {}); }
+}
+function plane() {
+  const [g, W, H] = ctx('plane'), { ml, mt, w, h } = PL, r = CUR.r, f = S.fam, ink = css('--ink'), muted = css('--muted');
+  EDGE = null; $('plane').title = f === 'occ' ? 'Each point is a year.' : f === 'area' ? 'Each point is a day: the share of the marked grid cells beyond each threshold.' : onValue() ? 'Each point is a day. The line joins the days whose index value equals its threshold.' : 'Each point is a day. The ring is a day at both thresholds. The line joins the days with the same index value as that day.';
+  if (f === 'occ') return planeYears(g, W, H);
+  const G = planeGeom(), X = v => ml + (v - G.lo) / (G.hi - G.lo) * w, Yp = v => mt + h - (v - G.lo) / (G.hi - G.lo) * h;
+  // the region, cell by cell, from the rule that identifies an event day under this way of combining
+  g.fillStyle = css('--shade');
+  const cell = 2, cols = Math.round(w / cell), rows = Math.round(h / cell);
+  for (let c = 0; c < cols; c++) for (let k = 0; k < rows; k++) { const a = G.lo + (c + 0.5) / cols * (G.hi - G.lo), b = G.lo + (rows - k - 0.5) / rows * (G.hi - G.lo); if (G.rule(a, b)) g.fillRect(ml + c * w / cols, mt + k * h / rows, w / cols + 0.3, h / rows + 0.3); }
+  // the days
+  // the shares take only the steps of one grid cell, so each day is spread at random within 0.4 of a step of its own place;
+  // an event day on the line (shares adding to exactly 1) is spread to the side of the line it belongs to
+  const frac = v => v - Math.floor(v), jit = f === 'area' ? (i, t) => (frac(Math.sin(i * (t ? 78.233 : 12.9898)) * 43758.5453) - 0.5) * 0.8 / G.k : () => 0;
+  // under threshold exceedance with a minimum duration on a heatwave or cold wave: the days that a 1-day minimum would identify and the minimum drops
+  const runHz = [S.hx, S.hy].filter(hz => RUN_HZ.includes(hz)), shortOn = f === 'te' && S.mindur > 1 && runHz.length > 0, short = i => shortOn && !r.found[i] && (r.X.day || r.X.met)[i] && (r.Y.day || r.Y.met)[i];
+  const shortName = shortOn ? `${runHz.map((hz, k) => k ? lower(hz) : HAZ[hz].label).join(' or ')} shorter than ${S.mindur} days` : null;
+  const layers = [[i => !r.found[i] && !short(i), 'rgba(120,118,112,0.16)', 1.6, '']].concat(onValue() ? [[i => r.found[i], css('--ink'), 2.2, 'found']]
+    : [[i => r.found[i] && !r.both[i], css('--one'), 2.2, 'one'], [i => r.found[i] && r.both[i], css('--both'), 2.2, 'both']]);
+  const pts = [], own = [], have = { found: 0, one: 0, both: 0, short: 0 };
+  layers.forEach(([test, col, rad, cls]) => { g.fillStyle = col; for (let i = 0; i < N; i++) if (r.ok[i] && test(i)) { if (cls) have[cls]++; const a0 = G.xs(r.ax[i]), b0 = G.xs(r.ay[i]), flip = f === 'area' && r.found[i] && a0 + b0 + jit(i, 0) + jit(i, 1) < 1 ? -1 : 1, a = a0 + flip * jit(i, 0), b = b0 + flip * jit(i, 1); g.fillRect(X(a) - rad / 2, Yp(b) - rad / 2, rad, rad); pts.push([X(a), Yp(b)]); if (col === css('--one')) own.push([X(a), Yp(b)]); } });
+  mark(g, ml, mt, w, h);
+  // axes
+  g.strokeStyle = ink; g.lineWidth = 1; g.beginPath(); g.moveTo(ml, mt); g.lineTo(ml, mt + h); g.lineTo(ml + w, mt + h); g.stroke();
+  const ticks = G.lin ? [0, 0.5, 1] : [-3, -2, -1, 0, 1, 2, 3];
+  for (const t of ticks) { text(g, String(t), X(t), mt + h + 16, { a: 'center', c: muted, k: 'axis' }); text(g, String(t), ml - 8, Yp(t) + 4, { a: 'right', c: muted, k: 'axis' }); }
+  const L = S.hx === 'drought' ? S.acc : S.lag;
+  const ax = G.lin ? r.axis : f === 'diff' ? [`${HAZ[S.hx].label}, standard normal value (${MORE[S.hx]} →)`, `Same variable, ${L} days later (${LESS[S.hx]} →)`]
+    : [`${HAZ[S.hx].label}, standard normal value (${MORE[S.hx]} →)`, `${HAZ[S.hy].label}, standard normal value (${MORE[S.hy]} →)`];
+  text(g, ax[0], ml + w / 2, mt + h + 36, { a: 'center', k: 'axis' });
+  g.save(); g.translate(14, mt + h / 2); g.rotate(-Math.PI / 2); text(g, ax[1], 0, 0, { a: 'center', k: 'axis' }); g.restore();
+  // the two thresholds, set in step 2 and fixed here; each named at the end of its line, outside the days
+  if (!G.lin) {
+    const hx = X(G.zx), hy = Yp(G.zy);
+    // the edge of the region: the days whose index value equals that of a day at both thresholds, which is the ring where the two thresholds cross
+    const edge = [];
+    if (f === 'te') edge.push([hx, mt], [hx, hy], [ml + w, hy]);
+    else for (let px = 0; px <= w; px++) {
+      const a = G.lo + px / w * (G.hi - G.lo); if (!G.rule(a, G.hi)) continue;
+      let lo = G.lo, hi = G.hi; if (G.rule(a, lo)) hi = lo; else for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; G.rule(a, m) ? hi = m : lo = m; }
+      edge.push([ml + px, Yp(hi)]);
+    }
+    EDGE = { ring: [hx, hy], pts: edge };
+    g.save(); g.beginPath(); g.rect(ml, mt, w, h); g.clip(); g.strokeStyle = ink; g.lineWidth = 1.25; g.lineJoin = 'round'; g.beginPath(); edge.forEach((p, k) => k ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.stroke(); g.restore();
+    if (!onValue()) {
+    g.strokeStyle = ink; g.lineWidth = 1.5; g.setLineDash([5, 4]);
+    g.beginPath(); g.moveTo(hx, 3); g.lineTo(hx, mt + h); g.stroke();
+    if (f !== 'diff') { g.beginPath(); g.moveTo(ml, hy); g.lineTo(ml + w + 3, hy); g.stroke(); }
+    g.setLineDash([]);
+    // each threshold named at the end of its line, with the minimum duration where it applies (heatwave, cold wave); a name with no room left of its line goes to the right
+    const run = hz => RUN_HZ.includes(hz) && S.mindur > 1 ? `, ${S.mindur} days or more in a row` : '', nx = `${lower(S.hx)} threshold${run(S.hx)}`, ny = `${lower(S.hy)} threshold${run(S.hy)}`;
+    g.save(); g.font = BOLD; const wx = g.measureText(nx).width, wy = g.measureText(ny).width; g.restore();
+    text(g, nx, hx - 6 - wx >= 2 ? hx - 6 : hx + 6, 15, { a: hx - 6 - wx >= 2 ? 'right' : 'left', f: BOLD });
+    if (f !== 'diff') { g.save(); g.translate(ml + w + 15, Math.min(Math.max(hy, wy / 2 + 2), H - wy / 2 - 2)); g.rotate(-Math.PI / 2); text(g, ny, 0, 0, { a: 'center', f: BOLD }); g.restore(); }
+    g.fillStyle = '#fff'; g.strokeStyle = ink; g.lineWidth = 1.5; g.beginPath(); g.arc(EDGE.ring[0], EDGE.ring[1], 5, 0, 7); g.fill(); g.stroke(); }
+  }
+  if (f === 'area') { g.strokeStyle = ink; g.lineWidth = 1.25; g.beginPath(); g.moveTo(X(0), Yp(1)); g.lineTo(X(1), Yp(0)); g.stroke(); }  // the edge of the region: the two shares add to 1
+  if (shortOn) { g.strokeStyle = ink; g.lineWidth = 0.9; for (let i = 0; i < N; i++) if (r.ok[i] && short(i)) { have.short++; g.beginPath(); g.arc(X(G.xs(r.ax[i])), Yp(G.xs(r.ay[i])), 1.8, 0, 7); g.stroke(); } }
+  legend(g, 'Days this index identifies', f === 'area' ? [X(0.12), Yp(0.15)] : null, 'day', have, shortName);  // shares: off the corner of no share, where most days sit, into the empty space under the line
+}
+function planeYears(g, W, H) {  // sum of hazard occurrences: the points are years
+  const { ml, mt, w, h } = PL, r = CUR.r, ink = css('--ink'), muted = css('--muted');
+  const c = [r.X, r.Y].map(I => { const a = new Float64Array(NY); for (let i = 0; i < N; i++) if (r.ok[i]) a[YEAR[i] - Y0] += I.met[i]; const ref = Float64Array.from(a.slice(S.ref[0] - Y0, S.ref[1] - Y0 + 1)).sort(); return { a, thr: quantile(ref, 0.75) }; });
+  const top = Math.max(...c[0].a, ...c[1].a) * 1.08, X = v => ml + v / top * w, Yp = v => mt + h - v / top * h;
+  g.fillStyle = css('--shade'); g.fillRect(X(c[0].thr), mt, ml + w - X(c[0].thr), Yp(c[1].thr) - mt);
+  const pts = [], own = [], have = { one: 0, both: 0 };
+  for (let k = 0; k < NY; k++) { const two = r.years[k]; if (two) have[two === 2 ? 'both' : 'one']++; g.fillStyle = two === 2 ? css('--both') : two === 1 ? css('--one') : 'rgba(120,118,112,0.45)'; g.beginPath(); g.arc(X(c[0].a[k]), Yp(c[1].a[k]), 4, 0, 7); g.fill(); pts.push([X(c[0].a[k]), Yp(c[1].a[k])]); if (two === 1) own.push(pts[pts.length - 1]); }
+  mark(g, ml, mt, w, h);
+  g.strokeStyle = ink; g.beginPath(); g.moveTo(ml, mt); g.lineTo(ml, mt + h); g.lineTo(ml + w, mt + h); g.stroke();
+  for (const t of ticks(0, top, 5)) { text(g, String(t), X(t), mt + h + 16, { a: 'center', c: muted, k: 'axis' }); text(g, String(t), ml - 8, Yp(t) + 4, { a: 'right', c: muted, k: 'axis' }); }
+  text(g, `Days beyond the ${lower(S.hx)} threshold in the year`, ml + w / 2, mt + h + 36, { a: 'center', k: 'axis' });
+  g.save(); g.translate(14, mt + h / 2); g.rotate(-Math.PI / 2); text(g, `Days beyond the ${lower(S.hy)} threshold in the year`, 0, 0, { a: 'center', k: 'axis' }); g.restore();
+  legend(g, null, null, 'year', have);
+}
+
+// ---- one hazard's values in the 5-day window of one calendar day over the reference period, the days that day's threshold is set from; over them, the curve and threshold of its way of
+// standardising; above them, a strip of that threshold on every calendar day of the year, the picture's day marked
+const BELL = {}, MIDJAN = 14, pday = w => S['d' + w] != null ? S['d' + w] : S['h' + w] === 'cold' ? MIDJAN : MIDJULY;  // the reader's day, else 15 January for the cold wave and 15 July for the others
+const dayName = d => { const t = new Date(Date.UTC(2000, 0, 1 + d)); return t.getUTCDate() + ' ' + t.toLocaleString('en-GB', { month: 'long', timeZone: 'UTC' }); };  // calendar days are numbered as in a leap year
+const span = d => { const a = dayName((d - WIN + 366) % 366), b = dayName((d + WIN) % 366), ma = a.split(' ')[1]; return ma === b.split(' ')[1] ? `${a.split(' ')[0]} to ${b}` : `${a} to ${b}`; };
+const nearDay = (i, d) => { const g = Math.abs(DOY[i] - d); return Math.min(g, 366 - g) <= WIN; };  // in the 5-day window of calendar day d, round the year end
+const YL = new Map();
+function yearLine(which, q) {  // this way's threshold on each calendar day, in the variable's units
+  const k = [which, S.st, S['h' + which], S['cat' + which], q, S.acc, S.ref, S['v' + which], CUR.s['u' + which]].join('|');
+  if (!YL.has(k)) { if (YL.size > 40) YL.clear(); const u = CAT[S['cat' + which]].u ? (S['v' + which] != null ? S['v' + which] : unitAt(which, q)) : 0; YL.set(k, Array.from({ length: 366 }, (_, d) => tJuly(which, q, d, u))); } return YL.get(k);
+}
+function ticks(lo, hi, n) { const raw = (hi - lo) / n, mag = 10 ** Math.floor(Math.log10(raw)), step = [1, 2, 5, 10].find(k => k * mag >= raw) * mag, out = []; for (let t = Math.ceil(lo / step) * step; t <= hi + 1e-9; t += step) out.push(+t.toFixed(6)); return out; }
+// one horizontal and one vertical scale for every grid cell, so a change of place moves the bars and never the axes
+// the ends of the axis of a hazard's distribution picture, the same at every grid cell (data.js)
+function range(hz) { const [lo, hi] = OBS.axis[hz]; return { lo, hi }; }
+function view(w) {  // the picture's axis: on the opening day the same at every grid cell (data.js); on a day the reader picks, that day's values at this cell, with a margin
+  const hz = S['h' + w], d = pday(w); if (d === (hz === 'cold' ? MIDJAN : MIDJULY)) return range(hz);
+  const a = CUR.r[w.toUpperCase()].R[d].a, lo = a[0], hi = a[a.length - 1], pad = (hi - lo) * 0.06 || 1; return { lo: ['rain', 'wind'].includes(HAZ[hz].v) ? 0 : lo - pad, hi: hi + pad };
+}
+function unitAt(which, q) { const save = S['q' + which]; S['q' + which] = q; const u = defaultUnit(S, which); S['q' + which] = save; return u; }
+function tJuly(which, q, day = pday(which), unit) {  // the threshold of the hazard's picture day (15 July; 15 January for the cold wave) in the variable's units; the weighted sum has no single threshold in these units (its test is on the weighted sum), so its line stands where a day whose longer period is as unusual as the day itself reaches the percentile, and the coloured bars show the days that pass
+  const hz = S['h' + which], cat = S['cat' + which], Hz = HAZ[hz], r = CUR.r[which.toUpperCase()].R[day], sg = Hz.low ? -1 : 1, target = Hz.low ? 1 - q : q, { lo, hi } = range(hz);
+  const solve = F => { let a = lo - (hi - lo), b = hi + (hi - lo); for (let k = 0; k < 60; k++) { const m = (a + b) / 2; F(m) < target ? a = m : b = m; } return (a + b) / 2; };
+  const pq = quantile(r.a, Hz.low ? 1 - q : q), u = unit !== undefined ? unit : CAT[cat].u ? (S['v' + which] != null ? S['v' + which] : unitAt(which, q)) : 0;
+  return cat === 'percentile' ? pq : cat === 'zscore' || cat === 'weighted' ? r.mean + sg * PhiInv(q) * r.sd : cat === 'fitted' ? solve(x => cdfFit(r, x, Hz.dist)) : cat === 'empirical' ? solve(x => cdfEmp(r, x))
+    : cat === 'fixed' ? u : cat === 'fixedpct' ? (Hz.low ? Math.min(pq, u) : Math.max(pq, u)) : cat === 'anomaly' ? r.mean + sg * u : NaN;
+}
+const BG = { ml: 40, mb: 42, mt: 66 }, STRIP = { top: 24, h: 22 };  // above the bars: the threshold's name, then the strip of the year and its months
+function bell(which) {
+  const id = 'bell' + which, I = CUR.r[which.toUpperCase()], hz = S['h' + which], q = CUR.s['q' + which], cat = S['cat' + which];
+  const [g, W, H] = ctx(id), { ml, mb, mt } = BG, w = W - ml - 6, h = H - mb - mt, ink = css('--ink'), muted = css('--muted'), beyond = css('--beyond'), Hz = HAZ[hz], day = pday(which), r = I.R[day];
+  // the bars: the days of the 5-day window around the picture day in the reference period, in the variable's own units; nothing here depends on the way of standardising.
+  // A day is coloured when it is at or beyond the line drawn, the picture day's threshold, as the page tests a day against its own day's threshold;
+  // the weighted sum and fixed and percentile thresholds test more than the line, so there each day's own test colours it
+  const tl = cat === 'weighted' || cat === 'fixedpct' ? null : tJuly(which, q), hit = i => onValue() ? 0 : tl == null ? (I.day || I.met)[i] : (Hz.low ? I.v[i] <= tl : I.v[i] >= tl) ? 1 : 0;
+  const { lo, hi } = view(which), B = 30, bw = (hi - lo) / B || 1, all = new Float64Array(B), met = new Float64Array(B);
+  for (let i = 0; i < N; i++) if (nearDay(i, day) && YEAR[i] >= S.ref[0] && YEAR[i] <= S.ref[1] && !Number.isNaN(I.v[i]) && I.v[i] >= lo && I.v[i] <= hi) { const b = Math.min(B - 1, Math.floor((I.v[i] - lo) / bw)); all[b]++; met[b] += hit(i); }
+  // the vertical scale follows the tallest bar: it changes with the place and the variable, never with the way of standardising or the percentile
+  const top = Math.max(1, ...all) * 1.12;
+  BELL[id] = Array.from(all).join(',') + '|' + top;
+  const X = x => ml + (x - lo) / (hi - lo) * w, Yp = c => mt + h - c / top * h;
+  for (let b = 0; b < B; b++) { const x = X(lo + b * bw) + 0.5; g.fillStyle = css('--pale'); g.fillRect(x, Yp(all[b]), w / B - 1, mt + h - Yp(all[b])); g.fillStyle = beyond; g.fillRect(x, Yp(met[b]), w / B - 1, mt + h - Yp(met[b])); mark(g, x, Yp(all[b]), w / B - 1, mt + h - Yp(all[b])); }
+  const uw = !!CAT[cat].u, ue = uw ? CUR.s['u' + which] : 0, sg = Hz.low ? -1 : 1, t = cat === 'fixedpct' ? ue : tJuly(which, q), tx = onValue() || Number.isNaN(t) ? NaN : X(Math.min(hi, Math.max(lo, t)));  // for fixed and percentile thresholds the line is the fixed part
+  // the curve this way of standardising assumes, scaled to the bars and clipped at the top; named where it clears the bars
+  const normal = x => Math.exp(-0.5 * ((x - r.mean) / r.sd) ** 2) / (r.sd * Math.sqrt(2 * Math.PI));
+  const fitted = x => x <= 0 ? 0 : (1 - r.q0) * Math.exp((r.shape - 1) * Math.log(x / r.scale) - x / r.scale - lgamma(r.shape)) / r.scale;
+  const curve = cat === 'zscore' || cat === 'weighted' ? ['normal', normal] : cat === 'fitted' ? [Hz.dist, fitted] : null;
+  const barTop = x => { const b = Math.floor((x - lo) / bw); return b >= 0 && b < B ? Yp(all[b]) : mt + h; }, f = curve ? x => curve[1](x) * r.n * bw : null;
+  if (curve) {
+    let px = lo, py = 0;
+    g.save(); g.beginPath(); g.rect(ml, mt, w, h); g.clip(); g.strokeStyle = ink; g.lineWidth = 1.5; g.beginPath();
+    for (let k = 0; k <= 200; k++) { const x = lo + k / 200 * (hi - lo), y = f(x); if (y > py) { py = y; px = x; } k ? g.lineTo(X(x), Yp(y)) : g.moveTo(X(x), Yp(y)); if (k % 4 === 0 && Yp(y) > mt) mark(g, X(x) - 1, Yp(y) - 1, 2, 2); } g.stroke(); g.restore();
+    g.save(); g.font = BOLD; const half = g.measureText(curve[0]).width / 2 + 3; g.restore();
+    let best = null;
+    for (let k = 4; k <= 196; k += 2) { const xc = X(lo + k / 200 * (hi - lo)); if (xc - half < ml + 2 || xc + half > ml + w || Math.abs(xc - tx) < half + 5) continue;
+      let yy = mt + h; for (let j = -half; j <= half; j += 2) { const xv = lo + (xc + j - ml) / w * (hi - lo); yy = Math.min(yy, Yp(f(xv)), barTop(xv)); }
+      yy -= 6; if (yy - 12 < mt) continue; const dist = Math.abs(xc - X(px)); if (!best || dist < best[0]) best = [dist, xc, yy]; }
+    if (best) text(g, curve[0], best[1], best[2], { a: 'center', f: BOLD });
+  }
+  // 15 July's threshold in the variable's units, which the reader drags; named above the days
+  const out = t < lo ? '←' : t > hi ? '→' : '';  // a threshold beyond the end of the axis has no line: its handle waits at that end and points to where the threshold is
+  if (!Number.isNaN(tx)) { g.strokeStyle = ink; g.lineWidth = 1.5; if (!out) { g.setLineDash([5, 4]); g.beginPath(); g.moveTo(tx, mt - 4); g.lineTo(tx, mt + h); g.stroke(); g.setLineDash([]); }
+    g.fillStyle = ink; g.beginPath(); g.arc(tx, mt + h, 6, 0, 7); g.fill(); text(g, out || '↔', tx, mt + h + 4, { a: 'center', c: '#fff', f: '700 10px sans-serif', k: 'glyph' });
+    if (cat === 'fixedpct') { const px = X(Math.min(hi, Math.max(lo, quantile(r.a, Hz.low ? 1 - q : q)))); g.setLineDash([5, 4]); g.beginPath(); g.moveTo(px, mt - 4); g.lineTo(px, mt + h); g.stroke(); g.setLineDash([]); g.beginPath(); g.arc(px, mt + h, 6, 0, 7); g.fill(); text(g, '↔', px, mt + h + 4, { a: 'center', c: '#fff', f: '700 10px sans-serif', k: 'glyph' }); }
+    const word = cat === 'fixedpct' ? 'Thresholds' : 'Threshold', s = cat === 'fixedpct' ? `${ord(Hz.low ? 1 - q : q)} percentile ↔ drag` : uw ? `${fmt(cat === 'anomaly' ? sg * ue : ue)} ${Hz.unit}${cat === 'anomaly' ? ' departure' : ''} ↔ drag` : `${ord(Hz.low ? 1 - q : q)} percentile${cat === 'weighted' ? ' of the weighted sum' : ''} ↔ drag`;
+    g.save(); g.font = BOLD; const wt = g.measureText(word).width; g.restore(); const all = wt + 5 + g.measureText(s).width, left = Math.max(2, Math.min(Math.max(tx - all / 2, 2), (uw ? W - 112 : W - 2) - all));  // a field for the value keeps the right end of this line
+    text(g, word, left, 13, { f: BOLD }); text(g, s, left + wt + 5, 13);
+  }
+  // the strip: the threshold of this way on every calendar day (each day's mean where the threshold is on the index value), the window of the bars below shaded, the day marked; a drag along it moves the day
+  { const yl = onValue() ? Array.from({ length: 366 }, (_, d) => I.R[d].mean) : yearLine(which, q), f = yl.filter(Number.isFinite), t0 = Math.min(...f), t1 = Math.max(...f), { top: st, h: sh } = STRIP, sx = d => ml + d / 365 * w, sy = v => st + sh - (t1 - t0 > 1e-9 ? (v - t0) / (t1 - t0) : 0.5) * sh;
+    g.fillStyle = css('--pale'); g.fillRect(sx(day - WIN) - 1, st - 3, sx(day + WIN) - sx(day - WIN) + 2, sh + 6);
+    g.strokeStyle = ink; g.lineWidth = 1.25; g.lineJoin = 'round'; g.beginPath(); let on = false; yl.forEach((v, d) => { if (!Number.isFinite(v)) { on = false; return; } on ? g.lineTo(sx(d), sy(v)) : g.moveTo(sx(d), sy(v)); on = true; }); g.stroke(); mark(g, ml, st, w, sh);
+    const dd = t1 - t0 < 5 ? 1 : 0; if (t1 - t0 > 1e-9) { text(g, t1.toFixed(dd), ml - 5, st + 4, { a: 'right', c: muted, k: 'axis', f: '10px "Helvetica Neue", Arial, sans-serif' }); text(g, t0.toFixed(dd), ml - 5, st + sh + 3, { a: 'right', c: muted, k: 'axis', f: '10px "Helvetica Neue", Arial, sans-serif' }); }
+    for (let m = 0; m < 12; m++) text(g, 'JFMAMJJASOND'[m], sx((Date.UTC(2000, m, 15) - Date.UTC(2000, 0, 1)) / 864e5), st + sh + 13, { a: 'center', c: muted, f: '10px "Helvetica Neue", Arial, sans-serif', k: 'axis' });
+    if (Number.isFinite(yl[day])) { g.fillStyle = ink; g.beginPath(); g.arc(sx(day), sy(yl[day]), 6, 0, 7); g.fill(); text(g, '↔', sx(day), sy(yl[day]) + 4, { a: 'center', c: '#fff', f: '700 10px sans-serif', k: 'glyph' }); } }
+  // axes
+  g.strokeStyle = ink; g.lineWidth = 1; g.beginPath(); g.moveTo(ml, mt + h); g.lineTo(ml + w, mt + h); g.stroke();
+  for (const v of ticks(lo, hi, 5)) text(g, String(v), X(v), mt + h + 16, { a: 'center', c: muted, k: 'axis' });
+  for (const v of ticks(0, top, 4)) text(g, String(v), ml - 5, Yp(v) + 4, { a: 'right', c: muted, k: 'axis' });
+  g.save(); g.translate(10, mt + h / 2); g.rotate(-Math.PI / 2); text(g, 'Number of days', 0, 0, { a: 'center', c: muted, k: 'axis' }); g.restore();
+  const wh = Hz.what(S.acc); $(id).title = onValue() ? `The strip: the mean on every day of the year; a drag along it changes the day drawn below. The bars: the number of days from ${span(day)}, ${S.ref[0]} to ${S.ref[1]}, in each bar.` : `The strip: this threshold on every day of the year; a drag along it changes the day drawn below. The bars: the number of days from ${span(day)}, ${S.ref[0]} to ${S.ref[1]}, in each bar, with the days beyond the threshold in colour. The line is ${dayName(day)}'s threshold and can be dragged.`;
+  text(g, `${wh[0].toUpperCase() + wh.slice(1)}, ${span(day)} (${Hz.unit})`, ml + w / 2, mt + h + 36, { a: 'center', k: 'axis' });
+}
+
+// ---- setting a threshold, on either distribution picture of step 2 only. A way whose threshold is a value in the variable's own units takes
+// the value under the pointer, or the value typed in its field; the other ways take the nearest percentile from the 80th to the 99th.
+const QS = Array.from({ length: 20 }, (_, k) => (80 + k) / 100), sgn = w => HAZ[S['h' + w]].low ? -1 : 1, julyMean = w => CUR.r[w.toUpperCase()].R[pday(w)].mean;
+const shown = w => unitWay(w) ? (S['cat' + w] === 'anomaly' ? sgn(w) * CUR.s['u' + w] : CUR.s['u' + w]).toFixed(1) : '';
+function setValue(w, x) {  // x: a position on the picture's axis, kept inside it
+  const { lo, hi } = view(w), xc = Math.min(hi, Math.max(lo, x)), u = Math.round((S['cat' + w] === 'anomaly' ? sgn(w) * (xc - julyMean(w)) : xc) * 10) / 10;
+  if (u === S['v' + w]) return false; S['v' + w] = u; return true;
+}
+function fields() { for (const w of ['x', 'y']) { const f = $('v' + w); f.parentElement.style.visibility = unitWay(w) && !onValue() ? 'visible' : 'hidden'; $('un' + w).textContent = HAZ[S['h' + w]].unit; if (document.activeElement !== f) f.value = shown(w); } }
+// the threshold on the index value, typed as a percentile from the 50th to the 99.9th (the 0.1st to the 50th for the joint probability, where a low value is extreme)
+$('vqc').addEventListener('change', () => { const d = parseFloat($('vqc').value), lowc = S.fam === 'jp'; if (Number.isFinite(d)) { S.qc = Math.min(0.999, Math.max(0.5, +((lowc ? 100 - d : d) / 100).toFixed(4))); update(true); } $('vqc').value = +((lowc ? 1 - S.qc : S.qc) * 100).toFixed(1); });
+$('vqc').addEventListener('keydown', e => { if (e.key === 'Enter') $('vqc').blur(); });
+for (const which of ['x', 'y']) {
+  const c = $('bell' + which), f = $('v' + which); let T = null, V = false, D = false;
+  const yAt = e => { const rc = c.getBoundingClientRect(); return (e.clientY - rc.top) * parseFloat(c.style.height) / rc.height; }, onStrip = e => yAt(e) >= STRIP.top - 8 && yAt(e) <= STRIP.top + STRIP.h + 16;
+  const dayAt = e => { const { ml } = BG, full = parseFloat(c.style.width), w = full - ml - 6, rc = c.getBoundingClientRect(); return Math.round(Math.min(1, Math.max(0, ((e.clientX - rc.left) * full / rc.width - ml) / w)) * 365); };
+  const xAt = e => { const { ml } = BG, full = parseFloat(c.style.width), w = full - ml - 6, { lo, hi } = view(which), rc = c.getBoundingClientRect(); return lo + ((e.clientX - rc.left) * full / rc.width - ml) / w * (hi - lo); };
+  const move = e => { if (D) { const d = dayAt(e); if (d !== pday(which)) { S['d' + which] = d; update(false); } return; } if (V) { if (setValue(which, xAt(e))) update(false); return; } if (!T) return;
+    const xv = xAt(e); let best = null, bd = Infinity; QS.forEach((q, k) => { const d = Math.abs(T[k] - xv); if (d < bd) { bd = d; best = q; } }); if (best !== S['q' + which]) { S['q' + which] = best; update(false); } };
+  const pctLine = q => quantile(CUR.r[which.toUpperCase()].R[pday(which)].a, HAZ[S['h' + which]].low ? 1 - q : q);  // the month's percentile in the variable's units
+  c.addEventListener('pointerdown', e => { if (onStrip(e)) { D = true; try { c.setPointerCapture(e.pointerId); } catch (_) {} move(e); return; } if (onValue()) return; if (S['cat' + which] === 'fixedpct' && Math.abs(xAt(e) - pctLine(S['q' + which])) < Math.abs(xAt(e) - CUR.s['u' + which])) T = QS.map(pctLine); else if (unitWay(which)) V = true; else T = QS.map(q => tJuly(which, q)); try { c.setPointerCapture(e.pointerId); } catch (_) {} move(e); });
+  c.addEventListener('pointermove', e => { c.style.cursor = 'ew-resize'; move(e); });
+  c.addEventListener('pointerup', () => { D = false; if (T || V) { T = null; V = false; update(true); } });
+  f.addEventListener('change', () => { const d = parseFloat(f.value); if (Number.isFinite(d) && unitWay(which)) { setValue(which, S['cat' + which] === 'anomaly' ? julyMean(which) + d : d); update(true); } f.value = shown(which); });
+  f.addEventListener('keydown', e => { if (e.key === 'Enter') f.blur(); });
+}
+
+// ---- start
+for (const [k, val] of new URLSearchParams(location.hash.slice(1))) S[k] = k === 'reg' ? val.split('.').map(Number) : /^[\d.]+$/.test(val) ? +val : val;
+if (S.reg[0] !== S.st) S.reg = [S.st];
+// the page is drawn at 1624 x 730 and scaled down to the window when the window is smaller
+const fit = () => { const k = Math.min(1, innerWidth / 1624, innerHeight / 686);  // the page's own height, with no headline
+ $('tool').style.transform = k < 1 ? `scale(${k})` : ''; };
+addEventListener('resize', fit); fit();
+// a grid cell's series are read when the cell is first chosen
+const VER = (document.querySelector('script[src*="core.js"]').src.split('?')[1] || '');
+function loadCell(k) { return new Promise((done, fail) => { if (OBS.cells[k].rain) return done(); const s = document.createElement('script'); s.src = `cells/c${k}.js?${VER}`; s.onload = () => done(); s.onerror = fail; document.head.append(s); }); }
+build(); Promise.all(S.reg.map(loadCell)).then(() => update(true));
+</script>
+</body>
+</html>

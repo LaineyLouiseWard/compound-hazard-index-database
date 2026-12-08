@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: If you use this database, please cite it as below.
+type: dataset
+title: Database of compound meteorological and hydrological hazard indices
+version: 1.0.0
+date-released: '2026-12-08'
+doi: 10.5281/zenodo.23951415
+authors:
+- family-names: Ward
+  given-names: Lainey
+  affiliation: School of Civil Engineering, University College Dublin, Ireland
+  orcid: https://orcid.org/0009-0001-2856-8170
+- family-names: Sweeney
+  given-names: Conor
+  affiliation: School of Mathematics and Statistics, University College Dublin, Ireland
+  orcid: https://orcid.org/0000-0001-7002-2641
+- family-names: White
+  given-names: Christopher J.
+  affiliation: Department of Civil and Environmental Engineering, University of Strathclyde, Glasgow, UK
+  orcid: https://orcid.org/0000-0003-1791-4784
+- family-names: Dunn
+  given-names: Robert J. H.
+  affiliation: Met Office Hadley Centre, Exeter, UK
+  orcid: https://orcid.org/0000-0003-2469-5989
+- family-names: O'Loughlin
+  given-names: Fiachra
+  affiliation: School of Civil Engineering, University College Dublin, Ireland
+  orcid: https://orcid.org/0000-0002-9435-8278
+license: CC-BY-4.0
+url: https://laineylouiseward.github.io/compound-hazard-index-database/
+keywords:
+- compound events
+- compound extremes
+- multi-hazard
+- climate extremes
+- climate indices
+- drought
+- heatwave
+- flood
+- copula

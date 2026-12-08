@@ -1,0 +1,792 @@
+row,citation,authors,year,doi,title,journal,openalex_citations,lead_country,index_name,index_abbrev,hazards,timing,compound_family,time_step,inputs,hazard_quantification,threshold_type,variables,input_type,datasets_used,data_kind,study_region,study_country,spatial_extent
+1,Wu et al. 2019,Xinying Wu; Zengchao Hao; Fanghua Hao; Vijay P. Singh; Xuan Zhang,2019,10.1088/1748-9326/ab1ec7,Dry-hot magnitude index: a joint indicator for compound event analysis,Environmental Research Letters,110,China,Dry-Hot Magnitude Index,DHMI,Drought (MH0401); Heatwave (MH0501),concurrent,Product of values,season,"Drought: SPI (precipitation)
+Heatwave: temperature [empirical distribution]","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,indices and variables,CMA 0.5° gridded monthly precipitation and temperature,in situ,whole country,China,country
+2,Xu and Luo 2019,Feng Xu; Ming Luo,2019,10.1002/asl.947,Changes of concurrent drought and heat extremes in the arid and semi‐arid regions of China during 1961–2014,Atmospheric Science Letters,31,China,Concurrent Event with Compound Drought and Extreme Heat,drought-HD; drought-DHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,CMA station observations,in situ,arid and semi-arid regions,China,region
+3,Xu and Luo 2019,Feng Xu; Ming Luo,2019,10.1002/asl.947,Changes of concurrent drought and heat extremes in the arid and semi‐arid regions of China during 1961–2014,Atmospheric Science Letters,31,China,Concurrent Event with Compound Drought and Extreme Heat,drought-WN; drought-NHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,CMA station observations,in situ,arid and semi-arid regions,China,region
+4,Zhang et al. 2019,Haoyue Zhang; Chuanhao Wu; Bill X. Hu,2019,10.1002/joc.6116,"Recent intensification of short‐term concurrent hot and dry extremes over the Pearl River basin, China",International Journal of Climatology,28,China,Short-Term Concurrent Hot and Dry Extreme Event,SCHDE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,pentad,"Drought: soil moisture [empirical distribution]
+Heatwave: temperature [z-score], evapotranspiration [anomaly]","Drought: Percentile threshold
+Heatwave: Z-score, Anomaly","Drought: Percentile
+Heatwave: Fixed, Fixed",evapotranspiration; soil moisture; temperature,variables only,ERA-Interim; GLDAS-2; CMA station observations,reanalysis; reanalysis; in situ,Pearl River Basin,China,region
+5,Bezak and Mikoš 2020,Nejc Bezak; Matjaž Mikoš,2020,10.3390/w12123543,Changes in the Compound Drought and Extreme Heat Occurrence in the 1961–2018 Period at the European Scale,Water,43,Slovenia,Compound Day,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: EDI (precipitation)
+Heatwave: temperature","Drought: Z-score
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,UERRA,reanalysis,Europe,not applicable,continent
+6,Hao et al. 2020,Zengchao Hao; Fanghua Hao; Vijay P. Singh; Wei Ouyang; Xuan Zhang; Silong Zhang,2020,10.1007/s00704-020-03317-x,A joint extreme index for compound droughts and hot extremes,Theoretical and Applied Climatology,46,China,Compound Drought-Hot Extreme Index,CDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,NOAA NCDC climate division data,in situ,Texas,United States,region
+7,Li et al. 2020,Huixin Li; Huopo Chen; Bo Sun; Huijun Wang; Jianqi Sun,2020,10.1029/2019ea000836,A Detectable Anthropogenic Shift Toward Intensified Summer Hot Drought Events Over Northeastern China,Earth and Space Science,45,China,Probability Based Index,PI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: precipitation [fitted distribution]
+Heatwave: temperature [fitted distribution]","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,CN05.1; CMIP5,in situ; climate simulation,Northeast China,China,region
+8,Mukherjee et al. 2020,Sourav Mukherjee; Moetasim Ashfaq; Ashok Kumar Mishra,2020,10.1029/2019jd031943,Compound Drought and Heatwaves at a Global Scale: The Role of Natural Climate Variability‐Associated Synoptic Patterns and Land‐Surface Energy Budget Anomalies,Journal of Geophysical Research: Atmospheres,173,United States,Compound Drought and Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: sc-PDSI (precipitation, PET)
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,GPCC Full Data Daily v2018; CPC Global Unified Temperature; ERA5; Global Soil Texture and Derived Water-Holding Capacities (Webb et al.),in situ; in situ; reanalysis; in situ,global land,not applicable,global
+9,Sutanto et al. 2020,Samuel Jonson Sutanto; Claudia Vitolo; Claudia Di Napoli; Mirko D'Andrea; Henny A.J. Van Lanen,2020,10.1016/j.envint.2019.105276,"Heatwaves, droughts, and fires: Exploring compound and cascading dry hazards at the pan-European scale",Environment International,359,Netherlands,Drought + Heatwave,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: soil moisture
+Heatwave: temperature, temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold, Percentile threshold","Drought: Percentile
+Heatwave: Percentile, Percentile",soil moisture; temperature,variables only,ERA5; LISFLOOD-SFO,reanalysis; reanalysis,Europe,not applicable,continent
+10,Wu et al. 2020,Xinying Wu; Zengchao Hao; Xuan Zhang; Chong Li; Fanghua Hao,2020,10.1016/j.jhydrol.2020.124580,Evaluation of severity changes of compound dry and hot events in China based on a multivariate multi-index approach,Journal of Hydrology,175,China,Standardized Compound Event Indicator,SCEI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CMA 0.5° gridded monthly precipitation and temperature,in situ,whole country,China,country
+11,Wu et al. 2020,Xinying Wu; Zengchao Hao; Xuan Zhang; Chong Li; Fanghua Hao,2020,10.1016/j.jhydrol.2020.124580,Evaluation of severity changes of compound dry and hot events in China based on a multivariate multi-index approach,Journal of Hydrology,175,China,Standardized Dry and Hot Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CMA 0.5° gridded monthly precipitation and temperature,in situ,whole country,China,country
+12,Yu and Zhai 2020,Rong Yu; Panmao Zhai,2020,10.1016/j.wace.2020.100295,Changes in compound drought and hot extreme events in summer over populated eastern China,Weather and Climate Extremes,122,China,Compound Drought and Hot Extreme Event,CDHEE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: MCI (SPI (precipitation), SWAP (precipitation), precipitation, PET)
+Heatwave: temperature, temperature","Drought: Weighted sum
+Heatwave: Percentile threshold, Percentile threshold","Drought: Fixed
+Heatwave: Percentile, Percentile",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,densely populated areas of eastern China,China,region
+13,Yu and Zhai 2020,Rong Yu; Panmao Zhai,2020,10.1038/s41598-020-71312-3,More frequent and widespread persistent compound drought and heat event observed in China,Scientific Reports,200,China,Compound Drought and Heat Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: MCI (SPI (precipitation), SWAP (precipitation), precipitation, PET)
+Heatwave: temperature","Drought: Weighted sum
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMA station observations; National Climate Center MCI dataset,in situ; in situ,whole country,China,country
+14,Zhang et al. 2020,Haoyue Zhang; Chuanhao Wu; Pat J.-F. Yeh; Bill X. Hu,2020,10.1002/joc.6555,Global pattern of short‐term concurrent hot and dry extremes and its relationship to large‐scale climate indices,International Journal of Climatology,31,China,Short-Term Concurrent Hot and Dry Extreme,SCHDE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,pentad,"Drought: soil moisture [empirical distribution], evapotranspiration [anomaly]
+Heatwave: temperature [z-score]","Drought: Percentile threshold, Anomaly
+Heatwave: Z-score","Drought: Percentile, Fixed
+Heatwave: Fixed",evapotranspiration; soil moisture; temperature,variables only,ERA-Interim; ERA-20C; 20CRv2c; GLDAS-2,reanalysis; reanalysis; reanalysis; reanalysis,global land,not applicable,global
+15,Feng et al. 2021,Sifang Feng; Zengchao Hao; Xinying Wu; Xuan Zhang; Fanghua Hao,2021,10.1016/j.jhydrol.2021.126728,A multi-index evaluation of changes in compound dry and hot events of global maize areas,Journal of Hydrology,74,China,Compound Dry and Hot Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: sc-PDSI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",PET; precipitation; temperature,indices only,CRU TS4.03,in situ,global maize areas,not applicable,global
+16,Feng et al. 2021,Sifang Feng; Zengchao Hao; Xinying Wu; Xuan Zhang; Fanghua Hao,2021,10.1016/j.jhydrol.2021.126728,A multi-index evaluation of changes in compound dry and hot events of global maize areas,Journal of Hydrology,74,China,Compound Dry and Hot Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,indices only,CRU TS4.03,in situ,global maize areas,not applicable,global
+17,Feng et al. 2021,Sifang Feng; Zengchao Hao; Xinying Wu; Xuan Zhang; Fanghua Hao,2021,10.1016/j.jhydrol.2021.126728,A multi-index evaluation of changes in compound dry and hot events of global maize areas,Journal of Hydrology,74,China,Compound Dry and Hot Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",PET; precipitation; temperature,indices only,CRU TS4.03,in situ,global maize areas,not applicable,global
+18,Li et al. 2021,Kaiwen Li; Ming Wang; Kai Liu,2021,10.3390/su132212774,The Study on Compound Drought and Heatwave Events in China Using Complex Networks,Sustainability,21,China,Compound Drought and Heatwave Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Fixed threshold","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices and variables,CN05.1,in situ,whole country,China,country
+19,Li et al. 2021,Jun Li; Zhaoli Wang; Xushu Wu; Jakob Zscheischler; Shenglian Guo; Xiaohong Chen,2021,10.5194/hess-25-1587-2021,A standardized index for assessing sub-monthly compound dry and hot conditions with application in China,Hydrology and Earth System Sciences,210,China,Standardized Compound Drought and Heat Index,SCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: SAPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,CMA station observations; CMIP5,in situ; climate simulation,non-arid region,China,region
+20,Liu et al. 2021,Wenbin Liu; Fubao Sun; Yao Feng; Chao Li; Jie Chen; Yan-Fang Sang; Qiang Zhang,2021,10.1088/1748-9326/ac188f,Increasing population exposure to global warm-season concurrent dry and hot extremes under different warming levels,Environmental Research Letters,65,China,Standardized Dry and Hot Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,season,"Drought: precipitation [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,CMIP6; CRU TS4.04,climate simulation; in situ,global land,not applicable,global
+21,Mukherjee and Mishra 2021,Sourav Mukherjee; Ashok Kumar Mishra,2021,10.1029/2020GL090617,Increase in Compound Drought and Heatwaves in a Warming World,Geophysical Research Letters,482,United States,Compound Drought and Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: sc-PDSI (precipitation, PET)
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,GPCC; CPC Global Unified Temperature; Berkeley Earth Surface Temperature; ERA5; Global Soil Texture and Derived Water-Holding Capacities (Webb et al.),in situ; in situ; in situ; reanalysis; in situ,global land,not applicable,global
+22,Muthuvel and Mahesha 2021,Dineshkumar Muthuvel; Amai Mahesha,2021,10.1061/(ASCE)HE.1943-5584.0002101,Spatiotemporal Analysis of Compound Agrometeorological Drought and Hot Events in India Using a Standardized Index,Journal of Hydrologic Engineering,29,India,Standardized Compound Drought and Hot Index,SCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPI (precipitation), SSI (soil moisture)
+Heatwave: STI (temperature)","Drought: Fitted distribution, Empirical distribution
+Heatwave: Z-score","Drought: None, None
+Heatwave: None",precipitation; soil moisture; temperature,indices only,GLDAS-2.0,reanalysis,whole country,India,country
+23,Wu et al. 2021,Haijiang Wu; Xiaoling Su; Vijay P. Singh,2021,10.1029/2021GL096181,Blended Dry and Hot Events Index for Monitoring Dry‐Hot Events Over Global Land Areas,Geophysical Research Letters,99,China,Blended Dry and Hot Events Index,BDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; OR,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; temperature,indices only,ERA5; CRU TS,reanalysis; in situ,global land,not applicable,global
+24,Zhang et al. 2021,Yuqing Zhang; Guangxiong Mao; Changchun Chen; Liucheng Shen; Binyu Xiao,2021,10.3390/land10101021,"Population Exposure to Compound Droughts and Heatwaves in the Observations and ERA5 Reanalysis Data in the Gan River Basin, China",Land,33,China,Compound Drought and Heatwave,CDHW; CDHMI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMA station observations; ERA5,in situ; reanalysis,Gan River Basin,China,region
+25,Kang et al. 2022,Yao Kang; Enliang Guo; Yongfang Wang; Yulong Bao; Yuhai Bao; Naren Mandula; A. Runa; Xiling Gu; Ling Jin,2022,10.1016/j.jhydrol.2022.128296,Characterisation of compound dry and hot events in Inner Mongolia and their relationship with large-scale circulation patterns,Journal of Hydrology,48,China,Standardised Dry Heat Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,season,"Drought: precipitation [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,Inner Mongolia Meteorological Bureau station observations,in situ,Inner Mongolia,China,region
+26,Kang et al. 2022,Yao Kang; Enliang Guo; Yongfang Wang; Yuhai Bao; Shuixia Zhao; A. Runa,2022,10.3390/rs14163977,"Spatiotemporal Variation in Compound Dry and Hot Events and Its Effects on NDVI in Inner Mongolia, China",Remote Sensing,27,China,Standardized Dry and Hot Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,year,"Drought: precipitation [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,Inner Mongolia Meteorological Bureau station observations,in situ,Inner Mongolia,China,region
+27,Li et al. 2022,Wei Li; Zhihong Jiang; Laurent Z. X. Li; Jing-Jia Luo; Panmao Zhai,2022,10.1007/s13351-022-1112-8,Detection and Attribution of Changes in Summer Compound Hot and Dry Events over Northeastern China with CMIP6 Models,Journal of Meteorological Research,42,China,Probability-Based Index,PI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: precipitation [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,CN05.1; CMIP6,in situ; climate simulation,Northeast China,China,region
+28,Liu et al. 2022,Mengyang Liu; Yixing Yin; Xiaojun Wang; Xieyao Ma; Ying Chen; Weilin Chen,2022,10.1016/j.jhydrol.2022.128499,"More frequent, long-lasting, extreme and postponed compound drought and hot events in eastern China",Journal of Hydrology,51,China,Compound Drought and Hot Day,CDHD; CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,CN05.1,in situ,eastern China,China,region
+29,Liu et al. 2022,Lulu Liu; Yuan Jiang; Jiangbo Gao; Aiqing Feng; Kewei Jiao; Shaohong Wu; Liyuan Zuo; Yuqing Li; Rui Yan,2022,10.3390/rs14071678,Concurrent Climate Extremes and Impacts on Ecosystems in Southwest China,Remote Sensing,20,China,Survival Kendall Regression Period,SKRP,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: precipitation [fitted distribution]
+Heatwave: temperature [fitted distribution]","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,CMA 0.5° gridded monthly precipitation and temperature (V2.0); CRU TS4.03; ISIMIP,in situ; in situ; climate simulation,Southwest China,China,region
+30,Tang et al. 2022,Zhenfei Tang; Ting Yang; Xin Lin; Xinxin Li; Rong Cao; Wei Li,2022,10.1371/journal.pone.0264980,Future changes in the risk of compound hot and dry events over China estimated with two large ensembles,PLOS ONE,20,China,Compound Dry and Hot Event,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: precipitation [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,CMA station observations; CanESM2-LE; CESM-LE,in situ; climate simulation; climate simulation,whole country,China,country
+31,Vyshkvarkova and Sukhonos 2022,Elena Vyshkvarkova; Olga Sukhonos,2022,10.3390/cli10090133,Compound Extremes of Air Temperature and Precipitation in Eastern Europe,Climate,33,Russia,Warm/Dry Day,WD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,E-OBS v20.0e,in situ,Eastern Europe,Belarus; Bulgaria; Estonia; Georgia; Latvia; Lithuania; Moldova; Romania; Russia; Ukraine,multi-country
+32,Wu et al. 2022,Haijiang Wu; Xiaoling Su; Gengxi Zhang; Kai Feng; Zheng Liang,2022,10.1007/s00704-021-03797-5,Statistical prediction of agricultural drought severity in China based on dry or hot events,Theoretical and Applied Climatology,12,China,Standardized Dry or Hot Events Index,SDHEI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; OR,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CRU TS4.03; GLDAS-2,in situ; reanalysis,whole country,China,country
+33,Zhang et al. 2022,Qi Zhang; Xin Yu; Rangjian Qiu; Zhongxian Liu; Zaiqiang Yang,2022,10.1016/j.agwat.2022.107918,"Evolution, severity, and spatial extent of compound drought and heat events in north China based on copula model",Agricultural Water Management,60,China,Compound Drought and Heat Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,CMA station observations,in situ,North China,China,region
+34,De Luca and Donat 2023,Paolo De Luca; Markus G. Donat,2023,10.1029/2022GL102493,"Projected Changes in Hot, Dry, and Compound Hot‐Dry Extremes Over Global Land Regions",Geophysical Research Letters,135,Spain,Compound Extreme Day,cex_d (spiN),Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,CMIP6,climate simulation,global land,not applicable,global
+35,De Luca and Donat 2023,Paolo De Luca; Markus G. Donat,2023,10.1029/2022GL102493,"Projected Changes in Hot, Dry, and Compound Hot‐Dry Extremes Over Global Land Regions",Geophysical Research Letters,135,Spain,Compound Extreme Day,cex_d (speiN),Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMIP6,climate simulation,global land,not applicable,global
+36,Guo et al. 2023,Shuyao Guo; Wenbin Liu; Tingting Wang; Hong Wang; Yao Feng; Yuntao Zhu; Zhiyang Lan; Xinli Bai; Fubao Sun,2023,10.1002/joc.8275,Century‐long variations of growing‐season compound dry–hot extremes and their links with large‐scale climate patterns in China,International Journal of Climatology,9,China,Standardized Dry and Hot Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,season,"Drought: precipitation [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,1 km monthly temperature and precipitation dataset for China; CMA 0.5° gridded daily precipitation (V2.0); LZU0025,in situ; in situ; in situ,whole country,China,country
+37,Hu et al. 2023,Jingyi Hu; Zhifeng Yang; Congyu Hou; Wei Ouyang,2023,10.1016/j.atmosres.2022.106474,Compound risk dynamics of drought by extreme precipitation and temperature events in a semi-arid watershed,Atmospheric Research,64,China,Drought-Heatwave Compounds,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,CMA station observations,in situ,Wei River Basin,China,region
+38,Laz et al. 2023,Orpita U. Laz; Ataur Rahman; Taha B. M. J. Ouarda,2023,10.1007/s11069-023-06115-6,Compound heatwave and drought hotspots and their trends in Southeast Australia,Natural Hazards,22,Australia,Combined Heatwaves and Droughts,CHD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: EHF (temperature)","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices only,BoM station observations,in situ,southeast Australia,Australia,region
+39,Laz et al. 2023,Orpita U. Laz; Ataur Rahman; Taha B. M. J. Ouarda,2023,10.1007/s11069-023-06115-6,Compound heatwave and drought hotspots and their trends in Southeast Australia,Natural Hazards,22,Australia,Combined Heatwaves and Droughts,CHD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: EHF (temperature)","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices only,BoM station observations,in situ,southeast Australia,Australia,region
+40,Li et al. 2023,Bohao Li; Kai Liu; Ming Wang; Qianzhi Wang; Qian He; Chenxia Li,2023,10.1029/2023EF003786,Future Global Population Exposure to Record‐Breaking Climate Extremes,Earth's Future,45,China,Compound Drought and Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Fixed and percentile thresholds","Drought: Fixed
+Heatwave: Fixed and percentile",PET; precipitation; temperature,indices and variables,NEX-GDDP-CMIP6,climate simulation,global land,not applicable,global
+41,Lu et al. 2023,Qingao Lu; Yuandong Zhang; Bochao Song; Hui Shao; Xiaorui Tian; Shirong Liu,2023,10.1016/j.ecolind.2023.111253,The responses of ecological indicators to compound extreme climate indices in Southwestern China,Ecological Indicators,24,China,Compound Warm-Dry Event,CWD,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CMA station observations,in situ,Southwest China,China,region
+42,Prabhakar et al. 2023,Anagha Prabhakar; Subhasis Mitra; Femin C. Varghese,2023,10.1002/joc.8203,Multi‐index characterization of compound dry hot events in India,International Journal of Climatology,22,India,Standardized Compound Event Indicator,SCEI-SPI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; temperature,indices only,IMD gridded rainfall; IMD gridded temperature; CMIP6,in situ; in situ; climate simulation,whole country,India,country
+43,Prabhakar et al. 2023,Anagha Prabhakar; Subhasis Mitra; Femin C. Varghese,2023,10.1002/joc.8203,Multi‐index characterization of compound dry hot events in India,International Journal of Climatology,22,India,Standardized Compound Event Indicator,SCEI-SPEI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,IMD gridded rainfall; IMD gridded temperature; CMIP6,in situ; in situ; climate simulation,whole country,India,country
+44,Prabhakar et al. 2023,Anagha Prabhakar; Subhasis Mitra; Femin C. Varghese,2023,10.1002/joc.8203,Multi‐index characterization of compound dry hot events in India,International Journal of Climatology,22,India,Standardized Dry and Hot Index,SDHI-SPI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; temperature,indices only,IMD gridded rainfall; IMD gridded temperature; CMIP6,in situ; in situ; climate simulation,whole country,India,country
+45,Prabhakar et al. 2023,Anagha Prabhakar; Subhasis Mitra; Femin C. Varghese,2023,10.1002/joc.8203,Multi‐index characterization of compound dry hot events in India,International Journal of Climatology,22,India,Standardized Dry and Hot Index,SDHI-SPEI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,IMD gridded rainfall; IMD gridded temperature; CMIP6,in situ; in situ; climate simulation,whole country,India,country
+46,Wang et al. 2023,Huimin Wang; Gengxi Zhang; Shuyu Zhang; Lijie Shi; Xiaoling Su; Songbai Song; Kai Feng; Te Zhang; Xiaolei Fu,2023,10.1016/j.atmosres.2023.106700,Development of a novel daily-scale compound dry and hot index and its application across seven climatic regions of China,Atmospheric Research,45,China,Daily-Scale Compound Dry and Hot Index,DCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: SZI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,CN05.1,in situ,whole country,China,country
+47,Wang et al. 2023,Chuan Wang; Zhi Li; Yaning Chen; Lin Ouyang; Yupeng Li; Fan Sun; Yongchang Liu; Jianyu Zhu,2023,10.1016/j.wace.2023.100632,Drought-heatwave compound events are stronger in drylands,Weather and Climate Extremes,98,China,Compound Droughts and Heatwaves,CDHWs,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: sc-PDSI (precipitation, PET)
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,Berkeley Earth Surface Temperature; CPC Global Unified Temperature; CRU sc-PDSI,in situ; in situ; in situ,global land,not applicable,global
+48,Wang et al. 2023,Wenyue Wang; Jingcai Wang; Junbo Shao; Bin Wu; Hui Lin,2023,10.3390/w16010089,"The Spatiotemporal Variation Characteristics and Impacts of Summer Heatwaves, Droughts, and Compound Drought and Heatwave Events in Jiangsu Province, China",Water,11,China,Compound Drought and Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Fixed threshold","Drought: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices and variables,China Surface Climate Data Daily Dataset (V3.0),in situ,Jiangsu,China,region
+49,Wu et al. 2023,Haijiang Wu; Xiaoling Su; Vijay P. Singh; Te Zhang,2023,10.1016/j.jhydrol.2023.130387,Compound climate extremes over the globe during 1951–2021: Changes in risk and driving factors,Journal of Hydrology,40,China,Standardized Dry and Hot Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CRU TS4.06,in situ,global land,not applicable,global
+50,Wu et al. 2023,Haijiang Wu; Xiaoling Su; Vijay P. Singh; Te Zhang,2023,10.1016/j.jhydrol.2023.130387,Compound climate extremes over the globe during 1951–2021: Changes in risk and driving factors,Journal of Hydrology,40,China,Standardized Compound Event Indicator,SCEI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CRU TS4.06,in situ,global land,not applicable,global
+51,Wu et al. 2023,Haijiang Wu; Xiaoling Su; Vijay P. Singh; Te Zhang,2023,10.1016/j.jhydrol.2023.130387,Compound climate extremes over the globe during 1951–2021: Changes in risk and driving factors,Journal of Hydrology,40,China,Blended Dry and Hot Events Index,BDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; OR,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CRU TS4.06,in situ,global land,not applicable,global
+52,Xu et al. 2023,Pengcheng Xu; Dong Wang; Yuankun Wang; Vijay P. Singh; Jianchun Qiu; Jichun Wu; Along Zhang; Xiaopei Ju,2023,10.1016/j.jhydrol.2022.128852,+Dynamic identification and risk analysis of compound dry-hot events considering nonstationarity,Journal of Hydrology,21,China,Nonstationary Compound Drought-Hot Extreme Index,NCDH,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: NSPI (precipitation)
+Heatwave: NSTI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; temperature,indices only,1 km monthly temperature and precipitation dataset for China,in situ,Wei River Basin and Fen River Basin,China,region
+53,Alasow et al. 2024,Ahmed Abdiaziz Alasow; Mohammed Magdy Hamed; Mohammed Rady; Shamsuddin Shahid,2024,10.1002/joc.8595,Spatiotemporal analysis of compound droughts and heat waves in the Horn of Africa,International Journal of Climatology,13,Somalia,Compound Drought and Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,ERA5,reanalysis,Horn of Africa,Djibouti; Eritrea; Ethiopia; Kenya; Somalia,multi-country
+54,Chen et al. 2024,Dong Chen; Shaobo Qiao; Jie Yang; Shankai Tang; Dongdong Zuo; Guolin Feng,2024,10.1038/s41612-024-00720-3,Contribution of anthropogenic influence to the 2022-like Yangtze River valley compound heatwave and drought event,npj Climate and Atmospheric Science,55,China,Probability-Based Index,PI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: Dx24day (precipitation)
+Heatwave: Tx24day (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CMA station observations; CMIP6,in situ; climate simulation,Yangtze River Valley,China,region
+55,Faggian and Trevisiol 2024,Paola Faggian; Arianna Trevisiol,2024,10.1007/s42865-024-00067-w,Climate extreme scenarios affecting the Italian energy system with a multi-hazard approach,Bulletin of Atmospheric Science and Technology,7,Italy,Drought Days Index,DRO,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Fixed threshold
+Heatwave: Fixed threshold","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,variables only,EURO-CORDEX; MERIDA,climate simulation; reanalysis,whole country,Italy,country
+56,Hosseinzadehtalaei et al. 2024,Parisa Hosseinzadehtalaei; Piet Termonia; Hossein Tabari,2024,10.1038/s43247-024-01352-4,Projected changes in compound hot-dry events depend on the dry indicator considered,Communications Earth & Environment,59,Belgium,Standardized Compound Hot-Dry Event Index,HDI-P,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CMIP6,climate simulation,global land,not applicable,global
+57,Hosseinzadehtalaei et al. 2024,Parisa Hosseinzadehtalaei; Piet Termonia; Hossein Tabari,2024,10.1038/s43247-024-01352-4,Projected changes in compound hot-dry events depend on the dry indicator considered,Communications Earth & Environment,59,Belgium,Standardized Compound Hot-Dry Event Index,HDI-R,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SRI (runoff)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",runoff; temperature,indices only,CMIP6,climate simulation,global land,not applicable,global
+58,Hosseinzadehtalaei et al. 2024,Parisa Hosseinzadehtalaei; Piet Termonia; Hossein Tabari,2024,10.1038/s43247-024-01352-4,Projected changes in compound hot-dry events depend on the dry indicator considered,Communications Earth & Environment,59,Belgium,Standardized Compound Hot-Dry Event Index,HDI-S,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SSI (soil moisture)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",soil moisture; temperature,indices only,CMIP6,climate simulation,global land,not applicable,global
+59,Hosseinzadehtalaei et al. 2024,Parisa Hosseinzadehtalaei; Piet Termonia; Hossein Tabari,2024,10.1038/s43247-024-01352-4,Projected changes in compound hot-dry events depend on the dry indicator considered,Communications Earth & Environment,59,Belgium,Standardized Compound Hot-Dry Event Index,HDI-MSDI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: MSDI (SP (precipitation), runoff [empirical distribution], soil moisture [empirical distribution])
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; runoff; soil moisture; temperature,indices only,CMIP6,climate simulation,global land,not applicable,global
+60,Hu et al. 2024,Yanjun Hu; Wen Wang; Peng Wang; Adriaan J. Teuling; Ye Zhu,2024,10.1016/j.atmosres.2023.107160,Spatial-temporal variations and drivers of the compound dry-hot event in China,Atmospheric Research,53,China,Compound Dry-Hot Index Daily,CDHId,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,CMA 0.5° gridded daily precipitation and temperature (V2.0),in situ,whole country,China,country
+61,Kumar and Goyal 2024,Nikhil Kumar; Manish Kumar Goyal,2024,10.1016/j.atmosres.2024.107605,Projected changes in monsoonal compound dry-hot extremes in India,Atmospheric Research,17,India,Standardized Compound Event Indicator,SCEI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; temperature,indices only,IMD gridded rainfall; GMFD; NEX-GDDP,in situ; merged; climate simulation,whole country,India,country
+62,Li et al. 2024,Siyi Li; Bin Wang; De Li Liu; Chao Chen; Puyu Feng; Mingxia Huang; Xiaofang Wang; Lijie Shi; Cathy Waters; Alfredo Huete; Qiang Yu,2024,10.1016/j.eja.2023.127030,Can agronomic options alleviate the risk of compound drought-heat events during the wheat flowering period in southeastern Australia?,European Journal of Agronomy,19,Australia,Compound Drought-Heat Event,DHF; DHD; DHI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: soil moisture
+Heatwave: temperature","Drought: Fixed threshold
+Heatwave: Fixed threshold","Drought: Fixed
+Heatwave: Fixed",soil moisture; temperature,variables only,CMIP6,climate simulation,New South Wales wheat belt,Australia,region
+63,Pan et al. 2024,Xiaolong Pan; Weiguang Wang; Quanxi Shao; Jia Wei; Hongbin Li; Fengyan Zhang; Mingzhu Cao; Liyan Yang,2024,10.1016/j.scitotenv.2023.167934,Compound drought and heat waves variation and association with SST modes across China,Science of The Total Environment,35,China,Compound Drought and Heat Waves,CDH,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: EHF (temperature)","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices only,China Surface Climate Data Daily Dataset (V3.0),in situ,whole country,China,country
+64,Peng et al. 2024,Shilei Peng; Dong Yang; Qingqing Dai; Xuezhang Li; Zhenwei Li; Binghui He; Xianli Xu,2024,10.1016/j.ejrh.2024.101838,Escalating hot-dry extremes in Southwest China Karst,Journal of Hydrology: Regional Studies,5,China,Standardized Compound Hot-Dry Index,SCHDI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,CN05.1,in situ,Southwest China,China,region
+65,Qian et al. 2024,Zhonghua Qian; Yingxiao Sun; Qianrong Ma; Yu Gu; Taichen Feng; Guolin Feng,2024,10.1007/s00382-023-06927-z,"Understanding changes in heat waves, droughts, and compound events in Yangtze River Valley and the corresponding atmospheric circulation patterns",Climate Dynamics,47,China,Compound Drought and Heat Waves,CDHW; CDHMI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,Yangtze River Valley,China,region
+66,Rastogi et al. 2024,Deeksha Rastogi; Jared Trok; Nicholas Depsky; Erwan Monier; Andrew Jones,2024,10.1088/1748-9326/ad0efe,Historical evaluation and future projections of compound heatwave and drought extremes over the conterminous United States in CMIP6 *,Environmental Research Letters,22,United States,Compound Heatwave-Drought Event,CHD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,PRISM; ERA5-Land; CMIP6,in situ; reanalysis; climate simulation,whole country,United States,country
+67,Rastogi et al. 2024,Deeksha Rastogi; Jared Trok; Nicholas Depsky; Erwan Monier; Andrew Jones,2024,10.1088/1748-9326/ad0efe,Historical evaluation and future projections of compound heatwave and drought extremes over the conterminous United States in CMIP6 *,Environmental Research Letters,22,United States,Compound Heatwave-Drought Event,CHD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,PRISM; ERA5-Land; CMIP6,in situ; reanalysis; climate simulation,whole country,United States,country
+68,Rehana et al. 2024,Shaik Rehana; Vivek Nannaka; Satish Kumar Mummidivarapu,2024,10.1016/j.scitotenv.2024.175164,"Variations of compound warm, dry, wet, and cold climate extremes in India during 1951 to 2014",Science of The Total Environment,13,India,Warm/Dry Extreme,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,IMD gridded rainfall; IMD gridded temperature,in situ; in situ,whole country,India,country
+69,Shan et al. 2024,Baoying Shan; Niko E. C. Verhoest; Bernard De Baets,2024,10.5194/hess-28-2065-2024,Identification of compound drought and heatwave events on a daily scale and across four seasons,Hydrology and Earth System Sciences,60,Belgium,Compound Drought and Heatwave Events,d-and-h,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: SHI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,RMI Uccle station observations,in situ,Uccle,Belgium,station
+70,Shan et al. 2024,Baoying Shan; Niko E. C. Verhoest; Bernard De Baets,2024,10.5194/hess-28-2065-2024,Identification of compound drought and heatwave events on a daily scale and across four seasons,Hydrology and Earth System Sciences,60,Belgium,Compound Drought and Heatwave Events,d-or-h,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: SHI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,RMI Uccle station observations,in situ,Uccle,Belgium,station
+71,Shan et al. 2024,Baoying Shan; Niko E. C. Verhoest; Bernard De Baets,2024,10.5194/hess-28-2065-2024,Identification of compound drought and heatwave events on a daily scale and across four seasons,Hydrology and Earth System Sciences,60,Belgium,Compound Drought and Heatwave Events,d-cond-h,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: SHI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,RMI Uccle station observations,in situ,Uccle,Belgium,station
+72,Shan et al. 2024,Baoying Shan; Niko E. C. Verhoest; Bernard De Baets,2024,10.5194/hess-28-2065-2024,Identification of compound drought and heatwave events on a daily scale and across four seasons,Hydrology and Earth System Sciences,60,Belgium,Compound Drought and Heatwave Events,h-cond-d,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: SHI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,RMI Uccle station observations,in situ,Uccle,Belgium,station
+73,Shi et al. 2024,Penghui Shi; Yi Li; Asim Biswas; Kangkang Wei; Miaolei Hou,2024,10.1016/j.scitotenv.2024.174834,Spatial-temporal evolution and intrinsic drivers of compound drought and heatwave events in Mainland China,Science of The Total Environment,42,China,Compound Drought and Heatwave Event,CDH,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: NSPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,whole country,China,country
+74,Swain et al. 2024,Sushree Swagatika Swain; Ashok Mishra; Chandranath Chatterjee,2024,10.1061/JHYEFF.HEENG-6026,Time-Varying Evaluation of Compound Drought and Hot Extremes in Machine Learning–Predicted Ensemble CMIP5 Future Climate: A Multivariate Multi-Index Approach,Journal of Hydrologic Engineering,30,India,Standardized Compound Extreme Event Index,SCEEI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,year,"Drought: SPI (precipitation), SRI (streamflow)
+Heatwave: STI (temperature)","Drought: Fitted distribution, Fitted distribution
+Heatwave: Z-score","Drought: None, None
+Heatwave: None",precipitation; streamflow; temperature,indices only,IMD station observations; CWC station observations; CORDEX,in situ; in situ; climate simulation,Brahmani River Basin and Baitarani River Basin,India,region
+75,Tian et al. 2024,Ruikang Tian; Jianhao Li; Jianghua Zheng; Liang Liu; Wanqiang Han; Yujia Liu,2024,10.1016/j.jenvman.2024.121624,The impact of compound drought and heatwave events from 1982 to 2022 on the phenology of Central Asian grasslands,Journal of Environmental Management,31,China,Compound Hot and Dry Event,CHWE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: vapour pressure deficit
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",temperature; vapour pressure deficit,variables only,ERA5,reanalysis,arid region of Central Asia,Kazakhstan; Uzbekistan; Turkmenistan; Kyrgyzstan; China,multi-country
+76,Xiang et al. 2024,Xiaohua Xiang; Yongxuan Li; Xiaoling Wu; Hongwei Cao; Xian Lin,2024,10.1016/j.ejrh.2024.101769,Delineating the predominant impact of rising temperature on the enhancement of severity in compound drought-hot events in China: An empirical Copula and path analysis-based approach,Journal of Hydrology: Regional Studies,14,China,Compound Drought-Hot Index,CDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,CRU TS4.07,in situ,whole country,China,country
+77,Yang and Zhao 2024,Yang Yang; Na Zhao,2024,10.1016/j.gloplacha.2024.104427,Future projections of compound temperature and precipitation extremes and corresponding population exposure over global land,Global and Planetary Change,35,China,Compound Hot-Dry Event,CHDE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CMIP6,climate simulation,global land,not applicable,global
+78,Yu et al. 2024,Rong Yu; Siyan Dong; Zhenyu Han; Wei Li,2024,10.1016/j.ecolind.2024.112735,Increased exposure of rice to compound drought and hot extreme events during its growing seasons in China,Ecological Indicators,28,China,Compound Drought and Hot Extreme Event,CDHEE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: MCI (SPI (precipitation), SWAP (precipitation), precipitation, PET)
+Heatwave: temperature, temperature","Drought: Weighted sum
+Heatwave: Percentile threshold, Percentile threshold","Drought: Fixed
+Heatwave: Percentile, Percentile",PET; precipitation; temperature,indices and variables,CMA station observations; National Climate Center MCI dataset,in situ; in situ,whole country,China,country
+79,Zhang et al. 2024,Han Zhang; Shulei Zhang; Haoran Xu; Guwei Zhang; Yongjiu Dai; Xin-Zhong Liang,2024,10.1088/1748-9326/ad8c6a,Improved simulation of compound drought and heat extremes in eastern China through CWRF downscaling,Environmental Research Letters,5,China,CDHE Index,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,CN05.1; ERA5-Land; CESM2; MPI-ESM1.2-HR,in situ; reanalysis; climate simulation; climate simulation,eastern China,China,region
+80,Zhou et al. 2024,Ziyuan Zhou; Ying Guo; Dan Chen; Kaiwei Li; Rui Wang; Xiao Wei; Jiquan Zhang; Chunli Zhao; Zhijun Tong; Xingpeng Liu,2024,10.1007/s13753-024-00585-3,Identification and Spatiotemporal Characteristic Analysis of Compound Weather and Climate Extremes for Maize in Different Climate Zones of the Songliao Plain,International Journal of Disaster Risk Science,11,China,Compound Drought and Heat Magnitude Index,CDHMI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPRI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices only,CMA station observations,in situ,"Songliao Plain, Northeast China",China,region
+81,Bai et al. 2025,Xiaotian Bai; Rui Wang; Fengjun Shan; Longpeng Cong,2025,10.3390/atmos17010022,Spatiotemporal Evolution Characteristics of Summer Dry-Heat Compound Events in Liaoning Province,Atmosphere,1,China,Standardised Dry-Heat Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CMA station observations,in situ,Liaoning,China,region
+82,Bao et al. 2025,Qinggele Bao; Ziqin Wang; Zhongyi Sun,2025,10.3390/f16071146,The Impact of Compound Drought and Heatwave Events on the Gross Primary Productivity of Rubber Plantations,Forests,1,China,Compound Drought–Heatwave Index,CDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,GPRChinaTemp1km; 1 km monthly temperature and precipitation dataset for China; 1 km monthly potential evapotranspiration dataset for China,in situ; in situ; in situ,Hainan Island,China,region
+83,Chapman et al. 2025,Sarah Chapman; Ralph Trancoso; Jozef Syktus; Rohan Eccles; Nathan Toombs,2025,10.1088/1748-9326/adc8bd,Impacts on compound drought heatwave events in Australia per global warming level,Environmental Research Letters,18,Australia,Compound Drought Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: EHF (temperature)","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices only,QldFCP-2; AGCD,climate simulation; in situ,whole country,Australia,country
+84,Chapman et al. 2025,Sarah Chapman; Ralph Trancoso; Jozef Syktus; Rohan Eccles; Nathan Toombs,2025,10.1088/1748-9326/adc8bd,Impacts on compound drought heatwave events in Australia per global warming level,Environmental Research Letters,18,Australia,Compound Drought Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: EHF (temperature)","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices only,QldFCP-2; AGCD; AWRA-L v7,climate simulation; in situ; reanalysis,whole country,Australia,country
+85,Dong et al. 2025,Yunxia Dong; Guimin Liu; Xiaodong Wu; Lin Wang; Haiyan Xu; Sizhong Yang; Tonghua Wu; Evgeny Abakumov; Jun Zhao; Xingyuan Cui; Meiqi Shao,2025,10.3390/rs17010169,Spatiotemporal Variations in Compound Extreme Events and Their Cumulative and Lagged Effects on Vegetation in the Northern Permafrost Regions from 1982 to 2022,Remote Sensing,9,China,Extreme High Temperature-Drought Compound Event,HD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,ERA5,reanalysis,high-latitude permafrost region of the Northern Hemisphere,not applicable,multi-continent
+86,Fu et al. 2025,Aodi Fu; Wenzheng Yu; Bashar Bashir; Zhudeng Wei; Jinjun Gu; Longhui Yu; Karam Alsafadi,2025,10.1080/19475705.2025.2575359,"Spatial-temporal patterns of concurrent droughts and heatwaves in the Qaidam Basin, China","Geomatics, Natural Hazards and Risk",0,China,Compound Drought-Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Fixed and percentile thresholds","Drought: Fixed
+Heatwave: Fixed and percentile",PET; precipitation; temperature,indices and variables,China Surface Climate Data Daily Dataset (V3.0); CRU TS,in situ; in situ,Qaidam Basin,China,region
+87,Ghajarnia et al. 2025,Navid Ghajarnia; Ulrike Bende-Michl; Wendy Sharples; Elisabetta Carrara; Sigrid Tijs,2025,10.1016/j.agwat.2025.109573,Evolving patterns of compound heat and water stress conditions: Implications for agriculture futures in Australia,Agricultural Water Management,3,Australia,Agricultural Heat and Water Stress Index,AgHWS,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: AgWS (soil moisture)
+Heatwave: AgHS (temperature)","Drought: Fixed threshold
+Heatwave: Fixed threshold","Drought: Fixed
+Heatwave: Fixed",soil moisture; temperature,indices only,AGCD; AWRA-L; National Hydrological Projections (NHP) CMIP5 GCM ensemble,in situ; reanalysis; climate simulation,whole country,Australia,country
+88,Han et al. 2025,Jeongwoo Han; Vijay P. Singh; Hyun-Han Kwon; Tae-Woong Kim,2025,10.1016/j.jhydrol.2025.133166,Forecasting compound drought-heatwaves using Burg entropy spectral analysis with multi-frequency resolutions,Journal of Hydrology,8,South Korea,Standardized Compound Drought-Heatwave Index,SCDHI-7D,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: SAPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,MK-PRISM v2.1,in situ,whole country,South Korea,country
+89,Huang et al. 2025,Jixia Huang; Sirui Zhu; Yanhong Li; Yuanyuan Yin; Jin Wu; Yimen Lv; Guofei Fang,2025,10.1002/ps.70112,Considering compound drought and heatwave events significantly improve forest pest occurrence prediction,Pest Management Science,3,China,Compound Drought and Heatwave Event,CDHWI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,1 km monthly temperature and precipitation dataset for China; China 0.1° near-surface daily temperature dataset; 1 km monthly potential evapotranspiration dataset for China,in situ; merged; in situ,whole country,China,country
+90,Huang et al. 2025,Xing Huang; Qiongfang Li; Chuanhao Wu; Junliang Jin; Shuhong Xu; Xingye Han; Peng Shi; Qihui Chen; Yiqun Sun,2025,10.1016/j.jhydrol.2025.133898,A three-dimensional Copula-based standardized temperature precipitation evapotranspiration water storage index for comprehensive drought monitoring,Journal of Hydrology,10,China,Multivariate Drought Index,MDI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPEI (precipitation, PET), STWSI (terrestrial water storage)
+Heatwave: STI (temperature)","Drought: Fitted distribution, Z-score
+Heatwave: Z-score","Drought: None, None
+Heatwave: None",PET; precipitation; temperature; terrestrial water storage,indices only,"CMA station observations; SPEIbase v2.9; GRACE/GRACE-FO TWSA (CSR, JPL, GSFC)",in situ; in situ; satellite,Yangtze River Basin,China,region
+91,Ji et al. 2025,Shuxiang Ji; Shanshan Yang; Ali Salem Al-Sakkaf; Ayalkibet M. Seka; Jiahua Zhang,2025,10.1016/j.scitotenv.2025.180541,Intensified compound drought and heat events in typical arid-semiarid transition region over the last four decades based on a daily-scale index,Science of The Total Environment,9,China,Standardized Compound Drought and Heat Index,SCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,ERA5-Land,reanalysis,Ningxia,China,region
+92,Jinping et al. 2025,Liu Jinping; Li Mingzhe; Liu Tie; Ren Yanqun; Hu Qingfeng; Masoud Jafari Shalamzari; Quoc Bao Pham; He Peipei,2025,10.1080/17538947.2025.2514709,Comprehensive analysis of compound drought and heatwave events in China over recent decades based on regional event identification algorithm,International Journal of Digital Earth,9,China,Compound Drought and Heatwave Index,CDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: HWI (temperature, humidity)","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",humidity; PET; precipitation; temperature,indices only,CN05.1; China Meteorological Forcing Dataset (CMFD),in situ; merged,whole country,China,country
+93,Karinou et al. 2025,Foteini Karinou; Ilias Agathangelidis; Constantinos Cartalis,2025,10.3390/rs17091655,Assessing the Combined Impact of Land Surface Temperature and Droughts to Heatwaves over Europe Between 2003 and 2023,Remote Sensing,20,Greece,Compound Drought and Heatwave Events,CDHWs,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: land surface temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",land surface temperature; PET; precipitation,indices and variables,MYD11A1 v6.1; MOD11A1 v6.1; Hydro-JULES global high-resolution drought datasets,satellite; satellite; merged,Europe,not applicable,continent
+94,Li et al. 2025,Ying Li; Jihao Liang; Ziying Liu; Xiaoxue Ma; Xueling Zhang; Meiqi Zhu,2025,10.1007/s00704-024-05228-7,Spatial-temporal characteristics and hazard analysis of compound dry and hot events in Northeast China,Theoretical and Applied Climatology,4,China,Compound Dry and Hot Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,China Surface Climate Data Daily Dataset (V3.0),in situ,Northeast China,China,region
+95,Li et al. 2025,Song Li; Yi Li; Guiyuan Zhang; Licheng Wang; Maokai Song; Yurui Fan; Kadambot H.M. Siddique,2025,10.1016/j.fcr.2025.110161,Compound dry/wet and hot extremes decreased wheat/maize yield revealed by SHAP-RF and R-Vine Copula,Field Crops Research,14,China,Compound Dry-Hot Day,CDHD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: NSPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Fixed threshold","Drought: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,whole country,China,country
+96,Li et al. 2025,Ningning Li; Yang Yang; Zikang Xing; Yi Zhao; Jianhui Wei; Miaomiao Ma; Xuejun Zhang,2025,10.3390/hydrology13010016,Spatiotemporal Dynamics and Lagged Hydrological Impacts of Compound Drought and Heatwave Events in the Poyang Lake Basin,Hydrology,2,China,Compound Drought and Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,CMA station observations; ERA5-Land,in situ; reanalysis,Poyang Lake Basin,China,region
+97,Liu and Qin 2025,Lilingjun Liu; Xiaosheng Qin,2025,10.1002/joc.8773,Investigating Compound Drought and Hot Extreme Events in Southeast Asia Through Copula Analysis,International Journal of Climatology,18,Singapore,Compound Hot Droughts,CHD,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: SPEI (precipitation, PET)
+Heatwave: WBGT (temperature, humidity, wind speed)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",humidity; PET; precipitation; temperature; wind speed,indices only,ERA5,reanalysis,Southeast Asia,not stated,multi-country
+98,Liu et al. 2025,Yuxin Liu; Jian Fang; Sha Mu; Yihan Zhang; Xiaoli Wang; Lili Lyu,2025,10.1007/s10584-024-03856-6,Evaluation and future projection of compound extreme events in China using CMIP6 models,Climatic Change,17,China,Compound Hot and Dry Event,Hot&Dry,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CPC Global Unified Gauge-Based Analysis of Daily Precipitation; CPC Global Unified Temperature; CMIP6,in situ; in situ; climate simulation,whole country,China,country
+99,Liu et al. 2025,Zhongxian Liu; Rangjian Qiu; Qi Zhang,2025,10.1016/j.agwat.2024.109237,Differences in effects of varying compound extreme temperature and precipitation events on summer maize yield in North China,Agricultural Water Management,22,China,Hot–Dry,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,CMA station observations,in situ,North China,China,region
+100,Liu et al. 2025,Mengyang Liu; Yixing Yin; Peng Zhang; Xieyao Ma; Yuanyuan Mao; Shibao Dai,2025,10.1016/j.jhydrol.2025.133515,Water-energy characteristics of the warming and drying trends in the eastern China,Journal of Hydrology,5,China,Standardized Dry and Hot Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,season,"Drought: precipitation [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,CN05.1,in situ,eastern China,China,region
+101,Liu et al. 2025,Meng Liu; Han Yu; Wenzhuo Duan; Mousong Wu,2025,10.3389/fenvs.2025.1597553,Differential impacts of compound dry- and humid-hot events on global vegetation productivity,Frontiers in Environmental Science,12,China,Standardized Compound Event Indicator,SCEI_CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,SPEIbase v2.5; CRU TS4.03,in situ; in situ,global land,not applicable,global
+102,Liu et al. 2025,Zihan Liu; Shi Hu; Xingguo Mo,2025,10.3390/atmos16050568,Spatiotemporal Variation of Compound Drought and Heatwave Events in Semi-Arid and Semi-Humid Regions of China,Atmosphere,6,China,Compound Drought and Heatwave Event,CDHE; CDHD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,HRLT; multi-scale daily SPI and SPEI raster dataset over China,in situ; merged,semi-arid and semi-humid regions,China,region
+103,Malik and Mishra 2025,Iqura Malik; Vimal Mishra,2025,10.1029/2025wr040174,On the Utility of Soil Moisture for Monitoring and Prediction of Compound Hot and Dry Extremes in India,Water Resources Research,7,India,Standardized Hot and Drought Index,SHDI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,pentad,"Drought: SESI (NSM (soil moisture), evapotranspiration, PET)
+Heatwave: STA (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",evapotranspiration; PET; soil moisture; temperature,indices only,ERA5; ERFS,reanalysis; forecast,whole country,India,country
+104,Mathbout et al. 2025,Shifa Mathbout; George Boustras; Joan Albert Lopez Bustins; Javier Martin Vide; Pierantonios Papazoglou,2025,10.1016/j.jag.2025.104987,Europe’s Double Threat: Evolving patterns of compound heatwaves and droughts,International Journal of Applied Earth Observation and Geoinformation,2,Cyprus,Compound Hot and Dry Events,CHDE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: EDI (precipitation)
+Heatwave: temperature","Drought: Z-score
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,E-OBS v30.0e,in situ,Europe,not applicable,continent
+105,Mirgol et al. 2025,Behnam Mirgol; Bastien Dieppois; Jessica Northey; Lionel Jarlan; Saïd Khabba; Michel Le Page; Jonathan Eden; Job Ekolu; Ikram El Hazdour; Gil Mahe,2025,10.1002/joc.8768,"Interplay Among Recent Trends in Climate Extremes, Vegetation Phenology, and Crop Production in the Southern Mediterranean Region",International Journal of Climatology,6,United Kingdom,Dry and Hot,DH,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,ERA5-Land,reanalysis,southern Mediterranean region,Algeria; Morocco; Tunisia,multi-country
+106,Pérez-Alarcón et al. 2025,Albenis Pérez-Alarcón; Marta Vázquez; Alexandre M. Ramos; Raquel Nieto; Joaquim G. Pinto; Luis Gimeno,2025,10.1016/j.wace.2025.100756,Quantifying moisture and sensible heat flux anomalies for compound drought and heat wave events in the Iberian Peninsula,Weather and Climate Extremes,7,Spain,Compound Drought and Heat Wave Events,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: scEDI (precipitation)
+Heatwave: temperature, temperature","Drought: Z-score
+Heatwave: Percentile threshold, Percentile threshold","Drought: Fixed
+Heatwave: Percentile, Percentile",precipitation; temperature,indices and variables,ERA5-Land,reanalysis,Iberian Peninsula,Portugal; Spain,multi-country
+107,Saharwardi et al. 2025,Md Saquib Saharwardi; Waqar Ul Hassan; Hari Prasad Dasari; Harikishan Gandham; Prajeesh Ag; Ibrahim Hoteit,2025,10.1016/j.scitotenv.2025.179433,Rising occurrence of compound droughts and heatwaves in the Arabian Peninsula linked to large-scale atmospheric circulations,Science of The Total Environment,20,Saudi Arabia,Compound Drought and Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: HWI (temperature)","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices only,ERA5,reanalysis,Arabian Peninsula,Bahrain; Kuwait; Oman; Qatar; Saudi Arabia; United Arab Emirates; Yemen,multi-country
+108,Shi et al. 2025,Wuzhi Shi; Ke Zhang; Zefeng Chen; Yuebo Xie; Giovanni Forzieri,2025,10.1016/j.gloplacha.2025.104962,Projected increase in global compound agricultural drought and hot events under climate change,Global and Planetary Change,16,China,Compound Agricultural Drought and Hot Index,CADHI; CADHE,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SSI (soil moisture)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",soil moisture; temperature,indices only,CRU TS; GLDAS; CMIP6,in situ; reanalysis; climate simulation,global land,not applicable,global
+109,Shi et al. 2025,Wuzhi Shi; Ke Zhang; Shengzhi Huang; Yiming Huang; Yuebo Xie; Yunping Li; Linxin Liu; Giovanni Forzieri,2025,10.1016/j.jhydrol.2025.133387,Widespread declining sensitivity of terrestrial gross primary productivity to compound dry-hot extremes in China,Journal of Hydrology,11,China,Nonparametric Compound Dry-Hot Extreme Index,NCDHEI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CRU TS4.05,in situ,whole country,China,country
+110,Srikanth and Umamahesh 2025,Kandula Srikanth; N.V. Umamahesh,2025,10.1007/s00704-025-05599-5,Assessing climate change impacts on rice yield under compound extreme events using DSSAT-CERES-Rice,Theoretical and Applied Climatology,5,India,Coincidental Heatwave and Drought,CE1,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Fixed threshold
+Heatwave: Fixed and percentile thresholds","Drought: Fixed
+Heatwave: Fixed and percentile",precipitation; temperature,variables only,IMD station observations; CMIP6,in situ; climate simulation,selected mandals in Warangal district,India,region
+111,Tabbussum et al. 2025,Ruhhee Tabbussum; Rajarshi Das Bhowmik; Pradeep Mujumdar,2025,10.1016/j.hydroa.2024.100196,Association of climate variability modes with concurrent droughts and heatwaves in India,Journal of Hydrology X,9,Ireland,Concurrent Drought and Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPI (precipitation)
+Heatwave: SHI (temperature)","Drought: Fitted distribution
+Heatwave: Empirical distribution","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,IMD gridded rainfall,in situ,whole country,India,country
+112,Wang et al. 2025,Tianyue Wang; Dunxian She; Zhengfeng Bao; Qin Zhang; Lvlv Wang; Yiheng Wei; Qing Niu,2025,10.1088/1748-9326/adad01,Elucidating diverse population exposure to compound drought and heatwave events from two meteorological drought indices (SPI and SPEI),Environmental Research Letters,19,China,Compound Drought and Heatwave Event,CDHW Magnitude (SPI),Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,CMIP6; CPC Global Unified Temperature; CRU TS4.05,climate simulation; in situ; in situ,global land,not applicable,global
+113,Wang et al. 2025,Tianyue Wang; Dunxian She; Zhengfeng Bao; Qin Zhang; Lvlv Wang; Yiheng Wei; Qing Niu,2025,10.1088/1748-9326/adad01,Elucidating diverse population exposure to compound drought and heatwave events from two meteorological drought indices (SPI and SPEI),Environmental Research Letters,19,China,Compound Drought and Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMIP6; CPC Global Unified Temperature; CRU TS4.05,climate simulation; in situ; in situ,global land,not applicable,global
+114,Wang et al. 2025,Che Wang; Xupeng Sun; Ning Lu; Jun Qin,2025,10.1109/JSTARS.2025.3610155,Impact of Rising Compound Drought and Heatwaves on Vegetation in Global Drylands,IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing,4,China,Compound Drought and Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SSMI (soil moisture)
+Heatwave: temperature","Drought: Z-score
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",soil moisture; temperature,indices and variables,ERA5; CMIP6,reanalysis; climate simulation,global drylands,not applicable,global
+115,Wang et al. 2025,Rui Wang; Longpeng Cong; Ying Sun; Xiaotian Bai,2025,10.3390/su17146569,Variability of Summer Drought and Heatwave Events in Northeast China,Sustainability,4,China,Standardized Temperature–Precipitation Index,STPI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CMA station observations,in situ,Northeast China,China,region
+116,Xu et al. 2025,Pengcheng Xu; Tong Zhu; Dong Wang; Yuankun Wang; Vijay P. Singh; Miao Lu; Xiaolei Fu,2025,10.1007/s00477-025-02992-4,"Non-synergistic effect of marginal distribution and dependence structure of extremes triggering the future risk of compound dry-hot events in Yellow River, China",Stochastic Environmental Research and Risk Assessment,4,China,Empirical Copula-Based Joint Exceedance Probability,JEP_ec,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: precipitation [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,CMA station observations,in situ,Yellow River Basin,China,region
+117,Yao et al. 2025,Tian Yao; Chuanhao Wu; Pat J.-F. Yeh; Bill X. Hu; Yufei Jiao; Qiongfang Li; Jie Niu,2025,10.1016/j.ecolind.2025.113880,Widespread global enhancement of vegetation resistance to compound dry-hot events due to anthropogenic climate change,Ecological Indicators,5,China,Compound Dry-Hot Event,CDH,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,CMIP6,climate simulation,global land,not applicable,global
+118,Zhang et al. 2025,Xia Zhang; Jianping Duan; Francesco Cherubini,2025,10.1007/s00382-025-07816-3,Anthropogenic intensification of concurrent extreme hot and dry days and related vegetation fire probability,Climate Dynamics,2,Norway,Concurrent Extreme Hot-Dry Days,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: DEDI (evapotranspiration, PET)
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",evapotranspiration; PET; temperature,indices and variables,ERA5; CMIP6,reanalysis; climate simulation,global land,not applicable,global
+119,Zhang et al. 2025,Yuqing Zhang; Xin Li; Suyan Wang; Dai Wang; Changchun Chen,2025,10.1016/j.ejrh.2025.102754,Characteristics of land-atmosphere coupling in compound dry-hot events in Northwestern China,Journal of Hydrology: Regional Studies,3,China,Compound Dry-Hot Magnitude Index,CDHMI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,Northwest China,China,region
+120,Zhao et al. 2025,Chaoran Zhao; Yao Feng; Tingting Wang; Wenbin Liu; Hong Wang; Ning Wang; Yanhua Liu; Fubao Sun,2025,10.1016/j.atmosres.2025.108111,Revisiting spatio-temporal variation in compound dry-hot extreme events in China with newly developed nonstationary index,Atmospheric Research,2,China,Nonstationary Compound Dry-Hot Index,NCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: NSPI (precipitation)
+Heatwave: NSTI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CMA 0.5° gridded monthly precipitation and temperature,in situ,whole country,China,country
+121,Zhou et al. 2025,Chensi Zhou; Guojie Wang; Huiyan Jiang; Shijie Li; Xiao Shi; Yifan Hu; Pedro Cabral,2025,10.1016/j.atmosres.2024.107795,Spatio-temporal patterns of compound dry-hot extremes in China,Atmospheric Research,25,China,Standardized Compound Dry and Hot Index,SCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: SAPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,NEX-GDDP-CMIP6; CN05.1; CMIP6 greenhouse gas concentrations (University of Melbourne),climate simulation; in situ; climate simulation,whole country,China,country
+122,Abdelrahim and Jin 2026,Nasser A. M. Abdelrahim; Shuanggen Jin,2026,10.1007/s11069-025-07850-8,Increasing compound drought and heatwave events in the Horn of Africa and its effect on agriculture,Natural Hazards,6,China,Compound Drought-Heatwave Events,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET), NDVI, soil moisture
+Heatwave: land surface temperature","Drought: Fitted distribution, Fixed threshold, Fixed threshold
+Heatwave: Percentile threshold","Drought: Fixed, Fixed, Fixed
+Heatwave: Percentile",land surface temperature; NDVI; PET; precipitation; soil moisture,indices and variables,CHIRPS; ERA5-Land; SMAP L4; GLDAS-2.1; MODIS NDVI; MOD11A1,merged; reanalysis; reanalysis; reanalysis; satellite; satellite,Horn of Africa,Djibouti; Eritrea; Ethiopia; Somalia,multi-country
+123,Aftab et al. 2026,Rukhshinda Aftab; Guojie Wang; Daniel Fiifi Tawia Hagan; Baoying Shan; Fareeha Siddique; Chensi Zhou; Emmanuel Yeboah; Pedro Cabral,2026,10.1002/joc.70306,A Daily Soil Moisture–Temperature Compound Index for Characterising Dry–Hot Extremes,International Journal of Climatology,2,China,Standardised Soil Moisture Temperature Compound Index,SSTCI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: SASMI (soil moisture)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",soil moisture; temperature,indices only,ERA5-Land; ERA5,reanalysis; reanalysis,Poyang Lake Basin,China,region
+124,Al-Sakkaf et al. 2026,Ali Salem Al-Sakkaf; Jiahua Zhang; Fengmei Yao; Mohammed Magdy Hamed; Abdulhaleem H. Labban; Ping Lu; Shamsuddin Shahid,2026,10.1007/s00477-026-03359-z,"Investigating compound drought and heatwave changes (1951–2020) in the Yangtze River Delta, China: trends and explainable ML-based component sensitivity",Stochastic Environmental Research and Risk Assessment,0,China,Compound Drought and Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,ERA5-Land,reanalysis,Yangtze River Delta,China,region
+125,Al-Wardy et al. 2026,Malik Al-Wardy; Erfan Zarei; Mohammad Reza Nikoo; Maha Al-Balushi,2026,10.1016/j.jhydrol.2026.136149,Assessing compound drought-heatwave events in Oman using non-stationary copula models,Journal of Hydrology,0,Oman,Compound Drought–Heat Wave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,ERA5-Land,reanalysis,whole country,Oman,country
+126,Anjum et al. 2026,Usama Bin Anjum; Hong Fan; Israr Ahmad; Urooj Fatima; Irfan Ullah,2026,10.1007/s00704-026-06370-0,Multi-metric assessment of compound hot–dry events in Pakistan,Theoretical and Applied Climatology,0,China,Compound Hot–Dry Month,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPI-like (precipitation)
+Heatwave: TX90p (temperature)","Drought: Empirical distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices only,PMD station observations,in situ,whole country,Pakistan,country
+127,Anjum et al. 2026,Usama Bin Anjum; Hong Fan; Israr Ahmad; Urooj Fatima; Irfan Ullah,2026,10.1007/s00704-026-06370-0,Multi-metric assessment of compound hot–dry events in Pakistan,Theoretical and Applied Climatology,0,China,Compound Hot–Dry Month,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: precipitation [z-score]
+Heatwave: TX90p (temperature)","Drought: Z-score
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,PMD station observations,in situ,whole country,Pakistan,country
+128,Bao et al. 2026,Qinggele Bao; Lan Wu; Yongfang Wang; Rihan Su; Ziqin Wang; Zhenghong Tan; Licong Dai; Peng Wang; Enliang Guo; Zhongyi Sun,2026,10.1016/j.ejrh.2026.103632,Response of gross primary productivity to compound drought–heat events in southeast asian rubber plantations,Journal of Hydrology: Regional Studies,1,China,Compound Drought-Heat Index,CDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SSMI (soil moisture)
+Heatwave: SLTI (land surface temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",land surface temperature; soil moisture,indices only,ERA5-Land; MOD11A1 v6,reanalysis; satellite,Southeast Asia,not stated,multi-country
+129,Botetano et al. 2026,G. Botetano; J.C. Espinoza; K. Takahashi; R.A. Gutierrez Villarreal; J. Marengo; S. Wongchuig,2026,10.1007/s00382-026-08382-y,Large-scale climate drivers of extreme compound events in the Amazon from interannual to long-term timescales (1982–2024),Climate Dynamics,0,Peru,Amazon Basin Compound Hydroclimatic Extremes Index,AB-CHEX,Drought (MH0401); Heatwave (MH0501),concurrent,Sum of values,season,"Drought: precipitation [weighted sum], river water level [z-score]
+Heatwave: temperature [weighted sum]","Drought: Weighted sum, Z-score
+Heatwave: Weighted sum","Drought: None, None
+Heatwave: None",precipitation; river water level; temperature,variables only,CHIRPS v2.0; ERA5-Land; ANA station observations,merged; reanalysis; in situ,Amazon Basin,not stated,multi-country
+130,Cao et al. 2026,Shengpeng Cao; Lei Li; Chunyang He; Tao Qi,2026,10.1016/j.jag.2025.105023,Standardized compound drought and heatwave index: A new compound drought and heatwave events monitoring index considering evapotranspiration effects,International Journal of Applied Earth Observation and Geoinformation,7,China,Standardized Compound Drought and Heatwave Index,SCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,Hydro-JULES global high-resolution drought datasets; 1 km monthly temperature and precipitation dataset for China,merged; in situ,whole country,China,country
+131,Chai et al. 2026,Xiaolei Chai; Yixing Yin; Shanlei Sun; Liman Cui; Ziyue Xue; Yuqing Jiang; Wenxu Zhu,2026,10.1002/joc.70271,"Changes of Compound Droughts and Heatwaves Events and Their Driving Factors in the Jianghuai Region, China",International Journal of Climatology,1,China,Compound Droughts and Heatwaves Event,CDHWs,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,CMA station observations,in situ,Jianghuai Region,China,region
+132,Cheng et al. 2026,Xingyu Cheng; Miaoni Gao; Xinyue Sun; Jiayao Wu; Jinlong Huang; Meixia Duan; Tong Jiang; Buda Su,2026,10.1007/s13753-026-00707-z,Regional Disparity in Impacts of Compound Heat and Drought Extremes on Population and Major Crops Across China,International Journal of Disaster Risk Science,3,China,Compound Heat and Drought Days,CHDD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Fixed and percentile thresholds","Drought: Fixed
+Heatwave: Fixed and percentile",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,whole country,China,country
+133,Ding et al. 2026,Manfeng Ding; Renping Zhang; Jing Guo; Li Li; Feifei Niu; Yansong Li; Jinlong Gao,2026,10.1080/15481603.2026.2741443,Spatiotemporal characteristics of vegetation responses to compound drought and heatwave events in Central Asia,GIScience & Remote Sensing,0,China,Compound Drought and Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,ERA5-Land; SPEIbase v2.11,reanalysis; in situ,Central Asia,Kazakhstan; Uzbekistan; Turkmenistan; Tajikistan; Kyrgyzstan; China,multi-country
+134,Dosio et al. 2026,Alessandro Dosio; Kristina Koronaci; Mirco Migliavacca; Jonathan Spinoni,2026,10.1088/2752-5295/ae1ce0,"Increasing frequency and intensity of single, multiple and concurrent meteorological hazards in Europe from a high-resolution dataset (1961–2020)",Environmental Research: Climate,5,Italy,Concurrent Event,H D,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,HERA,merged,Europe,not applicable,continent
+135,Feng et al. 2026,Xin Feng; Weizhi Gao; Zhaoli Wang; Xushu Wu; Yuxiang Zhao; Jiajin Feng; Josep Peñuelas; Jordi Sardans,2026,10.1016/j.atmosres.2026.109195,Quantifying drivers and compound effects of multivariate drought heat events in global river basins,Atmospheric Research,1,Canada,Compound Drought Heat Index,CDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: CDI (SPEI (precipitation, PET), SRI (runoff), sc-PDSI (precipitation, PET))
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; runoff; temperature,indices only,SPEIbase; Dai Global Palmer Drought Severity Index (PDSI); G-RUN ENSEMBLE; CRU TS4.08,in situ; merged; reanalysis; in situ,43 major river basins worldwide,not applicable,global
+136,Guo et al. 2026,Hao Guo; Ying Cao; Xiangchen Meng; Yunqian Wang; Aminjon Gulakhmadov; Khusen Sh. Gafforov; Philippe De Maeyer,2026,10.1016/j.jhydrol.2026.136480,Contiguous evolution and hydroclimatic drivers of compound drought–heatwave events across mainland China,Journal of Hydrology,0,China,Compound Drought–Heatwave Events,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: NSPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,ERA5-Land,reanalysis,whole country,China,country
+137,Hamed et al. 2026,Mohammed Magdy Hamed; Safi Ullah; Alaa Adel Jasim Al-Hasani; Mohamed Salem Nashwan; Shamsuddin Shahid,2026,10.1007/s41748-025-00575-5,Rising Threats of Compound Droughts and Heatwaves in MENA: Implications for Population and Agriculture under Paris Agreement Scenarios,Earth Systems and Environment,15,Egypt,Combined Drought-Heatwave,CDH,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,ERA5; CMIP6,reanalysis; climate simulation,Middle East and North Africa,not applicable,multi-continent
+138,Hobeichi et al. 2026,Sanaa Hobeichi; Lincoln Muniz Alves; Andréa S. Taschetto; Wil Laura; Nayan Talmale; Lisa V. Alexander,2026,10.1029/2026EF008496,Climate‐Mode Precursors and the Predictability of Amazon Hot and Dry Extremes,Earth's Future,0,Australia,Compound Hot-Dry Month,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,CRU TS4.08,in situ,Amazon Basin,not stated,multi-country
+139,Hu et al. 2026,Jinpeng Hu; Rastislav Skalsky; Gangfeng Zhang; Christian Folberth; Peijun Shi,2026,10.1029/2025EF007084,Multi‐Indicator Assessment to Assess the Increasing Impacts of Compound Dry and Hot Events on Global Wheat Yield,Earth's Future,3,China,Compound Dry and Hot Day,SPI-STI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Empirical distribution","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,ERA5,reanalysis,global wheat-growing areas,not applicable,global
+140,Hu et al. 2026,Jinpeng Hu; Rastislav Skalsky; Gangfeng Zhang; Christian Folberth; Peijun Shi,2026,10.1029/2025EF007084,Multi‐Indicator Assessment to Assess the Increasing Impacts of Compound Dry and Hot Events on Global Wheat Yield,Earth's Future,3,China,Compound Dry and Hot Day,SPI-SSTI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: SSTI (soil temperature)","Drought: Fitted distribution
+Heatwave: Empirical distribution","Drought: Fixed
+Heatwave: Fixed",precipitation; soil temperature,indices only,ERA5,reanalysis,global wheat-growing areas,not applicable,global
+141,Hu et al. 2026,Jinpeng Hu; Rastislav Skalsky; Gangfeng Zhang; Christian Folberth; Peijun Shi,2026,10.1029/2025EF007084,Multi‐Indicator Assessment to Assess the Increasing Impacts of Compound Dry and Hot Events on Global Wheat Yield,Earth's Future,3,China,Compound Dry and Hot Day,SPEI-STI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Empirical distribution","Drought: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices only,ERA5,reanalysis,global wheat-growing areas,not applicable,global
+142,Hu et al. 2026,Jinpeng Hu; Rastislav Skalsky; Gangfeng Zhang; Christian Folberth; Peijun Shi,2026,10.1029/2025EF007084,Multi‐Indicator Assessment to Assess the Increasing Impacts of Compound Dry and Hot Events on Global Wheat Yield,Earth's Future,3,China,Compound Dry and Hot Day,SPEI-SSTI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: SSTI (soil temperature)","Drought: Fitted distribution
+Heatwave: Empirical distribution","Drought: Fixed
+Heatwave: Fixed",PET; precipitation; soil temperature,indices only,ERA5,reanalysis,global wheat-growing areas,not applicable,global
+143,Hu et al. 2026,Jinpeng Hu; Rastislav Skalsky; Gangfeng Zhang; Christian Folberth; Peijun Shi,2026,10.1029/2025EF007084,Multi‐Indicator Assessment to Assess the Increasing Impacts of Compound Dry and Hot Events on Global Wheat Yield,Earth's Future,3,China,Compound Dry and Hot Day,SSI-STI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SSI (soil moisture)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: Fixed
+Heatwave: Fixed",soil moisture; temperature,indices only,ERA5,reanalysis,global wheat-growing areas,not applicable,global
+144,Hu et al. 2026,Jinpeng Hu; Rastislav Skalsky; Gangfeng Zhang; Christian Folberth; Peijun Shi,2026,10.1029/2025EF007084,Multi‐Indicator Assessment to Assess the Increasing Impacts of Compound Dry and Hot Events on Global Wheat Yield,Earth's Future,3,China,Compound Dry and Hot Day,SSI-SSTI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SSI (soil moisture)
+Heatwave: SSTI (soil temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: Fixed
+Heatwave: Fixed",soil moisture; soil temperature,indices only,ERA5,reanalysis,global wheat-growing areas,not applicable,global
+145,Huang et al. 2026,Liyan Huang; Gregor C. Leckebusch; Kelvin S. Ng; Kairong Lin; Zhiyong Liu,2026,10.1029/2025JD045645,Global Compound Hot‐Drought Diagnostic From a Non‐Stationary Perspective,Journal of Geophysical Research: Atmospheres,0,China,Non-Stationary Standardized Compound Hot-Drought Index,NSCHDI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: Fixed
+Heatwave: Fixed",precipitation; temperature,indices only,ERA5,reanalysis,global land,not applicable,global
+146,Ionita and Nagavciuc 2026,M. Ionita; V. Nagavciuc,2026,10.1016/j.ejrh.2026.103684,From droughts to hotter droughts: Europe’s changing hydroclimate,Journal of Hydrology: Regional Studies,2,Germany,Compound Hot–Dry Month,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices only,CRU TS4.09,in situ,Europe,not applicable,continent
+147,Kamruzzaman 2026,Mohammad Kamruzzaman,2026,10.1002/joc.70404,"Spatial and Temporal Dynamics of Drought, Heatwave and Compound Extremes in Saudi Arabia From 1984 to 2023: A Comprehensive Analysis",International Journal of Climatology,0,Bangladesh,Compound Drought and Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: EDI (precipitation)
+Heatwave: temperature","Drought: Z-score
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,NCM station observations,in situ,whole country,Saudi Arabia,country
+148,Kamruzzaman et al. 2026,Mohammad Kamruzzaman; Mohammed Mainuddin; Fazlul Karim; Shahriar Wahid; H.M. Touhidul Islam; Irfan Ur Rashid; Md. Arifur Rahman Khan; Shamsuddin Shahid,2026,10.1016/j.pdisas.2026.100624,Seasonal variability and oceanic drivers of compound climate extremes in the coastal Ganges Delta (1971-2021),Progress in Disaster Science,0,Bangladesh,Compound Extreme,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CRU TS,in situ,coastal Ganges Delta,Bangladesh; India,multi-country
+149,Khan et al. 2026,Najeebullah Khan; Bassim Mohammed Hashim; Zulfaqar Sa'adi; Ricky Anak Kemarau; Leonardo Goliatt; Sajjad Firas Abdulameer; Zaher Mundher Yaseen; Shamsuddin Shahid,2026,10.1016/j.uclim.2025.102726,"A novel index for assessing the compound drought, heat waves, and air pollution extremes",Urban Climate,13,Malaysia,Compound PM2.5 Drought Heat Wave,CPDH,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature
+Extra input: particulate matter","Drought: Fitted distribution
+Heatwave: Percentile threshold
+Extra input: Fixed threshold","Drought: Fixed
+Heatwave: Percentile
+Extra input: Fixed",particulate matter; PET; precipitation; temperature,indices and variables,ERA5; MERRA-2,reanalysis; reanalysis,South Asia,not stated,multi-country
+150,Kumar et al. 2026,Amit Kumar; Amita Kumari; P. Parth Sarthi,2026,10.3389/fenvs.2026.1727541,"Compound extremes: variability, drivers, and coping mechanisms over semi-arid catchments in Central India",Frontiers in Environmental Science,1,United States,Warm and Dry,CEE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,IMD gridded rainfall; IMD gridded temperature,in situ; in situ,"Ken River Basin and Betwa River Basin, Central India",India,region
+151,Legasa et al. 2026,M.N. Legasa; A. Casanueva; R. Manzanas,2026,10.1002/joc.70183,Strengths and Limitations of Statistical and Dynamical Downscaling for the Representation of Compound Dry and Hot Events Over Spain,International Journal of Climatology,2,Spain,Standardised Dry and Hot Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,year,"Drought: precipitation [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,variables only,ROCIO_IBEB; EURO-CORDEX evaluation runs; ERA-Interim,in situ; reanalysis; reanalysis,whole country,Spain,country
+152,Li et al. 2026,Huixin Li; Anqin Tan; Jiani Zeng; Botao Zhou; Qiuxiao Zhu; Yi Fan; Yuan Yuan,2026,10.1002/joc.70377,Spatiotemporal Variations of Summertime Compound Hot and Dry Events in China and the Associated Atmospheric Circulations Using Daily Threshold Indices,International Journal of Climatology,1,China,Compound Hot-Dry Index,CHDI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CN05.1; GLDAS-2.0; GLDAS-2.2; CPC Global Unified Gauge-Based Analysis of Daily Precipitation; GPCP Daily v1.3,in situ; reanalysis; reanalysis; in situ; merged,whole country,China,country
+153,Liu et al. 2026,Shuyao Liu; Wenqing Zhang; Liu Liu; Depeng Zuo; Lei Cheng,2026,10.1002/joc.70266,Exacerbated Impacts of Compound Dry‐Hot Events on Vegetation: Critical Thresholds and Spatial Vulnerability Dynamics in Northwest China,International Journal of Climatology,0,China,Standardised Compound Event Indicator,SCEI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,China Meteorological Forcing Dataset (CMFD),merged,Northwest China,China,region
+154,Liu et al. 2026,Jinping Liu; Yanqun Ren; Qingfeng Hu; Shoukai Chen; Mingzhe Li,2026,10.1016/j.agrformet.2026.111408,Biome-dependent forest GPP responses to compound drought and heat from 2001 to 2023,Agricultural and Forest Meteorology,0,China,Compound Drought-Heat Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Heatwave: land surface temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",land surface temperature; PET; precipitation,indices and variables,MODIS land surface temperature; ERA5-Land,satellite; reanalysis,global forests,not applicable,global
+155,Lopez-Ramirez et al. 2026,Agustina Lopez-Ramirez; Mariana Barrucand; Soledad Collazo,2026,10.1007/s00382-025-08016-9,Characterizing dry and humid heatwaves in Southern South America: regional trends and large-scale climate drivers,Climate Dynamics,0,Argentina,Simultaneous Dry Heatwave,SIDH,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation), SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution, Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed, Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,132 meteorological stations in southern South America (SSA),in situ,southern South America,Argentina; Brazil; Chile; Paraguay; Uruguay,multi-country
+156,Lopez-Ramirez et al. 2026,Agustina Lopez-Ramirez; Mariana Barrucand; Soledad Collazo,2026,10.1007/s00382-025-08016-9,Characterizing dry and humid heatwaves in Southern South America: regional trends and large-scale climate drivers,Climate Dynamics,0,Argentina,Sequential Dry Heatwave,SEDH,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation), SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution, Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed, Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,132 meteorological stations in southern South America (SSA),in situ,southern South America,Argentina; Brazil; Chile; Paraguay; Uruguay,multi-country
+157,Lu et al. 2026,Zongcan Lu; Xiang Yu; Xin Zheng; Shanshan Yang; Jiahua Zhang,2026,10.1007/s11356-026-37631-0,Prediction of the standardized compound drought and heat index in regional scale based on multiple deep learning approaches,Environmental Science and Pollution Research,0,China,Standardized Compound Drought and Heat Index,SCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,dekad,"Drought: SAPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,ERA5; ERA5-Land,reanalysis; reanalysis,Yangtze River Delta,China,region
+158,Lu et al. 2026,Xianwei Lu; Sicheng Wei; Ying Guo; Cha Ersi; Dan Chen; Ziyuan Zhou; Yue Li; Yuping Dong; Zhijun Tong; Xingpeng Liu; Jiquan Zhang; Chunli Zhao; Yanxia Zhao,2026,10.1016/j.eja.2026.127984,Dynamic hazard assessment of compound drought and heat events in maize based on a soil-temperature-integrated index in Songliao Plain,European Journal of Agronomy,4,China,Compound Drought and Heat Event Index,CDHEI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET), SSMI (soil moisture)
+Heatwave: STI (temperature), SSTI (soil temperature)","Drought: Fitted distribution, Empirical distribution
+Heatwave: Empirical distribution, Empirical distribution","Drought: Fixed, Fixed
+Heatwave: Fixed, Fixed",PET; precipitation; soil moisture; soil temperature; temperature,indices only,ERA5-Land; SPEI-GD,reanalysis; reanalysis,"Songliao Plain, Northeast China",China,region
+159,Ma et al. 2026,Dongxiang Ma; Haishen Lü; Yonghua Zhu; Yinghao Fu; Yiling Yao; Yiding Ding; Siqing Yang; Zhaohua Ge,2026,10.1016/j.agwat.2026.110741,Differences in compound drought–heatwave events between the atmosphere and soil during the growing season in the Huai River Basin: Insights from atmospheric evapotranspiration demand and surface energy distribution,Agricultural Water Management,0,China,Blended Dry and Hot Events Index,BDHI_a,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; OR,month; season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,ERA5-Land,reanalysis,Huai River Basin,China,region
+160,Ma et al. 2026,Dongxiang Ma; Haishen Lü; Yonghua Zhu; Yinghao Fu; Yiling Yao; Yiding Ding; Siqing Yang; Zhaohua Ge,2026,10.1016/j.agwat.2026.110741,Differences in compound drought–heatwave events between the atmosphere and soil during the growing season in the Huai River Basin: Insights from atmospheric evapotranspiration demand and surface energy distribution,Agricultural Water Management,0,China,Blended Dry and Hot Events Index,BDHI_s,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; OR,month; season,"Drought: SSMI (soil moisture)
+Heatwave: SSTI (soil temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",soil moisture; soil temperature,indices only,ERA5-Land,reanalysis,Huai River Basin,China,region
+161,Nagavciuc and Ionita 2026,Viorica Nagavciuc; Monica Ionita,2026,10.1002/joc.70559,From Rare to Recurrent: Intensifying Hot–Dry Extremes Across Romania,International Journal of Climatology,0,Germany,Compound Hot–Dry Month,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices only,Dumitrescu et al. (2025) Romania temperature and precipitation; RoCliB,in situ; climate simulation,whole country,Romania,country
+162,Niu et al. 2026,Ben Niu; Yi Li; Shasha Han; Jinxuan Zhao; Darrell W.S. Tang; David M. Hannah,2026,10.1016/j.jhydrol.2026.136057,Cascade structure and event-level attribution of three-dimensional compound drought–heat events in China: contrasting meteorological and agricultural systems,Journal of Hydrology,0,China,Compound Meteorological Drought–Heat Index,CMDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: NSPEI (precipitation, PET)
+Heatwave: NSTI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,CN05.1,in situ,whole country,China,country
+163,Niu et al. 2026,Ben Niu; Yi Li; Shasha Han; Jinxuan Zhao; Darrell W.S. Tang; David M. Hannah,2026,10.1016/j.jhydrol.2026.136057,Cascade structure and event-level attribution of three-dimensional compound drought–heat events in China: contrasting meteorological and agricultural systems,Journal of Hydrology,0,China,Compound Agricultural Drought-Heat Index,CADHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: NSSMI (soil moisture)
+Heatwave: NSSTI (soil temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",soil moisture; soil temperature,indices only,GLDAS-2,reanalysis,whole country,China,country
+164,Oluwatimilehin et al. 2026,Isaac A. Oluwatimilehin; Ayansina Ayanlade; Liang Liang,2026,10.1016/j.envc.2026.101636,"Interannual climate variability and shifting climate-stress regimes in Western Nigeria: Evidence from trends, anomalies, and compound events",Environmental Challenges,0,United States,Hot-Soil-Deficit Days,none,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: soil moisture
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",soil moisture; temperature,variables only,NASA POWER,merged,"Kwara, Ogun, Ondo, and Oyo states, Western Nigeria",Nigeria,region
+165,Paul and Maity 2026,Ashesh Rudra Paul; Rajib Maity,2026,10.1016/j.jhydrol.2026.136513,Characterization and quantification of compound drought-heatwaves events along with population exposure,Journal of Hydrology,1,India,Drought–Heatwave Compound Event,DHCE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,NEX-GDDP-CMIP6,climate simulation,"Northeast India, Bangladesh, and West Bengal",India; Bangladesh,multi-country
+166,Pei et al. 2026,Xinrui Pei; Hongrui Zhao; Chenhui Zhang; Jianjun Wu; Jianhua Yang; Wenhui Zhao,2026,10.3390/rs18172893,"Phenology-Aware Compound Heat and Drought Events and Potential Exposure for Summer Maize in the Huang–Huai–Hai Plain, China",Remote Sensing,0,China,Compound Heat and Drought Event,CHDE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI_K (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Fixed threshold","Drought: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices and variables,China Surface Climate Data Daily Dataset (V3.0),in situ,North China Plain,China,region
+167,Peng et al. 2026,Yumei Peng; Huimin Wang; Weiguo Liu; Hao Xu; Yao Zhao; Jun Wei; Xiaopei Tang,2026,10.1016/j.agwat.2026.110516,Assessment of drought-heatwave and waterlogging-heatwave compound events during summer soybean growth stages in the Sichuan Basin under climate change,Agricultural Water Management,0,China,Compound Drought-Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPRI (precipitation, PET)
+Heatwave: STCI (temperature)","Drought: Fitted distribution
+Heatwave: Fixed threshold","Drought: Fixed
+Heatwave: Fixed",PET; precipitation; temperature,indices only,CMA station observations; CMIP6,in situ; climate simulation,Sichuan Basin,China,region
+168,Polychroni et al. 2026,Iliana D. Polychroni; Panagiotis T. Nastos; Maria Hatzaki; John Kapsomenakis,2026,10.1016/j.atmosres.2025.108529,Compound extremes of air temperature and precipitation over the Mediterranean region. Understanding the influence of atmospheric circulation,Atmospheric Research,8,Greece,Warm/Dry Day,WD,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,E-OBS v19.0e,in situ,wider Mediterranean region,not applicable,multi-continent
+169,Qin et al. 2026,Peihua Qin; Zhenghui Xie; Binghao Jia,2026,10.1016/j.atmosres.2026.109099,Increasing exposure to compound heatwave and drought events in China during 1961–2020,Atmospheric Research,1,China,Compound Heatwave and Drought Event,HW-drought,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CN05.1,in situ,whole country,China,country
+170,Shi et al. 2026,Guanghuan Shi; Di Wei; Mingliang Qi; Ziqi Zhang; Haolei Niu; Yun Zhang; Bo Wang,2026,10.1111/gcb.70835,Frequent Dry–Hot Extremes Slow the Loss of Semi‐Arid Ecosystem Resilience,Global Change Biology,7,China,Compound Dry-Hot Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,indices only,ERA5-Land,reanalysis,Yellow River Basin,China,region
+171,Sivan and Pramada 2026,Sruthi D. Sivan; S.K. Pramada,2026,10.1007/s00271-026-01091-8,Evaluation of compound agrometeorological drought and hot events using a copula-based standardized index,Irrigation Science,0,India,Standardized Agrometeorological Drought and Hot Index,SADHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPI (precipitation), SSI (soil moisture)
+Heatwave: STI (temperature)","Drought: Fitted distribution, Fitted distribution
+Heatwave: Fitted distribution","Drought: None, None
+Heatwave: None",precipitation; soil moisture; temperature,indices only,GLDAS-2,reanalysis,Kerala,India,region
+172,Skipp and Verdon-Kidd 2026,Michela Skipp; Danielle C. Verdon-Kidd,2026,10.1016/j.scitotenv.2026.181880,Spatio-temporal variability of compound drought heatwave events (CDHEs) in Australian agricultural regions and their impacts on cereal crops,Science of The Total Environment,0,Australia,Compound Drought and Heatwave Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: sc-PDSI (precipitation, PET)
+Heatwave: EHF (temperature)","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices only,AGCD v1.0.3; CRU sc-PDSI,in situ; in situ,cereal-growing regions,Australia,region
+173,Song et al. 2026,Fengjiao Song; Tao Li; Marie Anne Eurie Forio; Andrée De Cock; Xiaolin Chen; Yalong Li; Philippe De Maeyer; Anming Bao; Peter Goethals,2026,10.1016/j.wace.2026.100943,Urban vegetation modulates compound hot-dry events across Chinese cities,Weather and Climate Extremes,0,China,Compound Hot-Dry Event,CHDE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,1 km monthly temperature and precipitation dataset for China; 1 km monthly potential evapotranspiration dataset for China; National Cryosphere Desert Data Center 1-km daily maximum temperature data,in situ; in situ; merged,whole country,China,country
+174,Subhadarsini et al. 2026,Suchismita Subhadarsini; D. Nagesh Kumar; Rao S. Govindaraju,2026,10.1016/j.jhydrol.2026.135404,EXtreFormer: a general deep learning framework for forecasting compound extreme events: experience with dry-hot extremes and vegetation response,Journal of Hydrology,0,India,Distance-Based Compound Severity Index,DIS-CSI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: soil moisture [empirical distribution]
+Heatwave: temperature [empirical distribution]","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",soil moisture; temperature,variables only,GLEAM v3; IMD gridded temperature,reanalysis; in situ,Godavari River Basin,India,region
+175,Tian et al. 2026,Peng Tian; Shenghao Wu; Yanyun Yan; Derong Xiao; Jialin Li; Yongchao Liu; Haitao Zhang; Chao Ying,2026,10.1016/j.wace.2026.100879,"Intensifying droughts, heatwaves, and compound drought–heatwave events and their spatiotemporal patterns in Africa (1979–2024)",Weather and Climate Extremes,3,China,Compound Drought-Heatwave,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,MSWX; ERA5–Drought,merged; reanalysis,Africa,not applicable,continent
+176,Varghese et al. 2026,Femin C. Varghese; Sakila Saminathan; Subhasis Mitra,2026,10.1016/j.jhydrol.2026.135050,"Global compound drought–hot events: insights from a 3D-event based framework, intercontinental synchronization, and the evolving influence of climatic drivers",Journal of Hydrology,5,India,Blended Dry and Hot Index,BDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; OR,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,CRU TS,in situ,global land,not applicable,global
+177,Veysi and Nouri 2026,Shadman Veysi; Milad Nouri,2026,10.1016/j.ejrh.2026.103370,Spatiotemporal dynamics of single and compound drought–heatwave extremes impacts on water productivity,Journal of Hydrology: Regional Studies,2,Iran,Compound Drought-Heatwave Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,ERA5-Land,reanalysis,whole country,Iran,country
+178,Wang et al. 2026,Suyan Y. Wang; Xin Li; Fan Wang; Dai Wang; Ying Huang; Haoyang Xu,2026,10.1007/s00704-025-05928-8,Variation characteristics in compound drought-heatwave events in Northwest China and the relationship with sea surface temperature,Theoretical and Applied Climatology,1,China,Compound Drought-Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,Northwest China,China,region
+179,Wei et al. 2026,Xikun Wei; Guojie Wang; Feihong Zhou; Shijie Li; Yifan hu; Rukhshinda Aftab; Jiao Lu; Chensi Zhou; Lili Si; Britta Schmalz; Tong Jiang,2026,10.1016/j.atmosres.2025.108618,Main and interaction effects of drivers on compound dry-hot events in the middle-lower Yangtze River Basin using explainable machine learning,Atmospheric Research,1,China,Standardized Compound Drought and Heat Index,SCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: SAPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,CN05.1,in situ,middle and lower reaches of the Yangtze River,China,region
+180,Xi et al. 2026,Hongqi Xi; Gengxi Zhang; Hongkai Wang,2026,10.3390/w18020276,Spatiotemporal Evolution of Compound Dry–Hot Events and Their Impacts on Vegetation Net Primary Productivity in the Yangtze River Basin,Water,3,China,Standardized Compound Dry-Hot Index,SCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,ERA5-Land,reanalysis,Yangtze River Basin,China,region
+181,Xu et al. 2026,Pengcheng Xu; Dong Wang; Yuankun Wang; Vijay P. Singh; Jianchun Qiu; Xiaolei Fu,2026,10.1016/j.atmosres.2026.108825,Drought as a risk amplifier: The intensifying regime of compound dry-hot events in China,Atmospheric Research,2,China,Compound Dry-Hot Event,CDH,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CN05.1; ERA5,in situ; reanalysis,whole country,China,country
+182,Yaldiz and Aksu 2026,Sait Genar Yaldiz; Hakan Aksu,2026,10.1007/s00477-026-03386-w,A novel severity categorization methodology for compound dry and hot events and its spatiotemporal analysis over the Mediterranean CORDEX domain,Stochastic Environmental Research and Risk Assessment,0,Türkiye,Compound Dry and Hot Events,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,ERA5-Land,reanalysis,land areas of the Mediterranean CORDEX domain,not applicable,multi-continent
+183,Yan et al. 2026,Chundie Yan; Yang Li; Quanliang Chen; Xin Zhou; Wei Wang; Xiao Li; Yun Zhu; Xinyue Cao; Guolu Gao,2026,10.1016/j.aosl.2026.100786,"The record-breaking compound heatwave and drought event in 2024 over the Sichuan basin, Southwest China",Atmospheric and Oceanic Science Letters,2,China,Compound Heatwave and Drought Event,CHDE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMA station observations,in situ,Sichuan Basin,China,region
+184,Yan et al. 2026,Sichao Yan; Huopo Chen; Natalia V. Gnatiuk,2026,10.1016/j.atmosres.2026.109020,The critical threshold of compound high-temperature and drought events for maize yield loss caused by anthropogenic influence over Northeast China,Atmospheric Research,0,China,Standardized Dry-and-Hot Index,SDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Ratio of values,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Empirical distribution
+Heatwave: Empirical distribution","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CN05.1; CMIP6,in situ; climate simulation,Northeast China,China,region
+185,Yang et al. 2026,Ruting Yang; Silong Zhang; Xiongpeng Tang; Chao Gao; Haibin Zhang; Xin Yin; Yanli Liu,2026,10.1002/joc.70491,Spatiotemporal Changes and Climate Driving Factors of Compound Precipitation‐Temperature Extreme Events Across Global Land Areas,International Journal of Climatology,0,China,Dry-Warm,DW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,month,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CRU TS4.09,in situ,global land,not applicable,global
+186,Yang et al. 2026,Xinghai Yang; Linguo Yuan; Miao Tang; Zhongshan Jiang,2026,10.1016/j.jhydrol.2026.135596,Insights into hydrological compound dry-hot features using GNSS/GRACE-derived terrestrial water storage and land surface temperature,Journal of Hydrology,0,China,Standardized Hydrological Compound Index,SHCI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: DSI (terrestrial water storage)
+Heatwave: STI (land surface temperature)","Drought: Z-score
+Heatwave: Z-score","Drought: None
+Heatwave: None",land surface temperature; terrestrial water storage,indices only,Nevada Geodetic Laboratory GNSS time series; GRACE Mascon RL06.3 (CSR); ERA5-Land,in situ; satellite; reanalysis,Amazon Basin,not stated,multi-country
+187,Yue et al. 2026,Zichen Yue; Wei Wang; Biyan Chen,2026,10.1016/j.ecolind.2026.115308,"Vegetation resilience to compound drought and heatwave events in China: Spatiotemporal patterns, drivers, and future risk",Ecological Indicators,1,China,Standardized Compound Drought and Heatwave Index,SCDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPEI (precipitation, PET)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,ERA5-Land,reanalysis,whole country,China,country
+188,Zhang et al. 2026,Yingjie Zhang; Zhihong Jiang; Wei Li,2026,10.1016/j.atmosres.2026.109021,Human influence on the summer compound hot and dry events over China: A comparison from the perspectives of frequency and severity,Atmospheric Research,0,China,Compound Hot and Dry Event,CHDE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: precipitation
+Heatwave: temperature","Drought: Percentile threshold
+Heatwave: Percentile threshold","Drought: Percentile
+Heatwave: Percentile",precipitation; temperature,variables only,CN05.1; CMIP6,in situ; climate simulation,whole country,China,country
+189,Zhang et al. 2026,Yuxuan Zhang; Jingxuan Sun; Liwen Chen; Can Peng; Yingna Sun; Guangxin Zhang,2026,10.1016/j.ecolind.2026.114633,Impacts of compound drought-heatwaves on the Ecohydrology of National Important Wetlands in Northeast China,Ecological Indicators,3,China,Compound Drought-Heatwave Event,CDHW,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPI (precipitation)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",precipitation; temperature,indices and variables,ERA5-Land,reanalysis,Northeast China,China,region
+190,Zhang et al. 2026,B. Zhang; X. Xiao; C.Z. Yang; X.J. Li,2026,10.15666/aeer/2403_59015922,"WARMING-AMPLIFIED SUMMER COMPOUND DROUGHT– HOT EVENTS AND LAGGED VEGETATION RESPONSES IN THE SICHUAN BASIN, CHINA, DURING 1981-2022",Applied Ecology and Environmental Research,0,China,Compound Drought–Hot Index,CDHI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,season,"Drought: SPI (precipitation)
+Heatwave: STI (temperature)","Drought: Fitted distribution
+Heatwave: Z-score","Drought: None
+Heatwave: None",precipitation; temperature,indices only,CN05.1,in situ,Sichuan Basin,China,region
+191,Zhao et al. 2026,Haiyan Zhao; Siyan Dong; Xinlei Zhang; Hao Wu; Zhenyu Han,2026,10.1002/joc.70515,Event‐Based Detection and Attribution‐Oriented Diagnosis of Compound Hot–Drought Extremes in a Typical Region of Central North China,International Journal of Climatology,0,China,Compound Hot and Drought Event,CHDE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: MCI (SPI (precipitation), SWAP (precipitation), precipitation, PET)
+Heatwave: temperature, temperature","Drought: Weighted sum
+Heatwave: Percentile threshold, Percentile threshold","Drought: Fixed
+Heatwave: Percentile, Percentile",PET; precipitation; temperature,indices and variables,Shanxi Provincial Meteorological Information Center station observations,in situ,Shanxi,China,region
+192,Zhao et al. 2026,Xiaomeng Zhao; Guofu Wang; Jinghong Wang; Delong Zhang; Tanlong Dai; Mei Mei; Feng Jiang,2026,10.1007/s11707-025-1179-5,"Spatio-temporal distributions of compound drought and heat events (CDHEs) with different risk levels in Shaanxi Province, China",Frontiers of Earth Science,0,China,Compound Drought and Heat Events,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: MCI (SPI (precipitation), SWAP (precipitation), precipitation, PET)
+Heatwave: temperature","Drought: Weighted sum
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,96 meteorological stations (Shaanxi Province); National Climate Center MCI dataset,in situ; in situ,Shaanxi,China,region
+193,Zheng et al. 2026,Xiyue Zheng; Yu Chen; Changtong Liu; Virgílio A. Bento; Xiaoping Wu; Rongrong Zhang; Junyu Qi; Qianfeng Wang,2026,10.3390/w18080943,Comprehensive Analysis of Spatial–Temporal Patterns and Trends of Compound Drought and High Temperature Events from 1982 to 2023 Across China,Water,2,China,Compound Drought and High Temperature Event,CDHT,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,China Meteorological Forcing Dataset (CMFD),merged,whole country,China,country
+194,Zhu et al. 2026,Yali Zhu; Xianghui Kong; Yang Liu; Huopo Chen; Jianqi Sun; Xiao Tang,2026,10.1016/j.ejrh.2026.103680,Compound dry and hot events in subregions of mainland China and the evolving dynamics from synoptic to sub-seasonal perspective,Journal of Hydrology: Regional Studies,0,China,Compound Dry and Hot Event,CDHE,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,daily SPEI dataset; CN05.1,in situ; in situ,whole country,China,country
+195,Zou et al. 2026,Yi Zou; Ruiyuan Pan; Shaowei Ning; Xiangyu Li; Yuliang Zhou; Xiaoyan Xu; Zihao Zheng; Le Chen; Kaixuan Zhang; Lichang Xu,2026,10.1016/j.agwat.2026.110796,Linking agricultural drought to compound hot–dry risk: A process-based compound index for crop and water management in the North China Plain,Agricultural Water Management,0,China,Compound Hot–Dry Index,CHDI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,month,"Drought: SPEI (precipitation, PET), SSI (soil moisture)
+Heatwave: STI (temperature)","Drought: Fitted distribution, Fitted distribution
+Heatwave: Z-score","Drought: None, None
+Heatwave: None",PET; precipitation; soil moisture; temperature,indices only,CHM_Drought; GLEAM4; ChinaMet,in situ; reanalysis; merged,North China Plain,China,region
+196,Zou et al. 2026,Yifan Zou; Xiaomeng Song; Xiaojun Wang; Jianyun Zhang,2026,10.1016/j.ejrh.2026.103648,Spatio-temporal patterns and driving factors of the compound drought and heatwave events across the Yellow River Basin,Journal of Hydrology: Regional Studies,0,China,Compound Drought and Heatwave Events,CDHE; CDHMI,Drought (MH0401); Heatwave (MH0501),concurrent,Threshold exceedance,day,"Drought: SPEI (precipitation, PET)
+Heatwave: temperature","Drought: Fitted distribution
+Heatwave: Percentile threshold","Drought: Fixed
+Heatwave: Percentile",PET; precipitation; temperature,indices and variables,CMA station observations; CMIP6,in situ; climate simulation,Yellow River Basin,China,region
+197,Gong et al. 2027,Lei Gong; Yi Li; Ben Niu; Maokai Song; Shie-Yui Liong; Darrell Tang,2027,10.1016/j.atmosres.2026.109332,Multi-stage compound drought–heatwave stress elevates cotton yield-loss risk across contrasting climate regimes of the China-Pakistan economic corridor,Atmospheric Research,0,China,Non-Stationary Standardized Compound Event Index,NSCEI,Drought (MH0401); Heatwave (MH0501),concurrent,Joint probability; AND,day,"Drought: NSPEI (precipitation, PET)
+Heatwave: NSTI (temperature)","Drought: Fitted distribution
+Heatwave: Fitted distribution","Drought: None
+Heatwave: None",PET; precipitation; temperature,indices only,CMA station observations; NASA POWER,in situ; merged,China-Pakistan Economic Corridor,China; Pakistan,multi-country

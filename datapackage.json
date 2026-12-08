@@ -1,0 +1,3871 @@
+{
+ "name": "compound-hazard-indices",
+ "title": "Database of compound meteorological and hydrological hazard indices",
+ "version": "1.0.0",
+ "created": "2026-12-08T00:00:00Z",
+ "id": "https://doi.org/10.5281/zenodo.23951415",
+ "homepage": "https://laineylouiseward.github.io/compound-hazard-index-database/",
+ "contributors": [
+  {
+   "title": "Lainey Ward",
+   "role": "author",
+   "path": "https://orcid.org/0009-0001-2856-8170"
+  },
+  {
+   "title": "Conor Sweeney",
+   "role": "author",
+   "path": "https://orcid.org/0000-0001-7002-2641"
+  },
+  {
+   "title": "Christopher J. White",
+   "role": "author",
+   "path": "https://orcid.org/0000-0003-1791-4784"
+  },
+  {
+   "title": "Robert J. H. Dunn",
+   "role": "author",
+   "path": "https://orcid.org/0000-0003-2469-5989"
+  },
+  {
+   "title": "Fiachra O'Loughlin",
+   "role": "author",
+   "path": "https://orcid.org/0000-0002-9435-8278"
+  }
+ ],
+ "keywords": [
+  "compound events",
+  "compound extremes",
+  "multi-hazard",
+  "climate extremes",
+  "climate indices",
+  "drought",
+  "heatwave",
+  "flood",
+  "copula"
+ ],
+ "description": "One CSV per workbook tab. The rules every cell must meet: each column's type, its allowed values, a pattern where one applies, no empty cell in the index tabs, the row key and the Datasets tab's link to it. 'x-lists' holds each fixed list once; a field names its list in 'x-list', and a field with 'x-separator' holds several values from it. 'x-codes' are the only stand-ins for a value: 'none' (the article gives none), 'not stated' (the article does not say), 'not applicable' (the column does not apply). 'x-variants' lists, for a family that has them, the variants that may follow it in the same cell after '; '.",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "title": "Creative Commons Attribution 4.0 International",
+   "path": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
+ "x-lists": {
+  "country": [
+   "Afghanistan",
+   "Albania",
+   "Algeria",
+   "American Samoa",
+   "Andorra",
+   "Angola",
+   "Anguilla",
+   "Antarctica",
+   "Antigua and Barb.",
+   "Argentina",
+   "Armenia",
+   "Aruba",
+   "Ashmore and Cartier Is.",
+   "Australia",
+   "Austria",
+   "Azerbaijan",
+   "Bahamas",
+   "Bahrain",
+   "Bangladesh",
+   "Barbados",
+   "Belarus",
+   "Belgium",
+   "Belize",
+   "Benin",
+   "Bermuda",
+   "Bhutan",
+   "Bolivia",
+   "Bosnia and Herz.",
+   "Botswana",
+   "Br. Indian Ocean Ter.",
+   "Brazil",
+   "British Virgin Is.",
+   "Brunei",
+   "Bulgaria",
+   "Burkina Faso",
+   "Burundi",
+   "Cabo Verde",
+   "Cambodia",
+   "Cameroon",
+   "Canada",
+   "Cayman Is.",
+   "Central African Rep.",
+   "Chad",
+   "Chile",
+   "China",
+   "Colombia",
+   "Comoros",
+   "Congo",
+   "Cook Is.",
+   "Costa Rica",
+   "Croatia",
+   "Cuba",
+   "Curaçao",
+   "Cyprus",
+   "Czechia",
+   "Côte d'Ivoire",
+   "Dem. Rep. Congo",
+   "Denmark",
+   "Djibouti",
+   "Dominica",
+   "Dominican Rep.",
+   "Ecuador",
+   "Egypt",
+   "El Salvador",
+   "Eq. Guinea",
+   "Eritrea",
+   "Estonia",
+   "Ethiopia",
+   "Faeroe Is.",
+   "Falkland Is.",
+   "Fiji",
+   "Finland",
+   "Fr. Polynesia",
+   "Fr. S. Antarctic Lands",
+   "France",
+   "Gabon",
+   "Gambia",
+   "Georgia",
+   "Germany",
+   "Ghana",
+   "Greece",
+   "Greenland",
+   "Grenada",
+   "Guam",
+   "Guatemala",
+   "Guernsey",
+   "Guinea",
+   "Guinea-Bissau",
+   "Guyana",
+   "Haiti",
+   "Heard I. and McDonald Is.",
+   "Honduras",
+   "Hong Kong",
+   "Hungary",
+   "Iceland",
+   "India",
+   "Indian Ocean Ter.",
+   "Indonesia",
+   "Iran",
+   "Iraq",
+   "Ireland",
+   "Isle of Man",
+   "Israel",
+   "Italy",
+   "Jamaica",
+   "Japan",
+   "Jersey",
+   "Jordan",
+   "Kazakhstan",
+   "Kenya",
+   "Kiribati",
+   "Kosovo",
+   "Kuwait",
+   "Kyrgyzstan",
+   "Laos",
+   "Latvia",
+   "Lebanon",
+   "Lesotho",
+   "Liberia",
+   "Libya",
+   "Liechtenstein",
+   "Lithuania",
+   "Luxembourg",
+   "Macao",
+   "Madagascar",
+   "Malawi",
+   "Malaysia",
+   "Maldives",
+   "Mali",
+   "Malta",
+   "Marshall Is.",
+   "Mauritania",
+   "Mauritius",
+   "Mexico",
+   "Micronesia",
+   "Moldova",
+   "Monaco",
+   "Mongolia",
+   "Montenegro",
+   "Montserrat",
+   "Morocco",
+   "Mozambique",
+   "Myanmar",
+   "N. Cyprus",
+   "N. Mariana Is.",
+   "Namibia",
+   "Nauru",
+   "Nepal",
+   "Netherlands",
+   "New Caledonia",
+   "New Zealand",
+   "Nicaragua",
+   "Niger",
+   "Nigeria",
+   "Niue",
+   "Norfolk Island",
+   "North Korea",
+   "North Macedonia",
+   "Norway",
+   "Oman",
+   "Pakistan",
+   "Palau",
+   "Palestine",
+   "Panama",
+   "Papua New Guinea",
+   "Paraguay",
+   "Peru",
+   "Philippines",
+   "Pitcairn Is.",
+   "Poland",
+   "Portugal",
+   "Puerto Rico",
+   "Qatar",
+   "Romania",
+   "Russia",
+   "Rwanda",
+   "S. Geo. and the Is.",
+   "S. Sudan",
+   "Saint Helena",
+   "Saint Lucia",
+   "Samoa",
+   "San Marino",
+   "Saudi Arabia",
+   "Senegal",
+   "Serbia",
+   "Seychelles",
+   "Siachen Glacier",
+   "Sierra Leone",
+   "Singapore",
+   "Sint Maarten",
+   "Slovakia",
+   "Slovenia",
+   "Solomon Is.",
+   "Somalia",
+   "Somaliland",
+   "South Africa",
+   "South Korea",
+   "Spain",
+   "Sri Lanka",
+   "St-Barthélemy",
+   "St-Martin",
+   "St. Kitts and Nevis",
+   "St. Pierre and Miquelon",
+   "St. Vin. and Gren.",
+   "Sudan",
+   "Suriname",
+   "Sweden",
+   "Switzerland",
+   "Syria",
+   "São Tomé and Principe",
+   "Taiwan",
+   "Tajikistan",
+   "Tanzania",
+   "Thailand",
+   "Timor-Leste",
+   "Togo",
+   "Tonga",
+   "Trinidad and Tobago",
+   "Tunisia",
+   "Turkmenistan",
+   "Turks and Caicos Is.",
+   "Tuvalu",
+   "Türkiye",
+   "U.S. Virgin Is.",
+   "Uganda",
+   "Ukraine",
+   "United Arab Emirates",
+   "United Kingdom",
+   "United States",
+   "Uruguay",
+   "Uzbekistan",
+   "Vanuatu",
+   "Vatican",
+   "Venezuela",
+   "Vietnam",
+   "W. Sahara",
+   "Wallis and Futuna Is.",
+   "Yemen",
+   "Zambia",
+   "Zimbabwe",
+   "eSwatini",
+   "Åland"
+  ],
+  "hazard": [
+   "Downburst (MH0101)",
+   "Lightning (Electrical Storm) (MH0102)",
+   "Thunderstorm (MH0103)",
+   "Dust storm or Sandstorm (MH0201)",
+   "Fog (MH0202)",
+   "Haze (MH0203)",
+   "Sand haze (Dust haze) (MH0204)",
+   "Smoke (MH0205)",
+   "Wind (MH0301)",
+   "Derecho (MH0302)",
+   "Gale (Strong Gale) (MH0303)",
+   "Squall (MH0304)",
+   "Tornado (MH0305)",
+   "Depression or Cyclone (Low Pressure Area) (MH0306)",
+   "Extra-tropical Cyclone (MH0307)",
+   "Subtropical Cyclone (MH0308)",
+   "Tropical Cyclone (MH0309)",
+   "Drought (MH0401)",
+   "Rain (MH0402)",
+   "Blizzard (MH0403)",
+   "Hail (MH0404)",
+   "Snow (MH0405)",
+   "Snow Storm (MH0406)",
+   "Heatwave (MH0501)",
+   "Cold Wave (MH0502)",
+   "Dzud (MH0503)",
+   "Freeze (MH0504)",
+   "Frost (Hoar Frost) (MH0505)",
+   "Freezing Rain (Ice storm) (MH0506)",
+   "Glaze (MH0507)",
+   "Ground Frost (MH0508)",
+   "Icing (Including Ice) (MH0509)",
+   "Thaw (MH0510)",
+   "Flooding (MH0600)",
+   "Coastal Flooding (MH0601)",
+   "Estuarine (Coastal) Flooding (MH0602)",
+   "Flash Flooding (MH0603)",
+   "Fluvial (Riverine) Flooding (MH0604)",
+   "Groundwater Flooding (MH0605)",
+   "Surface Water Flooding (MH0606)",
+   "Glacial Lake Outburst Flooding (MH0607)",
+   "Ice-Jam Flooding Including Debris (MH0608)",
+   "Ponding (Drainage) Flooding (MH0609)",
+   "Snowmelt Flooding (MH0610)",
+   "Rogue Wave (MH0701)",
+   "Seiche (MH0702)",
+   "Storm Surge (MH0703)",
+   "Storm Tides (MH0704)",
+   "Tsunami (MH0705)",
+   "Sea Ice (Icebergs) (MH0706)",
+   "Ice Flow (MH0707)",
+   "Marine Heatwave (MH0708)",
+   "Avalanche (MH0801)"
+  ],
+  "timing": [
+   "concurrent",
+   "sequential, either order",
+   "sequential, one order"
+  ],
+  "compound_family": [
+   "Threshold exceedance",
+   "Difference between periods",
+   "Joint probability",
+   "Ratio of values",
+   "Product of values",
+   "Sum of values",
+   "Sum of area shares",
+   "Sum of hazard occurrences",
+   "unclassified"
+  ],
+  "time_step": [
+   "day",
+   "dekad",
+   "month",
+   "pentad",
+   "season",
+   "sub-daily",
+   "year"
+  ],
+  "input_type": [
+   "indices and variables",
+   "indices only",
+   "variables only"
+  ],
+  "data_kind": [
+   "climate simulation",
+   "forecast",
+   "in situ",
+   "merged",
+   "reanalysis",
+   "satellite"
+  ],
+  "variables": [
+   "circulation weather type",
+   "evapotranspiration",
+   "geopotential height",
+   "humidity",
+   "lake water level",
+   "land surface temperature",
+   "thunderstorm occurrence",
+   "NAO index",
+   "NDVI",
+   "particulate matter",
+   "PET",
+   "precipitation",
+   "river water level",
+   "runoff",
+   "sea level",
+   "sea surface temperature",
+   "snow",
+   "soil moisture",
+   "soil temperature",
+   "streamflow",
+   "temperature",
+   "terrestrial water storage",
+   "vapour pressure deficit",
+   "wet-bulb temperature",
+   "wind speed"
+  ],
+  "spatial_extent": [
+   "continent",
+   "country",
+   "global",
+   "multi-continent",
+   "multi-country",
+   "region",
+   "station"
+  ],
+  "hazard_quantification": [
+   "Percentile threshold",
+   "Fitted distribution",
+   "Z-score",
+   "Empirical distribution",
+   "Fixed threshold",
+   "Weighted sum",
+   "Fixed and percentile thresholds",
+   "Anomaly"
+  ],
+  "threshold_type": [
+   "Fixed",
+   "Percentile",
+   "Fixed and percentile",
+   "None"
+  ]
+ },
+ "x-variants": {
+  "compound_family": {
+   "Joint probability": [
+    "AND",
+    "OR"
+   ]
+  }
+ },
+ "resources": [
+  {
+   "name": "drought-with-rain-or-flooding",
+   "title": "Drought with rain or flooding",
+   "path": "csv/drought-with-rain-or-flooding.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "row",
+      "title": "Row",
+      "description": "The row's number in its tab, from 1, in order of publication year, first author and DOI; an article with several indices has several rows, numbered in turn.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[1-9][0-9]*[a-z]?"
+      }
+     },
+     {
+      "name": "citation",
+      "title": "Article",
+      "description": "Surname YEAR, Surname and Surname YEAR, or Surname et al. YEAR; the surname as the article prints it, never in capitals; no letter after the year.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*( and [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*| et al\\.)? [12][0-9]{3}"
+      }
+     },
+     {
+      "name": "authors",
+      "title": "Authors",
+      "description": "Every author in Scopus's order, separated by '; ', each as given name and surname as Scopus writes them; Crossref's list where Scopus does not hold the article.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]*([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]+)*[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?"
+      }
+     },
+     {
+      "name": "year",
+      "title": "Year",
+      "description": "The year of the issue Crossref gives for the article (published-print), or its first publication year (issued) for an article in no issue: the year its own citation line gives.",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "doi",
+      "title": "DOI",
+      "description": "The DOI as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "10\\.[0-9]{4,9}/[^ ]+"
+      }
+     },
+     {
+      "name": "title",
+      "title": "Title",
+      "description": "The title as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "journal",
+      "title": "Journal",
+      "description": "The journal as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "openalex_citations",
+      "title": "Citations",
+      "description": "Times cited in OpenAlex, every row retrieved the same day.",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lead_country",
+      "title": "Lead affiliation country",
+      "description": "The country of the first author's first listed affiliation, by Natural Earth's name.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "American Samoa",
+        "Andorra",
+        "Angola",
+        "Anguilla",
+        "Antarctica",
+        "Antigua and Barb.",
+        "Argentina",
+        "Armenia",
+        "Aruba",
+        "Ashmore and Cartier Is.",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bahrain",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bermuda",
+        "Bhutan",
+        "Bolivia",
+        "Bosnia and Herz.",
+        "Botswana",
+        "Br. Indian Ocean Ter.",
+        "Brazil",
+        "British Virgin Is.",
+        "Brunei",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cambodia",
+        "Cameroon",
+        "Canada",
+        "Cayman Is.",
+        "Central African Rep.",
+        "Chad",
+        "Chile",
+        "China",
+        "Colombia",
+        "Comoros",
+        "Congo",
+        "Cook Is.",
+        "Costa Rica",
+        "Croatia",
+        "Cuba",
+        "Curaçao",
+        "Cyprus",
+        "Czechia",
+        "Côte d'Ivoire",
+        "Dem. Rep. Congo",
+        "Denmark",
+        "Djibouti",
+        "Dominica",
+        "Dominican Rep.",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Eq. Guinea",
+        "Eritrea",
+        "Estonia",
+        "Ethiopia",
+        "Faeroe Is.",
+        "Falkland Is.",
+        "Fiji",
+        "Finland",
+        "Fr. Polynesia",
+        "Fr. S. Antarctic Lands",
+        "France",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Greenland",
+        "Grenada",
+        "Guam",
+        "Guatemala",
+        "Guernsey",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "Haiti",
+        "Heard I. and McDonald Is.",
+        "Honduras",
+        "Hong Kong",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indian Ocean Ter.",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Isle of Man",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Jersey",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kiribati",
+        "Kosovo",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Macao",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Malta",
+        "Marshall Is.",
+        "Mauritania",
+        "Mauritius",
+        "Mexico",
+        "Micronesia",
+        "Moldova",
+        "Monaco",
+        "Mongolia",
+        "Montenegro",
+        "Montserrat",
+        "Morocco",
+        "Mozambique",
+        "Myanmar",
+        "N. Cyprus",
+        "N. Mariana Is.",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "Netherlands",
+        "New Caledonia",
+        "New Zealand",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "Niue",
+        "Norfolk Island",
+        "North Korea",
+        "North Macedonia",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palau",
+        "Palestine",
+        "Panama",
+        "Papua New Guinea",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Pitcairn Is.",
+        "Poland",
+        "Portugal",
+        "Puerto Rico",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "S. Geo. and the Is.",
+        "S. Sudan",
+        "Saint Helena",
+        "Saint Lucia",
+        "Samoa",
+        "San Marino",
+        "Saudi Arabia",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Siachen Glacier",
+        "Sierra Leone",
+        "Singapore",
+        "Sint Maarten",
+        "Slovakia",
+        "Slovenia",
+        "Solomon Is.",
+        "Somalia",
+        "Somaliland",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Sri Lanka",
+        "St-Barthélemy",
+        "St-Martin",
+        "St. Kitts and Nevis",
+        "St. Pierre and Miquelon",
+        "St. Vin. and Gren.",
+        "Sudan",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "São Tomé and Principe",
+        "Taiwan",
+        "Tajikistan",
+        "Tanzania",
+        "Thailand",
+        "Timor-Leste",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkmenistan",
+        "Turks and Caicos Is.",
+        "Tuvalu",
+        "Türkiye",
+        "U.S. Virgin Is.",
+        "Uganda",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States",
+        "Uruguay",
+        "Uzbekistan",
+        "Vanuatu",
+        "Vatican",
+        "Venezuela",
+        "Vietnam",
+        "W. Sahara",
+        "Wallis and Futuna Is.",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe",
+        "eSwatini",
+        "Åland"
+       ]
+      },
+      "x-list": "country"
+     },
+     {
+      "name": "index_name",
+      "title": "Index name",
+      "description": "The index's name where the article defines it, word for word, in title case, without the abbreviation; 'none' when the article names neither the index nor the event it identifies.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "index_abbrev",
+      "title": "Abbreviation",
+      "description": "The article's short name for this row's quantity, as printed; several separated by '; '; a subscript written after '_'; 'none' when the article gives none.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^/,;]+(; [^/,;]+)*"
+      }
+     },
+     {
+      "name": "hazards",
+      "title": "Hazards",
+      "description": "The UNDRR-ISC Hazard Information Profiles the index describes, name and code.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\))(;\\ (Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\)))*"
+      },
+      "x-list": "hazard",
+      "x-separator": "; "
+     },
+     {
+      "name": "timing",
+      "title": "Hazard timing",
+      "description": "When the index's hazards occur relative to each other, judged at the step where the index joins them; concurrent means on the same time step of the index.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "concurrent",
+        "sequential, either order",
+        "sequential, one order"
+       ]
+      },
+      "x-list": "timing"
+     },
+     {
+      "name": "compound_family",
+      "title": "Taxonomy family",
+      "description": "One of the eight families, by how the index combines its hazards. Joint probability is followed by its variant after '; ': AND or OR.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Threshold exceedance",
+        "Difference between periods",
+        "Joint probability; AND",
+        "Joint probability; OR",
+        "Ratio of values",
+        "Product of values",
+        "Sum of values",
+        "Sum of area shares",
+        "Sum of hazard occurrences",
+        "unclassified"
+       ]
+      },
+      "x-list": "compound_family"
+     },
+     {
+      "name": "time_step",
+      "title": "Time step",
+      "description": "How often the index is computed; where parts are judged at different steps, the step at which they are joined. An index the study gives at two time steps lists both, shortest first.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(day|dekad|month|pentad|season|sub\\-daily|year)(;\\ (day|dekad|month|pentad|season|sub\\-daily|year))*"
+      },
+      "x-list": "time_step",
+      "x-separator": "; "
+     },
+     {
+      "name": "inputs",
+      "title": "Inputs",
+      "description": "What the index is built from, down to the variables, one line per hazard: 'Hazard: NAME (variables), ...', the hazards named as in hazards and joined by ' and ' when one input describes several; Extra input for an input that describes no listed hazard; index names as in the Input indices tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "hazard_quantification",
+      "title": "Hazard quantification",
+      "description": "How each hazard indicator is calculated or tested against a threshold before the hazards are combined: the lines of inputs, with one value per input, from the hazard_quantification list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "hazard_quantification",
+      "x-sides": true
+     },
+     {
+      "name": "threshold_type",
+      "title": "Threshold type",
+      "description": "What each hazard indicator is tested against to identify the hazard: the lines of inputs, with one value per input, from the threshold_type list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "threshold_type",
+      "x-sides": true
+     },
+     {
+      "name": "variables",
+      "title": "Variables",
+      "description": "The variables the index is calculated from, as inputs lists them but without the hazard indicators built from them; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed)(;\\ (circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed))*"
+      },
+      "x-list": "variables",
+      "x-separator": "; "
+     },
+     {
+      "name": "input_type",
+      "title": "Input type",
+      "description": "The kind of inputs the index is built on directly; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "indices and variables",
+        "indices only",
+        "variables only"
+       ]
+      },
+      "x-list": "input_type"
+     },
+     {
+      "name": "datasets_used",
+      "title": "Datasets",
+      "description": "The names of the datasets the index was computed from; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "data_kind",
+      "title": "Data kind",
+      "description": "The kind of data of each dataset in Datasets, in the same order; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite)(;\\ (climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite))*"
+      },
+      "x-list": "data_kind",
+      "x-separator": "; "
+     },
+     {
+      "name": "study_region",
+      "title": "Study region",
+      "description": "Where the index was applied, as the article names it; a larger area the article names may follow after a comma; 'whole country' and 'global land' are the two fixed forms.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "study_country",
+      "title": "Study country",
+      "description": "The countries of the study region, by Natural Earth's name; 'not applicable' for a continental, multi-continent or global study; 'not stated' where the article names a region but no countries.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "not\\ applicable|not\\ stated|(Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland)(;\\ (Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland))*"
+      },
+      "x-list": "country",
+      "x-codes": [
+       "not applicable",
+       "not stated"
+      ],
+      "x-separator": "; "
+     },
+     {
+      "name": "spatial_extent",
+      "title": "Spatial extent",
+      "description": "How much of the world the study area covers.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "continent",
+        "country",
+        "global",
+        "multi-continent",
+        "multi-country",
+        "region",
+        "station"
+       ]
+      },
+      "x-list": "spatial_extent"
+     }
+    ],
+    "primaryKey": [
+     "row"
+    ]
+   }
+  },
+  {
+   "name": "drought-with-heatwave",
+   "title": "Drought with heatwave",
+   "path": "csv/drought-with-heatwave.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "row",
+      "title": "Row",
+      "description": "The row's number in its tab, from 1, in order of publication year, first author and DOI; an article with several indices has several rows, numbered in turn.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[1-9][0-9]*[a-z]?"
+      }
+     },
+     {
+      "name": "citation",
+      "title": "Article",
+      "description": "Surname YEAR, Surname and Surname YEAR, or Surname et al. YEAR; the surname as the article prints it, never in capitals; no letter after the year.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*( and [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*| et al\\.)? [12][0-9]{3}"
+      }
+     },
+     {
+      "name": "authors",
+      "title": "Authors",
+      "description": "Every author in Scopus's order, separated by '; ', each as given name and surname as Scopus writes them; Crossref's list where Scopus does not hold the article.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]*([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]+)*[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?"
+      }
+     },
+     {
+      "name": "year",
+      "title": "Year",
+      "description": "The year of the issue Crossref gives for the article (published-print), or its first publication year (issued) for an article in no issue: the year its own citation line gives.",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "doi",
+      "title": "DOI",
+      "description": "The DOI as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "10\\.[0-9]{4,9}/[^ ]+"
+      }
+     },
+     {
+      "name": "title",
+      "title": "Title",
+      "description": "The title as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "journal",
+      "title": "Journal",
+      "description": "The journal as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "openalex_citations",
+      "title": "Citations",
+      "description": "Times cited in OpenAlex, every row retrieved the same day.",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lead_country",
+      "title": "Lead affiliation country",
+      "description": "The country of the first author's first listed affiliation, by Natural Earth's name.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "American Samoa",
+        "Andorra",
+        "Angola",
+        "Anguilla",
+        "Antarctica",
+        "Antigua and Barb.",
+        "Argentina",
+        "Armenia",
+        "Aruba",
+        "Ashmore and Cartier Is.",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bahrain",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bermuda",
+        "Bhutan",
+        "Bolivia",
+        "Bosnia and Herz.",
+        "Botswana",
+        "Br. Indian Ocean Ter.",
+        "Brazil",
+        "British Virgin Is.",
+        "Brunei",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cambodia",
+        "Cameroon",
+        "Canada",
+        "Cayman Is.",
+        "Central African Rep.",
+        "Chad",
+        "Chile",
+        "China",
+        "Colombia",
+        "Comoros",
+        "Congo",
+        "Cook Is.",
+        "Costa Rica",
+        "Croatia",
+        "Cuba",
+        "Curaçao",
+        "Cyprus",
+        "Czechia",
+        "Côte d'Ivoire",
+        "Dem. Rep. Congo",
+        "Denmark",
+        "Djibouti",
+        "Dominica",
+        "Dominican Rep.",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Eq. Guinea",
+        "Eritrea",
+        "Estonia",
+        "Ethiopia",
+        "Faeroe Is.",
+        "Falkland Is.",
+        "Fiji",
+        "Finland",
+        "Fr. Polynesia",
+        "Fr. S. Antarctic Lands",
+        "France",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Greenland",
+        "Grenada",
+        "Guam",
+        "Guatemala",
+        "Guernsey",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "Haiti",
+        "Heard I. and McDonald Is.",
+        "Honduras",
+        "Hong Kong",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indian Ocean Ter.",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Isle of Man",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Jersey",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kiribati",
+        "Kosovo",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Macao",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Malta",
+        "Marshall Is.",
+        "Mauritania",
+        "Mauritius",
+        "Mexico",
+        "Micronesia",
+        "Moldova",
+        "Monaco",
+        "Mongolia",
+        "Montenegro",
+        "Montserrat",
+        "Morocco",
+        "Mozambique",
+        "Myanmar",
+        "N. Cyprus",
+        "N. Mariana Is.",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "Netherlands",
+        "New Caledonia",
+        "New Zealand",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "Niue",
+        "Norfolk Island",
+        "North Korea",
+        "North Macedonia",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palau",
+        "Palestine",
+        "Panama",
+        "Papua New Guinea",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Pitcairn Is.",
+        "Poland",
+        "Portugal",
+        "Puerto Rico",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "S. Geo. and the Is.",
+        "S. Sudan",
+        "Saint Helena",
+        "Saint Lucia",
+        "Samoa",
+        "San Marino",
+        "Saudi Arabia",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Siachen Glacier",
+        "Sierra Leone",
+        "Singapore",
+        "Sint Maarten",
+        "Slovakia",
+        "Slovenia",
+        "Solomon Is.",
+        "Somalia",
+        "Somaliland",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Sri Lanka",
+        "St-Barthélemy",
+        "St-Martin",
+        "St. Kitts and Nevis",
+        "St. Pierre and Miquelon",
+        "St. Vin. and Gren.",
+        "Sudan",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "São Tomé and Principe",
+        "Taiwan",
+        "Tajikistan",
+        "Tanzania",
+        "Thailand",
+        "Timor-Leste",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkmenistan",
+        "Turks and Caicos Is.",
+        "Tuvalu",
+        "Türkiye",
+        "U.S. Virgin Is.",
+        "Uganda",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States",
+        "Uruguay",
+        "Uzbekistan",
+        "Vanuatu",
+        "Vatican",
+        "Venezuela",
+        "Vietnam",
+        "W. Sahara",
+        "Wallis and Futuna Is.",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe",
+        "eSwatini",
+        "Åland"
+       ]
+      },
+      "x-list": "country"
+     },
+     {
+      "name": "index_name",
+      "title": "Index name",
+      "description": "The index's name where the article defines it, word for word, in title case, without the abbreviation; 'none' when the article names neither the index nor the event it identifies.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "index_abbrev",
+      "title": "Abbreviation",
+      "description": "The article's short name for this row's quantity, as printed; several separated by '; '; a subscript written after '_'; 'none' when the article gives none.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^/,;]+(; [^/,;]+)*"
+      }
+     },
+     {
+      "name": "hazards",
+      "title": "Hazards",
+      "description": "The UNDRR-ISC Hazard Information Profiles the index describes, name and code.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\))(;\\ (Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\)))*"
+      },
+      "x-list": "hazard",
+      "x-separator": "; "
+     },
+     {
+      "name": "timing",
+      "title": "Hazard timing",
+      "description": "When the index's hazards occur relative to each other, judged at the step where the index joins them; concurrent means on the same time step of the index.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "concurrent",
+        "sequential, either order",
+        "sequential, one order"
+       ]
+      },
+      "x-list": "timing"
+     },
+     {
+      "name": "compound_family",
+      "title": "Taxonomy family",
+      "description": "One of the eight families, by how the index combines its hazards. Joint probability is followed by its variant after '; ': AND or OR.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Threshold exceedance",
+        "Difference between periods",
+        "Joint probability; AND",
+        "Joint probability; OR",
+        "Ratio of values",
+        "Product of values",
+        "Sum of values",
+        "Sum of area shares",
+        "Sum of hazard occurrences",
+        "unclassified"
+       ]
+      },
+      "x-list": "compound_family"
+     },
+     {
+      "name": "time_step",
+      "title": "Time step",
+      "description": "How often the index is computed; where parts are judged at different steps, the step at which they are joined. An index the study gives at two time steps lists both, shortest first.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(day|dekad|month|pentad|season|sub\\-daily|year)(;\\ (day|dekad|month|pentad|season|sub\\-daily|year))*"
+      },
+      "x-list": "time_step",
+      "x-separator": "; "
+     },
+     {
+      "name": "inputs",
+      "title": "Inputs",
+      "description": "What the index is built from, down to the variables, one line per hazard: 'Hazard: NAME (variables), ...', the hazards named as in hazards and joined by ' and ' when one input describes several; Extra input for an input that describes no listed hazard; index names as in the Input indices tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "hazard_quantification",
+      "title": "Hazard quantification",
+      "description": "How each hazard indicator is calculated or tested against a threshold before the hazards are combined: the lines of inputs, with one value per input, from the hazard_quantification list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "hazard_quantification",
+      "x-sides": true
+     },
+     {
+      "name": "threshold_type",
+      "title": "Threshold type",
+      "description": "What each hazard indicator is tested against to identify the hazard: the lines of inputs, with one value per input, from the threshold_type list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "threshold_type",
+      "x-sides": true
+     },
+     {
+      "name": "variables",
+      "title": "Variables",
+      "description": "The variables the index is calculated from, as inputs lists them but without the hazard indicators built from them; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed)(;\\ (circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed))*"
+      },
+      "x-list": "variables",
+      "x-separator": "; "
+     },
+     {
+      "name": "input_type",
+      "title": "Input type",
+      "description": "The kind of inputs the index is built on directly; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "indices and variables",
+        "indices only",
+        "variables only"
+       ]
+      },
+      "x-list": "input_type"
+     },
+     {
+      "name": "datasets_used",
+      "title": "Datasets",
+      "description": "The names of the datasets the index was computed from; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "data_kind",
+      "title": "Data kind",
+      "description": "The kind of data of each dataset in Datasets, in the same order; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite)(;\\ (climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite))*"
+      },
+      "x-list": "data_kind",
+      "x-separator": "; "
+     },
+     {
+      "name": "study_region",
+      "title": "Study region",
+      "description": "Where the index was applied, as the article names it; a larger area the article names may follow after a comma; 'whole country' and 'global land' are the two fixed forms.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "study_country",
+      "title": "Study country",
+      "description": "The countries of the study region, by Natural Earth's name; 'not applicable' for a continental, multi-continent or global study; 'not stated' where the article names a region but no countries.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "not\\ applicable|not\\ stated|(Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland)(;\\ (Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland))*"
+      },
+      "x-list": "country",
+      "x-codes": [
+       "not applicable",
+       "not stated"
+      ],
+      "x-separator": "; "
+     },
+     {
+      "name": "spatial_extent",
+      "title": "Spatial extent",
+      "description": "How much of the world the study area covers.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "continent",
+        "country",
+        "global",
+        "multi-continent",
+        "multi-country",
+        "region",
+        "station"
+       ]
+      },
+      "x-list": "spatial_extent"
+     }
+    ],
+    "primaryKey": [
+     "row"
+    ]
+   }
+  },
+  {
+   "name": "drought-with-cold-wave",
+   "title": "Drought with cold wave",
+   "path": "csv/drought-with-cold-wave.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "row",
+      "title": "Row",
+      "description": "The row's number in its tab, from 1, in order of publication year, first author and DOI; an article with several indices has several rows, numbered in turn.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[1-9][0-9]*[a-z]?"
+      }
+     },
+     {
+      "name": "citation",
+      "title": "Article",
+      "description": "Surname YEAR, Surname and Surname YEAR, or Surname et al. YEAR; the surname as the article prints it, never in capitals; no letter after the year.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*( and [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*| et al\\.)? [12][0-9]{3}"
+      }
+     },
+     {
+      "name": "authors",
+      "title": "Authors",
+      "description": "Every author in Scopus's order, separated by '; ', each as given name and surname as Scopus writes them; Crossref's list where Scopus does not hold the article.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]*([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]+)*[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?"
+      }
+     },
+     {
+      "name": "year",
+      "title": "Year",
+      "description": "The year of the issue Crossref gives for the article (published-print), or its first publication year (issued) for an article in no issue: the year its own citation line gives.",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "doi",
+      "title": "DOI",
+      "description": "The DOI as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "10\\.[0-9]{4,9}/[^ ]+"
+      }
+     },
+     {
+      "name": "title",
+      "title": "Title",
+      "description": "The title as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "journal",
+      "title": "Journal",
+      "description": "The journal as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "openalex_citations",
+      "title": "Citations",
+      "description": "Times cited in OpenAlex, every row retrieved the same day.",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lead_country",
+      "title": "Lead affiliation country",
+      "description": "The country of the first author's first listed affiliation, by Natural Earth's name.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "American Samoa",
+        "Andorra",
+        "Angola",
+        "Anguilla",
+        "Antarctica",
+        "Antigua and Barb.",
+        "Argentina",
+        "Armenia",
+        "Aruba",
+        "Ashmore and Cartier Is.",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bahrain",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bermuda",
+        "Bhutan",
+        "Bolivia",
+        "Bosnia and Herz.",
+        "Botswana",
+        "Br. Indian Ocean Ter.",
+        "Brazil",
+        "British Virgin Is.",
+        "Brunei",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cambodia",
+        "Cameroon",
+        "Canada",
+        "Cayman Is.",
+        "Central African Rep.",
+        "Chad",
+        "Chile",
+        "China",
+        "Colombia",
+        "Comoros",
+        "Congo",
+        "Cook Is.",
+        "Costa Rica",
+        "Croatia",
+        "Cuba",
+        "Curaçao",
+        "Cyprus",
+        "Czechia",
+        "Côte d'Ivoire",
+        "Dem. Rep. Congo",
+        "Denmark",
+        "Djibouti",
+        "Dominica",
+        "Dominican Rep.",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Eq. Guinea",
+        "Eritrea",
+        "Estonia",
+        "Ethiopia",
+        "Faeroe Is.",
+        "Falkland Is.",
+        "Fiji",
+        "Finland",
+        "Fr. Polynesia",
+        "Fr. S. Antarctic Lands",
+        "France",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Greenland",
+        "Grenada",
+        "Guam",
+        "Guatemala",
+        "Guernsey",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "Haiti",
+        "Heard I. and McDonald Is.",
+        "Honduras",
+        "Hong Kong",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indian Ocean Ter.",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Isle of Man",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Jersey",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kiribati",
+        "Kosovo",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Macao",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Malta",
+        "Marshall Is.",
+        "Mauritania",
+        "Mauritius",
+        "Mexico",
+        "Micronesia",
+        "Moldova",
+        "Monaco",
+        "Mongolia",
+        "Montenegro",
+        "Montserrat",
+        "Morocco",
+        "Mozambique",
+        "Myanmar",
+        "N. Cyprus",
+        "N. Mariana Is.",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "Netherlands",
+        "New Caledonia",
+        "New Zealand",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "Niue",
+        "Norfolk Island",
+        "North Korea",
+        "North Macedonia",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palau",
+        "Palestine",
+        "Panama",
+        "Papua New Guinea",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Pitcairn Is.",
+        "Poland",
+        "Portugal",
+        "Puerto Rico",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "S. Geo. and the Is.",
+        "S. Sudan",
+        "Saint Helena",
+        "Saint Lucia",
+        "Samoa",
+        "San Marino",
+        "Saudi Arabia",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Siachen Glacier",
+        "Sierra Leone",
+        "Singapore",
+        "Sint Maarten",
+        "Slovakia",
+        "Slovenia",
+        "Solomon Is.",
+        "Somalia",
+        "Somaliland",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Sri Lanka",
+        "St-Barthélemy",
+        "St-Martin",
+        "St. Kitts and Nevis",
+        "St. Pierre and Miquelon",
+        "St. Vin. and Gren.",
+        "Sudan",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "São Tomé and Principe",
+        "Taiwan",
+        "Tajikistan",
+        "Tanzania",
+        "Thailand",
+        "Timor-Leste",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkmenistan",
+        "Turks and Caicos Is.",
+        "Tuvalu",
+        "Türkiye",
+        "U.S. Virgin Is.",
+        "Uganda",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States",
+        "Uruguay",
+        "Uzbekistan",
+        "Vanuatu",
+        "Vatican",
+        "Venezuela",
+        "Vietnam",
+        "W. Sahara",
+        "Wallis and Futuna Is.",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe",
+        "eSwatini",
+        "Åland"
+       ]
+      },
+      "x-list": "country"
+     },
+     {
+      "name": "index_name",
+      "title": "Index name",
+      "description": "The index's name where the article defines it, word for word, in title case, without the abbreviation; 'none' when the article names neither the index nor the event it identifies.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "index_abbrev",
+      "title": "Abbreviation",
+      "description": "The article's short name for this row's quantity, as printed; several separated by '; '; a subscript written after '_'; 'none' when the article gives none.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^/,;]+(; [^/,;]+)*"
+      }
+     },
+     {
+      "name": "hazards",
+      "title": "Hazards",
+      "description": "The UNDRR-ISC Hazard Information Profiles the index describes, name and code.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\))(;\\ (Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\)))*"
+      },
+      "x-list": "hazard",
+      "x-separator": "; "
+     },
+     {
+      "name": "timing",
+      "title": "Hazard timing",
+      "description": "When the index's hazards occur relative to each other, judged at the step where the index joins them; concurrent means on the same time step of the index.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "concurrent",
+        "sequential, either order",
+        "sequential, one order"
+       ]
+      },
+      "x-list": "timing"
+     },
+     {
+      "name": "compound_family",
+      "title": "Taxonomy family",
+      "description": "One of the eight families, by how the index combines its hazards. Joint probability is followed by its variant after '; ': AND or OR.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Threshold exceedance",
+        "Difference between periods",
+        "Joint probability; AND",
+        "Joint probability; OR",
+        "Ratio of values",
+        "Product of values",
+        "Sum of values",
+        "Sum of area shares",
+        "Sum of hazard occurrences",
+        "unclassified"
+       ]
+      },
+      "x-list": "compound_family"
+     },
+     {
+      "name": "time_step",
+      "title": "Time step",
+      "description": "How often the index is computed; where parts are judged at different steps, the step at which they are joined. An index the study gives at two time steps lists both, shortest first.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(day|dekad|month|pentad|season|sub\\-daily|year)(;\\ (day|dekad|month|pentad|season|sub\\-daily|year))*"
+      },
+      "x-list": "time_step",
+      "x-separator": "; "
+     },
+     {
+      "name": "inputs",
+      "title": "Inputs",
+      "description": "What the index is built from, down to the variables, one line per hazard: 'Hazard: NAME (variables), ...', the hazards named as in hazards and joined by ' and ' when one input describes several; Extra input for an input that describes no listed hazard; index names as in the Input indices tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "hazard_quantification",
+      "title": "Hazard quantification",
+      "description": "How each hazard indicator is calculated or tested against a threshold before the hazards are combined: the lines of inputs, with one value per input, from the hazard_quantification list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "hazard_quantification",
+      "x-sides": true
+     },
+     {
+      "name": "threshold_type",
+      "title": "Threshold type",
+      "description": "What each hazard indicator is tested against to identify the hazard: the lines of inputs, with one value per input, from the threshold_type list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "threshold_type",
+      "x-sides": true
+     },
+     {
+      "name": "variables",
+      "title": "Variables",
+      "description": "The variables the index is calculated from, as inputs lists them but without the hazard indicators built from them; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed)(;\\ (circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed))*"
+      },
+      "x-list": "variables",
+      "x-separator": "; "
+     },
+     {
+      "name": "input_type",
+      "title": "Input type",
+      "description": "The kind of inputs the index is built on directly; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "indices and variables",
+        "indices only",
+        "variables only"
+       ]
+      },
+      "x-list": "input_type"
+     },
+     {
+      "name": "datasets_used",
+      "title": "Datasets",
+      "description": "The names of the datasets the index was computed from; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "data_kind",
+      "title": "Data kind",
+      "description": "The kind of data of each dataset in Datasets, in the same order; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite)(;\\ (climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite))*"
+      },
+      "x-list": "data_kind",
+      "x-separator": "; "
+     },
+     {
+      "name": "study_region",
+      "title": "Study region",
+      "description": "Where the index was applied, as the article names it; a larger area the article names may follow after a comma; 'whole country' and 'global land' are the two fixed forms.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "study_country",
+      "title": "Study country",
+      "description": "The countries of the study region, by Natural Earth's name; 'not applicable' for a continental, multi-continent or global study; 'not stated' where the article names a region but no countries.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "not\\ applicable|not\\ stated|(Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland)(;\\ (Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland))*"
+      },
+      "x-list": "country",
+      "x-codes": [
+       "not applicable",
+       "not stated"
+      ],
+      "x-separator": "; "
+     },
+     {
+      "name": "spatial_extent",
+      "title": "Spatial extent",
+      "description": "How much of the world the study area covers.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "continent",
+        "country",
+        "global",
+        "multi-continent",
+        "multi-country",
+        "region",
+        "station"
+       ]
+      },
+      "x-list": "spatial_extent"
+     }
+    ],
+    "primaryKey": [
+     "row"
+    ]
+   }
+  },
+  {
+   "name": "heatwave-with-rain",
+   "title": "Heatwave with rain",
+   "path": "csv/heatwave-with-rain.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "row",
+      "title": "Row",
+      "description": "The row's number in its tab, from 1, in order of publication year, first author and DOI; an article with several indices has several rows, numbered in turn.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[1-9][0-9]*[a-z]?"
+      }
+     },
+     {
+      "name": "citation",
+      "title": "Article",
+      "description": "Surname YEAR, Surname and Surname YEAR, or Surname et al. YEAR; the surname as the article prints it, never in capitals; no letter after the year.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*( and [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*| et al\\.)? [12][0-9]{3}"
+      }
+     },
+     {
+      "name": "authors",
+      "title": "Authors",
+      "description": "Every author in Scopus's order, separated by '; ', each as given name and surname as Scopus writes them; Crossref's list where Scopus does not hold the article.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]*([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]+)*[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?"
+      }
+     },
+     {
+      "name": "year",
+      "title": "Year",
+      "description": "The year of the issue Crossref gives for the article (published-print), or its first publication year (issued) for an article in no issue: the year its own citation line gives.",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "doi",
+      "title": "DOI",
+      "description": "The DOI as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "10\\.[0-9]{4,9}/[^ ]+"
+      }
+     },
+     {
+      "name": "title",
+      "title": "Title",
+      "description": "The title as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "journal",
+      "title": "Journal",
+      "description": "The journal as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "openalex_citations",
+      "title": "Citations",
+      "description": "Times cited in OpenAlex, every row retrieved the same day.",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lead_country",
+      "title": "Lead affiliation country",
+      "description": "The country of the first author's first listed affiliation, by Natural Earth's name.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "American Samoa",
+        "Andorra",
+        "Angola",
+        "Anguilla",
+        "Antarctica",
+        "Antigua and Barb.",
+        "Argentina",
+        "Armenia",
+        "Aruba",
+        "Ashmore and Cartier Is.",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bahrain",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bermuda",
+        "Bhutan",
+        "Bolivia",
+        "Bosnia and Herz.",
+        "Botswana",
+        "Br. Indian Ocean Ter.",
+        "Brazil",
+        "British Virgin Is.",
+        "Brunei",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cambodia",
+        "Cameroon",
+        "Canada",
+        "Cayman Is.",
+        "Central African Rep.",
+        "Chad",
+        "Chile",
+        "China",
+        "Colombia",
+        "Comoros",
+        "Congo",
+        "Cook Is.",
+        "Costa Rica",
+        "Croatia",
+        "Cuba",
+        "Curaçao",
+        "Cyprus",
+        "Czechia",
+        "Côte d'Ivoire",
+        "Dem. Rep. Congo",
+        "Denmark",
+        "Djibouti",
+        "Dominica",
+        "Dominican Rep.",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Eq. Guinea",
+        "Eritrea",
+        "Estonia",
+        "Ethiopia",
+        "Faeroe Is.",
+        "Falkland Is.",
+        "Fiji",
+        "Finland",
+        "Fr. Polynesia",
+        "Fr. S. Antarctic Lands",
+        "France",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Greenland",
+        "Grenada",
+        "Guam",
+        "Guatemala",
+        "Guernsey",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "Haiti",
+        "Heard I. and McDonald Is.",
+        "Honduras",
+        "Hong Kong",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indian Ocean Ter.",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Isle of Man",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Jersey",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kiribati",
+        "Kosovo",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Macao",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Malta",
+        "Marshall Is.",
+        "Mauritania",
+        "Mauritius",
+        "Mexico",
+        "Micronesia",
+        "Moldova",
+        "Monaco",
+        "Mongolia",
+        "Montenegro",
+        "Montserrat",
+        "Morocco",
+        "Mozambique",
+        "Myanmar",
+        "N. Cyprus",
+        "N. Mariana Is.",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "Netherlands",
+        "New Caledonia",
+        "New Zealand",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "Niue",
+        "Norfolk Island",
+        "North Korea",
+        "North Macedonia",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palau",
+        "Palestine",
+        "Panama",
+        "Papua New Guinea",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Pitcairn Is.",
+        "Poland",
+        "Portugal",
+        "Puerto Rico",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "S. Geo. and the Is.",
+        "S. Sudan",
+        "Saint Helena",
+        "Saint Lucia",
+        "Samoa",
+        "San Marino",
+        "Saudi Arabia",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Siachen Glacier",
+        "Sierra Leone",
+        "Singapore",
+        "Sint Maarten",
+        "Slovakia",
+        "Slovenia",
+        "Solomon Is.",
+        "Somalia",
+        "Somaliland",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Sri Lanka",
+        "St-Barthélemy",
+        "St-Martin",
+        "St. Kitts and Nevis",
+        "St. Pierre and Miquelon",
+        "St. Vin. and Gren.",
+        "Sudan",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "São Tomé and Principe",
+        "Taiwan",
+        "Tajikistan",
+        "Tanzania",
+        "Thailand",
+        "Timor-Leste",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkmenistan",
+        "Turks and Caicos Is.",
+        "Tuvalu",
+        "Türkiye",
+        "U.S. Virgin Is.",
+        "Uganda",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States",
+        "Uruguay",
+        "Uzbekistan",
+        "Vanuatu",
+        "Vatican",
+        "Venezuela",
+        "Vietnam",
+        "W. Sahara",
+        "Wallis and Futuna Is.",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe",
+        "eSwatini",
+        "Åland"
+       ]
+      },
+      "x-list": "country"
+     },
+     {
+      "name": "index_name",
+      "title": "Index name",
+      "description": "The index's name where the article defines it, word for word, in title case, without the abbreviation; 'none' when the article names neither the index nor the event it identifies.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "index_abbrev",
+      "title": "Abbreviation",
+      "description": "The article's short name for this row's quantity, as printed; several separated by '; '; a subscript written after '_'; 'none' when the article gives none.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^/,;]+(; [^/,;]+)*"
+      }
+     },
+     {
+      "name": "hazards",
+      "title": "Hazards",
+      "description": "The UNDRR-ISC Hazard Information Profiles the index describes, name and code.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\))(;\\ (Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\)))*"
+      },
+      "x-list": "hazard",
+      "x-separator": "; "
+     },
+     {
+      "name": "timing",
+      "title": "Hazard timing",
+      "description": "When the index's hazards occur relative to each other, judged at the step where the index joins them; concurrent means on the same time step of the index.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "concurrent",
+        "sequential, either order",
+        "sequential, one order"
+       ]
+      },
+      "x-list": "timing"
+     },
+     {
+      "name": "compound_family",
+      "title": "Taxonomy family",
+      "description": "One of the eight families, by how the index combines its hazards. Joint probability is followed by its variant after '; ': AND or OR.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Threshold exceedance",
+        "Difference between periods",
+        "Joint probability; AND",
+        "Joint probability; OR",
+        "Ratio of values",
+        "Product of values",
+        "Sum of values",
+        "Sum of area shares",
+        "Sum of hazard occurrences",
+        "unclassified"
+       ]
+      },
+      "x-list": "compound_family"
+     },
+     {
+      "name": "time_step",
+      "title": "Time step",
+      "description": "How often the index is computed; where parts are judged at different steps, the step at which they are joined. An index the study gives at two time steps lists both, shortest first.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(day|dekad|month|pentad|season|sub\\-daily|year)(;\\ (day|dekad|month|pentad|season|sub\\-daily|year))*"
+      },
+      "x-list": "time_step",
+      "x-separator": "; "
+     },
+     {
+      "name": "inputs",
+      "title": "Inputs",
+      "description": "What the index is built from, down to the variables, one line per hazard: 'Hazard: NAME (variables), ...', the hazards named as in hazards and joined by ' and ' when one input describes several; Extra input for an input that describes no listed hazard; index names as in the Input indices tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "hazard_quantification",
+      "title": "Hazard quantification",
+      "description": "How each hazard indicator is calculated or tested against a threshold before the hazards are combined: the lines of inputs, with one value per input, from the hazard_quantification list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "hazard_quantification",
+      "x-sides": true
+     },
+     {
+      "name": "threshold_type",
+      "title": "Threshold type",
+      "description": "What each hazard indicator is tested against to identify the hazard: the lines of inputs, with one value per input, from the threshold_type list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "threshold_type",
+      "x-sides": true
+     },
+     {
+      "name": "variables",
+      "title": "Variables",
+      "description": "The variables the index is calculated from, as inputs lists them but without the hazard indicators built from them; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed)(;\\ (circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed))*"
+      },
+      "x-list": "variables",
+      "x-separator": "; "
+     },
+     {
+      "name": "input_type",
+      "title": "Input type",
+      "description": "The kind of inputs the index is built on directly; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "indices and variables",
+        "indices only",
+        "variables only"
+       ]
+      },
+      "x-list": "input_type"
+     },
+     {
+      "name": "datasets_used",
+      "title": "Datasets",
+      "description": "The names of the datasets the index was computed from; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "data_kind",
+      "title": "Data kind",
+      "description": "The kind of data of each dataset in Datasets, in the same order; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite)(;\\ (climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite))*"
+      },
+      "x-list": "data_kind",
+      "x-separator": "; "
+     },
+     {
+      "name": "study_region",
+      "title": "Study region",
+      "description": "Where the index was applied, as the article names it; a larger area the article names may follow after a comma; 'whole country' and 'global land' are the two fixed forms.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "study_country",
+      "title": "Study country",
+      "description": "The countries of the study region, by Natural Earth's name; 'not applicable' for a continental, multi-continent or global study; 'not stated' where the article names a region but no countries.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "not\\ applicable|not\\ stated|(Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland)(;\\ (Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland))*"
+      },
+      "x-list": "country",
+      "x-codes": [
+       "not applicable",
+       "not stated"
+      ],
+      "x-separator": "; "
+     },
+     {
+      "name": "spatial_extent",
+      "title": "Spatial extent",
+      "description": "How much of the world the study area covers.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "continent",
+        "country",
+        "global",
+        "multi-continent",
+        "multi-country",
+        "region",
+        "station"
+       ]
+      },
+      "x-list": "spatial_extent"
+     }
+    ],
+    "primaryKey": [
+     "row"
+    ]
+   }
+  },
+  {
+   "name": "cold-wave-with-rain",
+   "title": "Cold wave with rain",
+   "path": "csv/cold-wave-with-rain.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "row",
+      "title": "Row",
+      "description": "The row's number in its tab, from 1, in order of publication year, first author and DOI; an article with several indices has several rows, numbered in turn.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[1-9][0-9]*[a-z]?"
+      }
+     },
+     {
+      "name": "citation",
+      "title": "Article",
+      "description": "Surname YEAR, Surname and Surname YEAR, or Surname et al. YEAR; the surname as the article prints it, never in capitals; no letter after the year.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*( and [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*| et al\\.)? [12][0-9]{3}"
+      }
+     },
+     {
+      "name": "authors",
+      "title": "Authors",
+      "description": "Every author in Scopus's order, separated by '; ', each as given name and surname as Scopus writes them; Crossref's list where Scopus does not hold the article.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]*([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]+)*[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?"
+      }
+     },
+     {
+      "name": "year",
+      "title": "Year",
+      "description": "The year of the issue Crossref gives for the article (published-print), or its first publication year (issued) for an article in no issue: the year its own citation line gives.",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "doi",
+      "title": "DOI",
+      "description": "The DOI as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "10\\.[0-9]{4,9}/[^ ]+"
+      }
+     },
+     {
+      "name": "title",
+      "title": "Title",
+      "description": "The title as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "journal",
+      "title": "Journal",
+      "description": "The journal as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "openalex_citations",
+      "title": "Citations",
+      "description": "Times cited in OpenAlex, every row retrieved the same day.",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lead_country",
+      "title": "Lead affiliation country",
+      "description": "The country of the first author's first listed affiliation, by Natural Earth's name.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "American Samoa",
+        "Andorra",
+        "Angola",
+        "Anguilla",
+        "Antarctica",
+        "Antigua and Barb.",
+        "Argentina",
+        "Armenia",
+        "Aruba",
+        "Ashmore and Cartier Is.",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bahrain",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bermuda",
+        "Bhutan",
+        "Bolivia",
+        "Bosnia and Herz.",
+        "Botswana",
+        "Br. Indian Ocean Ter.",
+        "Brazil",
+        "British Virgin Is.",
+        "Brunei",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cambodia",
+        "Cameroon",
+        "Canada",
+        "Cayman Is.",
+        "Central African Rep.",
+        "Chad",
+        "Chile",
+        "China",
+        "Colombia",
+        "Comoros",
+        "Congo",
+        "Cook Is.",
+        "Costa Rica",
+        "Croatia",
+        "Cuba",
+        "Curaçao",
+        "Cyprus",
+        "Czechia",
+        "Côte d'Ivoire",
+        "Dem. Rep. Congo",
+        "Denmark",
+        "Djibouti",
+        "Dominica",
+        "Dominican Rep.",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Eq. Guinea",
+        "Eritrea",
+        "Estonia",
+        "Ethiopia",
+        "Faeroe Is.",
+        "Falkland Is.",
+        "Fiji",
+        "Finland",
+        "Fr. Polynesia",
+        "Fr. S. Antarctic Lands",
+        "France",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Greenland",
+        "Grenada",
+        "Guam",
+        "Guatemala",
+        "Guernsey",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "Haiti",
+        "Heard I. and McDonald Is.",
+        "Honduras",
+        "Hong Kong",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indian Ocean Ter.",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Isle of Man",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Jersey",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kiribati",
+        "Kosovo",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Macao",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Malta",
+        "Marshall Is.",
+        "Mauritania",
+        "Mauritius",
+        "Mexico",
+        "Micronesia",
+        "Moldova",
+        "Monaco",
+        "Mongolia",
+        "Montenegro",
+        "Montserrat",
+        "Morocco",
+        "Mozambique",
+        "Myanmar",
+        "N. Cyprus",
+        "N. Mariana Is.",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "Netherlands",
+        "New Caledonia",
+        "New Zealand",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "Niue",
+        "Norfolk Island",
+        "North Korea",
+        "North Macedonia",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palau",
+        "Palestine",
+        "Panama",
+        "Papua New Guinea",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Pitcairn Is.",
+        "Poland",
+        "Portugal",
+        "Puerto Rico",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "S. Geo. and the Is.",
+        "S. Sudan",
+        "Saint Helena",
+        "Saint Lucia",
+        "Samoa",
+        "San Marino",
+        "Saudi Arabia",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Siachen Glacier",
+        "Sierra Leone",
+        "Singapore",
+        "Sint Maarten",
+        "Slovakia",
+        "Slovenia",
+        "Solomon Is.",
+        "Somalia",
+        "Somaliland",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Sri Lanka",
+        "St-Barthélemy",
+        "St-Martin",
+        "St. Kitts and Nevis",
+        "St. Pierre and Miquelon",
+        "St. Vin. and Gren.",
+        "Sudan",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "São Tomé and Principe",
+        "Taiwan",
+        "Tajikistan",
+        "Tanzania",
+        "Thailand",
+        "Timor-Leste",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkmenistan",
+        "Turks and Caicos Is.",
+        "Tuvalu",
+        "Türkiye",
+        "U.S. Virgin Is.",
+        "Uganda",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States",
+        "Uruguay",
+        "Uzbekistan",
+        "Vanuatu",
+        "Vatican",
+        "Venezuela",
+        "Vietnam",
+        "W. Sahara",
+        "Wallis and Futuna Is.",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe",
+        "eSwatini",
+        "Åland"
+       ]
+      },
+      "x-list": "country"
+     },
+     {
+      "name": "index_name",
+      "title": "Index name",
+      "description": "The index's name where the article defines it, word for word, in title case, without the abbreviation; 'none' when the article names neither the index nor the event it identifies.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "index_abbrev",
+      "title": "Abbreviation",
+      "description": "The article's short name for this row's quantity, as printed; several separated by '; '; a subscript written after '_'; 'none' when the article gives none.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^/,;]+(; [^/,;]+)*"
+      }
+     },
+     {
+      "name": "hazards",
+      "title": "Hazards",
+      "description": "The UNDRR-ISC Hazard Information Profiles the index describes, name and code.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\))(;\\ (Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\)))*"
+      },
+      "x-list": "hazard",
+      "x-separator": "; "
+     },
+     {
+      "name": "timing",
+      "title": "Hazard timing",
+      "description": "When the index's hazards occur relative to each other, judged at the step where the index joins them; concurrent means on the same time step of the index.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "concurrent",
+        "sequential, either order",
+        "sequential, one order"
+       ]
+      },
+      "x-list": "timing"
+     },
+     {
+      "name": "compound_family",
+      "title": "Taxonomy family",
+      "description": "One of the eight families, by how the index combines its hazards. Joint probability is followed by its variant after '; ': AND or OR.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Threshold exceedance",
+        "Difference between periods",
+        "Joint probability; AND",
+        "Joint probability; OR",
+        "Ratio of values",
+        "Product of values",
+        "Sum of values",
+        "Sum of area shares",
+        "Sum of hazard occurrences",
+        "unclassified"
+       ]
+      },
+      "x-list": "compound_family"
+     },
+     {
+      "name": "time_step",
+      "title": "Time step",
+      "description": "How often the index is computed; where parts are judged at different steps, the step at which they are joined. An index the study gives at two time steps lists both, shortest first.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(day|dekad|month|pentad|season|sub\\-daily|year)(;\\ (day|dekad|month|pentad|season|sub\\-daily|year))*"
+      },
+      "x-list": "time_step",
+      "x-separator": "; "
+     },
+     {
+      "name": "inputs",
+      "title": "Inputs",
+      "description": "What the index is built from, down to the variables, one line per hazard: 'Hazard: NAME (variables), ...', the hazards named as in hazards and joined by ' and ' when one input describes several; Extra input for an input that describes no listed hazard; index names as in the Input indices tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "hazard_quantification",
+      "title": "Hazard quantification",
+      "description": "How each hazard indicator is calculated or tested against a threshold before the hazards are combined: the lines of inputs, with one value per input, from the hazard_quantification list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "hazard_quantification",
+      "x-sides": true
+     },
+     {
+      "name": "threshold_type",
+      "title": "Threshold type",
+      "description": "What each hazard indicator is tested against to identify the hazard: the lines of inputs, with one value per input, from the threshold_type list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "threshold_type",
+      "x-sides": true
+     },
+     {
+      "name": "variables",
+      "title": "Variables",
+      "description": "The variables the index is calculated from, as inputs lists them but without the hazard indicators built from them; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed)(;\\ (circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed))*"
+      },
+      "x-list": "variables",
+      "x-separator": "; "
+     },
+     {
+      "name": "input_type",
+      "title": "Input type",
+      "description": "The kind of inputs the index is built on directly; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "indices and variables",
+        "indices only",
+        "variables only"
+       ]
+      },
+      "x-list": "input_type"
+     },
+     {
+      "name": "datasets_used",
+      "title": "Datasets",
+      "description": "The names of the datasets the index was computed from; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "data_kind",
+      "title": "Data kind",
+      "description": "The kind of data of each dataset in Datasets, in the same order; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite)(;\\ (climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite))*"
+      },
+      "x-list": "data_kind",
+      "x-separator": "; "
+     },
+     {
+      "name": "study_region",
+      "title": "Study region",
+      "description": "Where the index was applied, as the article names it; a larger area the article names may follow after a comma; 'whole country' and 'global land' are the two fixed forms.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "study_country",
+      "title": "Study country",
+      "description": "The countries of the study region, by Natural Earth's name; 'not applicable' for a continental, multi-continent or global study; 'not stated' where the article names a region but no countries.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "not\\ applicable|not\\ stated|(Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland)(;\\ (Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland))*"
+      },
+      "x-list": "country",
+      "x-codes": [
+       "not applicable",
+       "not stated"
+      ],
+      "x-separator": "; "
+     },
+     {
+      "name": "spatial_extent",
+      "title": "Spatial extent",
+      "description": "How much of the world the study area covers.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "continent",
+        "country",
+        "global",
+        "multi-continent",
+        "multi-country",
+        "region",
+        "station"
+       ]
+      },
+      "x-list": "spatial_extent"
+     }
+    ],
+    "primaryKey": [
+     "row"
+    ]
+   }
+  },
+  {
+   "name": "other-combinations",
+   "title": "Other combinations",
+   "path": "csv/other-combinations.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "row",
+      "title": "Row",
+      "description": "The row's number in its tab, from 1, in order of publication year, first author and DOI; an article with several indices has several rows, numbered in turn.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[1-9][0-9]*[a-z]?"
+      }
+     },
+     {
+      "name": "citation",
+      "title": "Article",
+      "description": "Surname YEAR, Surname and Surname YEAR, or Surname et al. YEAR; the surname as the article prints it, never in capitals; no letter after the year.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*( and [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*( [A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?[a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][a-zß-öø-ÿāăąćĉċčďđēĕėęěĝğġģĥħĩīĭįıĳĵķĸĺļľŀłńņňŉŋōŏőœŕŗřśŝşšţťŧũūŭůűųŵŷźżžſ'’-]+)*)*| et al\\.)? [12][0-9]{3}"
+      }
+     },
+     {
+      "name": "authors",
+      "title": "Authors",
+      "description": "Every author in Scopus's order, separated by '; ', each as given name and surname as Scopus writes them; Crossref's list where Scopus does not hold the article.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]*([A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ][^A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]+)*[A-ZÀ-ÖØ-ÞĀĂĄĆĈĊČĎĐĒĔĖĘĚĜĞĠĢĤĦĨĪĬĮİĲĴĶĹĻĽĿŁŃŅŇŊŌŎŐŒŔŖŘŚŜŞŠŢŤŦŨŪŬŮŰŲŴŶŸŹŻŽ]?"
+      }
+     },
+     {
+      "name": "year",
+      "title": "Year",
+      "description": "The year of the issue Crossref gives for the article (published-print), or its first publication year (issued) for an article in no issue: the year its own citation line gives.",
+      "type": "integer",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "doi",
+      "title": "DOI",
+      "description": "The DOI as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "10\\.[0-9]{4,9}/[^ ]+"
+      }
+     },
+     {
+      "name": "title",
+      "title": "Title",
+      "description": "The title as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "journal",
+      "title": "Journal",
+      "description": "The journal as Crossref gives it.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "openalex_citations",
+      "title": "Citations",
+      "description": "Times cited in OpenAlex, every row retrieved the same day.",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "minimum": 0
+      }
+     },
+     {
+      "name": "lead_country",
+      "title": "Lead affiliation country",
+      "description": "The country of the first author's first listed affiliation, by Natural Earth's name.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "American Samoa",
+        "Andorra",
+        "Angola",
+        "Anguilla",
+        "Antarctica",
+        "Antigua and Barb.",
+        "Argentina",
+        "Armenia",
+        "Aruba",
+        "Ashmore and Cartier Is.",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bahamas",
+        "Bahrain",
+        "Bangladesh",
+        "Barbados",
+        "Belarus",
+        "Belgium",
+        "Belize",
+        "Benin",
+        "Bermuda",
+        "Bhutan",
+        "Bolivia",
+        "Bosnia and Herz.",
+        "Botswana",
+        "Br. Indian Ocean Ter.",
+        "Brazil",
+        "British Virgin Is.",
+        "Brunei",
+        "Bulgaria",
+        "Burkina Faso",
+        "Burundi",
+        "Cabo Verde",
+        "Cambodia",
+        "Cameroon",
+        "Canada",
+        "Cayman Is.",
+        "Central African Rep.",
+        "Chad",
+        "Chile",
+        "China",
+        "Colombia",
+        "Comoros",
+        "Congo",
+        "Cook Is.",
+        "Costa Rica",
+        "Croatia",
+        "Cuba",
+        "Curaçao",
+        "Cyprus",
+        "Czechia",
+        "Côte d'Ivoire",
+        "Dem. Rep. Congo",
+        "Denmark",
+        "Djibouti",
+        "Dominica",
+        "Dominican Rep.",
+        "Ecuador",
+        "Egypt",
+        "El Salvador",
+        "Eq. Guinea",
+        "Eritrea",
+        "Estonia",
+        "Ethiopia",
+        "Faeroe Is.",
+        "Falkland Is.",
+        "Fiji",
+        "Finland",
+        "Fr. Polynesia",
+        "Fr. S. Antarctic Lands",
+        "France",
+        "Gabon",
+        "Gambia",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Greenland",
+        "Grenada",
+        "Guam",
+        "Guatemala",
+        "Guernsey",
+        "Guinea",
+        "Guinea-Bissau",
+        "Guyana",
+        "Haiti",
+        "Heard I. and McDonald Is.",
+        "Honduras",
+        "Hong Kong",
+        "Hungary",
+        "Iceland",
+        "India",
+        "Indian Ocean Ter.",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Isle of Man",
+        "Israel",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Jersey",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kiribati",
+        "Kosovo",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Latvia",
+        "Lebanon",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Macao",
+        "Madagascar",
+        "Malawi",
+        "Malaysia",
+        "Maldives",
+        "Mali",
+        "Malta",
+        "Marshall Is.",
+        "Mauritania",
+        "Mauritius",
+        "Mexico",
+        "Micronesia",
+        "Moldova",
+        "Monaco",
+        "Mongolia",
+        "Montenegro",
+        "Montserrat",
+        "Morocco",
+        "Mozambique",
+        "Myanmar",
+        "N. Cyprus",
+        "N. Mariana Is.",
+        "Namibia",
+        "Nauru",
+        "Nepal",
+        "Netherlands",
+        "New Caledonia",
+        "New Zealand",
+        "Nicaragua",
+        "Niger",
+        "Nigeria",
+        "Niue",
+        "Norfolk Island",
+        "North Korea",
+        "North Macedonia",
+        "Norway",
+        "Oman",
+        "Pakistan",
+        "Palau",
+        "Palestine",
+        "Panama",
+        "Papua New Guinea",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Pitcairn Is.",
+        "Poland",
+        "Portugal",
+        "Puerto Rico",
+        "Qatar",
+        "Romania",
+        "Russia",
+        "Rwanda",
+        "S. Geo. and the Is.",
+        "S. Sudan",
+        "Saint Helena",
+        "Saint Lucia",
+        "Samoa",
+        "San Marino",
+        "Saudi Arabia",
+        "Senegal",
+        "Serbia",
+        "Seychelles",
+        "Siachen Glacier",
+        "Sierra Leone",
+        "Singapore",
+        "Sint Maarten",
+        "Slovakia",
+        "Slovenia",
+        "Solomon Is.",
+        "Somalia",
+        "Somaliland",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Sri Lanka",
+        "St-Barthélemy",
+        "St-Martin",
+        "St. Kitts and Nevis",
+        "St. Pierre and Miquelon",
+        "St. Vin. and Gren.",
+        "Sudan",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "São Tomé and Principe",
+        "Taiwan",
+        "Tajikistan",
+        "Tanzania",
+        "Thailand",
+        "Timor-Leste",
+        "Togo",
+        "Tonga",
+        "Trinidad and Tobago",
+        "Tunisia",
+        "Turkmenistan",
+        "Turks and Caicos Is.",
+        "Tuvalu",
+        "Türkiye",
+        "U.S. Virgin Is.",
+        "Uganda",
+        "Ukraine",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States",
+        "Uruguay",
+        "Uzbekistan",
+        "Vanuatu",
+        "Vatican",
+        "Venezuela",
+        "Vietnam",
+        "W. Sahara",
+        "Wallis and Futuna Is.",
+        "Yemen",
+        "Zambia",
+        "Zimbabwe",
+        "eSwatini",
+        "Åland"
+       ]
+      },
+      "x-list": "country"
+     },
+     {
+      "name": "index_name",
+      "title": "Index name",
+      "description": "The index's name where the article defines it, word for word, in title case, without the abbreviation; 'none' when the article names neither the index nor the event it identifies.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "index_abbrev",
+      "title": "Abbreviation",
+      "description": "The article's short name for this row's quantity, as printed; several separated by '; '; a subscript written after '_'; 'none' when the article gives none.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "[^/,;]+(; [^/,;]+)*"
+      }
+     },
+     {
+      "name": "hazards",
+      "title": "Hazards",
+      "description": "The UNDRR-ISC Hazard Information Profiles the index describes, name and code.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\))(;\\ (Downburst\\ \\(MH0101\\)|Lightning\\ \\(Electrical\\ Storm\\)\\ \\(MH0102\\)|Thunderstorm\\ \\(MH0103\\)|Dust\\ storm\\ or\\ Sandstorm\\ \\(MH0201\\)|Fog\\ \\(MH0202\\)|Haze\\ \\(MH0203\\)|Sand\\ haze\\ \\(Dust\\ haze\\)\\ \\(MH0204\\)|Smoke\\ \\(MH0205\\)|Wind\\ \\(MH0301\\)|Derecho\\ \\(MH0302\\)|Gale\\ \\(Strong\\ Gale\\)\\ \\(MH0303\\)|Squall\\ \\(MH0304\\)|Tornado\\ \\(MH0305\\)|Depression\\ or\\ Cyclone\\ \\(Low\\ Pressure\\ Area\\)\\ \\(MH0306\\)|Extra\\-tropical\\ Cyclone\\ \\(MH0307\\)|Subtropical\\ Cyclone\\ \\(MH0308\\)|Tropical\\ Cyclone\\ \\(MH0309\\)|Drought\\ \\(MH0401\\)|Rain\\ \\(MH0402\\)|Blizzard\\ \\(MH0403\\)|Hail\\ \\(MH0404\\)|Snow\\ \\(MH0405\\)|Snow\\ Storm\\ \\(MH0406\\)|Heatwave\\ \\(MH0501\\)|Cold\\ Wave\\ \\(MH0502\\)|Dzud\\ \\(MH0503\\)|Freeze\\ \\(MH0504\\)|Frost\\ \\(Hoar\\ Frost\\)\\ \\(MH0505\\)|Freezing\\ Rain\\ \\(Ice\\ storm\\)\\ \\(MH0506\\)|Glaze\\ \\(MH0507\\)|Ground\\ Frost\\ \\(MH0508\\)|Icing\\ \\(Including\\ Ice\\)\\ \\(MH0509\\)|Thaw\\ \\(MH0510\\)|Flooding\\ \\(MH0600\\)|Coastal\\ Flooding\\ \\(MH0601\\)|Estuarine\\ \\(Coastal\\)\\ Flooding\\ \\(MH0602\\)|Flash\\ Flooding\\ \\(MH0603\\)|Fluvial\\ \\(Riverine\\)\\ Flooding\\ \\(MH0604\\)|Groundwater\\ Flooding\\ \\(MH0605\\)|Surface\\ Water\\ Flooding\\ \\(MH0606\\)|Glacial\\ Lake\\ Outburst\\ Flooding\\ \\(MH0607\\)|Ice\\-Jam\\ Flooding\\ Including\\ Debris\\ \\(MH0608\\)|Ponding\\ \\(Drainage\\)\\ Flooding\\ \\(MH0609\\)|Snowmelt\\ Flooding\\ \\(MH0610\\)|Rogue\\ Wave\\ \\(MH0701\\)|Seiche\\ \\(MH0702\\)|Storm\\ Surge\\ \\(MH0703\\)|Storm\\ Tides\\ \\(MH0704\\)|Tsunami\\ \\(MH0705\\)|Sea\\ Ice\\ \\(Icebergs\\)\\ \\(MH0706\\)|Ice\\ Flow\\ \\(MH0707\\)|Marine\\ Heatwave\\ \\(MH0708\\)|Avalanche\\ \\(MH0801\\)))*"
+      },
+      "x-list": "hazard",
+      "x-separator": "; "
+     },
+     {
+      "name": "timing",
+      "title": "Hazard timing",
+      "description": "When the index's hazards occur relative to each other, judged at the step where the index joins them; concurrent means on the same time step of the index.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "concurrent",
+        "sequential, either order",
+        "sequential, one order"
+       ]
+      },
+      "x-list": "timing"
+     },
+     {
+      "name": "compound_family",
+      "title": "Taxonomy family",
+      "description": "One of the eight families, by how the index combines its hazards. Joint probability is followed by its variant after '; ': AND or OR.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "Threshold exceedance",
+        "Difference between periods",
+        "Joint probability; AND",
+        "Joint probability; OR",
+        "Ratio of values",
+        "Product of values",
+        "Sum of values",
+        "Sum of area shares",
+        "Sum of hazard occurrences",
+        "unclassified"
+       ]
+      },
+      "x-list": "compound_family"
+     },
+     {
+      "name": "time_step",
+      "title": "Time step",
+      "description": "How often the index is computed; where parts are judged at different steps, the step at which they are joined. An index the study gives at two time steps lists both, shortest first.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(day|dekad|month|pentad|season|sub\\-daily|year)(;\\ (day|dekad|month|pentad|season|sub\\-daily|year))*"
+      },
+      "x-list": "time_step",
+      "x-separator": "; "
+     },
+     {
+      "name": "inputs",
+      "title": "Inputs",
+      "description": "What the index is built from, down to the variables, one line per hazard: 'Hazard: NAME (variables), ...', the hazards named as in hazards and joined by ' and ' when one input describes several; Extra input for an input that describes no listed hazard; index names as in the Input indices tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "hazard_quantification",
+      "title": "Hazard quantification",
+      "description": "How each hazard indicator is calculated or tested against a threshold before the hazards are combined: the lines of inputs, with one value per input, from the hazard_quantification list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "hazard_quantification",
+      "x-sides": true
+     },
+     {
+      "name": "threshold_type",
+      "title": "Threshold type",
+      "description": "What each hazard indicator is tested against to identify the hazard: the lines of inputs, with one value per input, from the threshold_type list.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      },
+      "x-list": "threshold_type",
+      "x-sides": true
+     },
+     {
+      "name": "variables",
+      "title": "Variables",
+      "description": "The variables the index is calculated from, as inputs lists them but without the hazard indicators built from them; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed)(;\\ (circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed))*"
+      },
+      "x-list": "variables",
+      "x-separator": "; "
+     },
+     {
+      "name": "input_type",
+      "title": "Input type",
+      "description": "The kind of inputs the index is built on directly; built from inputs.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "indices and variables",
+        "indices only",
+        "variables only"
+       ]
+      },
+      "x-list": "input_type"
+     },
+     {
+      "name": "datasets_used",
+      "title": "Datasets",
+      "description": "The names of the datasets the index was computed from; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "data_kind",
+      "title": "Data kind",
+      "description": "The kind of data of each dataset in Datasets, in the same order; built from the Datasets tab.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite)(;\\ (climate\\ simulation|forecast|in\\ situ|merged|reanalysis|satellite))*"
+      },
+      "x-list": "data_kind",
+      "x-separator": "; "
+     },
+     {
+      "name": "study_region",
+      "title": "Study region",
+      "description": "Where the index was applied, as the article names it; a larger area the article names may follow after a comma; 'whole country' and 'global land' are the two fixed forms.",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "study_country",
+      "title": "Study country",
+      "description": "The countries of the study region, by Natural Earth's name; 'not applicable' for a continental, multi-continent or global study; 'not stated' where the article names a region but no countries.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "not\\ applicable|not\\ stated|(Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland)(;\\ (Afghanistan|Albania|Algeria|American\\ Samoa|Andorra|Angola|Anguilla|Antarctica|Antigua\\ and\\ Barb\\.|Argentina|Armenia|Aruba|Ashmore\\ and\\ Cartier\\ Is\\.|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bermuda|Bhutan|Bolivia|Bosnia\\ and\\ Herz\\.|Botswana|Br\\.\\ Indian\\ Ocean\\ Ter\\.|Brazil|British\\ Virgin\\ Is\\.|Brunei|Bulgaria|Burkina\\ Faso|Burundi|Cabo\\ Verde|Cambodia|Cameroon|Canada|Cayman\\ Is\\.|Central\\ African\\ Rep\\.|Chad|Chile|China|Colombia|Comoros|Congo|Cook\\ Is\\.|Costa\\ Rica|Croatia|Cuba|Curaçao|Cyprus|Czechia|Côte\\ d'Ivoire|Dem\\.\\ Rep\\.\\ Congo|Denmark|Djibouti|Dominica|Dominican\\ Rep\\.|Ecuador|Egypt|El\\ Salvador|Eq\\.\\ Guinea|Eritrea|Estonia|Ethiopia|Faeroe\\ Is\\.|Falkland\\ Is\\.|Fiji|Finland|Fr\\.\\ Polynesia|Fr\\.\\ S\\.\\ Antarctic\\ Lands|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Greenland|Grenada|Guam|Guatemala|Guernsey|Guinea|Guinea\\-Bissau|Guyana|Haiti|Heard\\ I\\.\\ and\\ McDonald\\ Is\\.|Honduras|Hong\\ Kong|Hungary|Iceland|India|Indian\\ Ocean\\ Ter\\.|Indonesia|Iran|Iraq|Ireland|Isle\\ of\\ Man|Israel|Italy|Jamaica|Japan|Jersey|Jordan|Kazakhstan|Kenya|Kiribati|Kosovo|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Macao|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall\\ Is\\.|Mauritania|Mauritius|Mexico|Micronesia|Moldova|Monaco|Mongolia|Montenegro|Montserrat|Morocco|Mozambique|Myanmar|N\\.\\ Cyprus|N\\.\\ Mariana\\ Is\\.|Namibia|Nauru|Nepal|Netherlands|New\\ Caledonia|New\\ Zealand|Nicaragua|Niger|Nigeria|Niue|Norfolk\\ Island|North\\ Korea|North\\ Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua\\ New\\ Guinea|Paraguay|Peru|Philippines|Pitcairn\\ Is\\.|Poland|Portugal|Puerto\\ Rico|Qatar|Romania|Russia|Rwanda|S\\.\\ Geo\\.\\ and\\ the\\ Is\\.|S\\.\\ Sudan|Saint\\ Helena|Saint\\ Lucia|Samoa|San\\ Marino|Saudi\\ Arabia|Senegal|Serbia|Seychelles|Siachen\\ Glacier|Sierra\\ Leone|Singapore|Sint\\ Maarten|Slovakia|Slovenia|Solomon\\ Is\\.|Somalia|Somaliland|South\\ Africa|South\\ Korea|Spain|Sri\\ Lanka|St\\-Barthélemy|St\\-Martin|St\\.\\ Kitts\\ and\\ Nevis|St\\.\\ Pierre\\ and\\ Miquelon|St\\.\\ Vin\\.\\ and\\ Gren\\.|Sudan|Suriname|Sweden|Switzerland|Syria|São\\ Tomé\\ and\\ Principe|Taiwan|Tajikistan|Tanzania|Thailand|Timor\\-Leste|Togo|Tonga|Trinidad\\ and\\ Tobago|Tunisia|Turkmenistan|Turks\\ and\\ Caicos\\ Is\\.|Tuvalu|Türkiye|U\\.S\\.\\ Virgin\\ Is\\.|Uganda|Ukraine|United\\ Arab\\ Emirates|United\\ Kingdom|United\\ States|Uruguay|Uzbekistan|Vanuatu|Vatican|Venezuela|Vietnam|W\\.\\ Sahara|Wallis\\ and\\ Futuna\\ Is\\.|Yemen|Zambia|Zimbabwe|eSwatini|Åland))*"
+      },
+      "x-list": "country",
+      "x-codes": [
+       "not applicable",
+       "not stated"
+      ],
+      "x-separator": "; "
+     },
+     {
+      "name": "spatial_extent",
+      "title": "Spatial extent",
+      "description": "How much of the world the study area covers.",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "continent",
+        "country",
+        "global",
+        "multi-continent",
+        "multi-country",
+        "region",
+        "station"
+       ]
+      },
+      "x-list": "spatial_extent"
+     }
+    ],
+    "primaryKey": [
+     "row"
+    ]
+   }
+  },
+  {
+   "name": "input-indices",
+   "title": "Input indices",
+   "path": "csv/input-indices.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "abbreviation",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "full name",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     }
+    ],
+    "primaryKey": [
+     "abbreviation"
+    ]
+   }
+  },
+  {
+   "name": "definitions",
+   "title": "Definitions",
+   "path": "csv/definitions.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "Column",
+      "type": "string"
+     },
+     {
+      "name": "Definition",
+      "type": "string"
+     },
+     {
+      "name": "Value",
+      "type": "string"
+     },
+     {
+      "name": "Meaning",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "datasets",
+   "title": "Datasets",
+   "path": "csv/datasets.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "tab",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "D2F",
+        "DH",
+        "DC",
+        "HR",
+        "CR",
+        "OC"
+       ]
+      }
+     },
+     {
+      "name": "row",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "doi",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "dataset",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "climate simulation",
+        "forecast",
+        "in situ",
+        "merged",
+        "reanalysis",
+        "satellite"
+       ]
+      },
+      "x-list": "data_kind"
+     },
+     {
+      "name": "variables",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "(circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed)(;\\ (circulation\\ weather\\ type|evapotranspiration|geopotential\\ height|humidity|lake\\ water\\ level|land\\ surface\\ temperature|thunderstorm\\ occurrence|NAO\\ index|NDVI|particulate\\ matter|PET|precipitation|river\\ water\\ level|runoff|sea\\ level|sea\\ surface\\ temperature|snow|soil\\ moisture|soil\\ temperature|streamflow|temperature|terrestrial\\ water\\ storage|vapour\\ pressure\\ deficit|wet\\-bulb\\ temperature|wind\\ speed))*"
+      },
+      "x-list": "variables",
+      "x-separator": "; "
+     }
+    ]
+   }
+  }
+ ]
+}

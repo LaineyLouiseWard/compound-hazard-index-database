@@ -1,0 +1,66 @@
+abbreviation,full name
+SPI,Standardised Precipitation Index
+SP,Standardised Precipitation Index (D2F 48) | Standardised Precipitation (DH 59)
+SPA,Standardised Precipitation Anomaly
+SWAP,Standardised Weighted Average of Precipitation
+SAPI,Standardised Antecedent Precipitation Index
+SPEI,Standardised Precipitation Evapotranspiration Index
+SAPEI,Standardised Antecedent Precipitation Evapotranspiration Index
+sc-PDSI,Self-calibrating Palmer Drought Severity Index
+MCI,Meteorological Drought Composite Index
+SRI,Standardised Runoff Index
+SLWLI,Standardised Lake Water Level Index
+SSMI,Standardised Soil Moisture Index
+CDD,Consecutive Dry Days
+CDI,Comprehensive Drought Index
+DEDI,Daily Evapotranspiration Deficit Index
+EDI,Effective Drought Index
+EHF,Excess Heat Factor
+HI,"Heat Index (HR 1, 4; OC 7, 13) | Heat Intensity (OC 19)"
+HWDI,Heatwave Duration Index
+HWI,Heatwave Index (DH 92) | Heatwave Intensity (DH 107)
+HWMI,Heatwave Magnitude Index
+MSDI,Multivariate Standardised Drought Index
+PDSI,Palmer Drought Severity Index
+R99pTOT,Precipitation Fraction Due to Extremely Wet Days
+SASMI,Standardised Antecedent Soil Moisture Index
+SLTI,Standardised Land Surface Temperature Index
+SSTI,Standardised Soil-Surface-Temperature Index
+STCI,Severity of the Temperature Condition Index
+STI,Standardised Temperature Index
+TX90p,Warm Days
+WAP,Weighted Average Precipitation
+WBGT,Wet Bulb Globe Temperature
+TW,Wet Bulb Temperature
+NSM,Normalised Soil Moisture
+DSL,Dry Spell Length
+SESI,Soil Moisture Evaporative Stress Ratio Index
+AgHS,Agricultural Heat Stress
+AgWS,Agricultural Water Stress
+CFI,Standard Normalised Marginal Probability of the River Flooding Peak
+CWI,Standard Normalised Marginal Probability of the Urban Waterlogging Peak
+DI,Drought Intensity
+DSI,Terrestrial Water Storage-based Drought Severity Index
+Dx24day,Rainfall Deficit Anomaly over 24 Days
+EPMI,Extreme Precipitation Magnitude Index
+INT,Wet-day Precipitation Intensity
+NSPEI,Non-stationary Standardised Precipitation Evapotranspiration Index
+NSPI,Non-stationary Standardised Precipitation Index
+NSSMI,Non-stationary Standardised Soil Moisture Index
+NSSTI,Non-stationary Standardised Soil Temperature Index
+NSTI,Non-stationary Standardised Temperature Index
+Rx5day,Maximum Consecutive 5-day Precipitation
+scEDI,Self-calibrating Effective Drought Index
+SHI,Standardised Heatwave Index
+SMA,Soil Moisture Anomaly
+SPAI,Standardised Antecedent Precipitation Index Anomaly
+SPEI_K,Crop-coefficient-adjusted Standardised Precipitation Evapotranspiration Index
+SPRI,Standardised Precipitation Requirement Index
+SSI,Standardised Soil Moisture Index
+STA,Standardised Temperature Anomaly
+STWSI,Standardised Terrestrial Water Storage Index
+SZI,Standardised Moisture Anomaly Index
+Tx24day,Maximum Temperature Anomaly over 24 Days
+FI,Frost Intensity
+SBI,Standardised Bivariate Index
+SPI-like,SPI-like Standardised Precipitation Index
